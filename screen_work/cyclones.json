@@ -1,0 +1,2686 @@
+{
+ "dubai": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "abudhabi": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "rak": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "fujairah": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "doha": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "muscat": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "salalah": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "MEKUNU 2018 (100 kt)"
+   ]
+  }
+ },
+ "khasab": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "nizwa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "alula": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "redsea_sa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "aqaba": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "petra": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "deadsea_jo": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "eilat": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "telaviv": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "beirut": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sharm": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "dahab": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "hurghada": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "marsaalam": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "luxor": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "aswan": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "cairo": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "paphos": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "ayianapa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "rhodes": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "heraklion": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "chania": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kos": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "santorini": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "mykonos": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "corfu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "athens": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "antalya": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kas": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "fethiye": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bodrum": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "cappadocia": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "malta": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "marrakech": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "agadir": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "djerba": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "tenerife": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "grancanaria": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "lanzarote": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "madeira": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sal": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "zanzibar": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "JOBO 2021 (35 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "diani": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "IALY 2024 (65 kt)"
+   ]
+  }
+ },
+ "mara": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "amboseli": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "serengeti": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "tarangire": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "rwanda": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kruger": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "capetown": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "durban": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "okavango": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "chobe": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "vicfalls": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "luangwa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "etosha": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sossusvlei": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "vilanculos": {
+  "P1": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "NADIA 1994 (45 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "nosybe": {
+  "P1": {
+   "n_storms": 4,
+   "n_years": 4,
+   "storms": [
+    "NADIA 1994 (98 kt)",
+    "HUDAH 2000 (108 kt)",
+    "JAYA 2007 (80 kt)",
+    "GAMANE 2024 (85 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "mauritius_nw": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "GUYLIANNE 1996 (35 kt)",
+    "HENNIE 2005 (65 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "FAKIR 2018 (75 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "mauritius_e": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "GUYLIANNE 1996 (35 kt)",
+    "HENNIE 2005 (65 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "FAKIR 2018 (73 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "reunion": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "FAKIR 2018 (75 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "mahe": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "praslin": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "maldives_male": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "maldives_baa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "maldives_addu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "UNNAMED 2024 (40 kt)"
+   ]
+  }
+ },
+ "srilanka_sw": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "srilanka_trinco": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "srilanka_arugam": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sigiriya": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "goa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "UNNAMED 2001 (90 kt)"
+   ]
+  }
+ },
+ "kerala": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "jaipur": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "udaipur": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "TAUKTAE 2021 (55 kt)"
+   ]
+  }
+ },
+ "agra": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "andaman": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "UNNAMED 1994 (55 kt)",
+    "MALA 2006 (90 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kathmandu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "paro": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "AMPHAN 2020 (40 kt)"
+   ]
+  }
+ },
+ "phuket": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "krabi": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "samui": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bangkok": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "chiangmai": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "huahin": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kohchang": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "danang": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "LEO 1999 (35 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "CECIL 1989 (75 kt)"
+   ]
+  }
+ },
+ "nhatrang": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "PAKHAR 2012 (50 kt)",
+    "UNNAMED 2022 (35 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "phuquoc": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "halong": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "hcmc": {
+  "P1": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "PAKHAR 2012 (43 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "siemreap": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "luangprabang": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bagan": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "BIJLI 2009 (43 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 5,
+   "n_years": 5,
+   "storms": [
+    "UNNAMED 1992 (63 kt)",
+    "UNNAMED 1998 (60 kt)",
+    "UNNAMED 2003 (45 kt)",
+    "UNNAMED 2004 (90 kt)",
+    "UNNAMED 2018 (45 kt)"
+   ]
+  }
+ },
+ "langkawi": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "penang": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kotakinabalu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "singapore": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bali": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "lombok": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "labuanbajo": {
+  "P1": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "INIGO 2003 (45 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "boracay": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "NELSON 1982 (85 kt)",
+    "OWEN 1994 (65 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "EWINIAR 2024 (68 kt)"
+   ]
+  }
+ },
+ "elnido": {
+  "P1": {
+   "n_storms": 3,
+   "n_years": 2,
+   "storms": [
+    "MAMIE 1982 (40 kt)",
+    "NELSON 1982 (65 kt)",
+    "OWEN 1994 (53 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "VANESSA 1991 (38 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bohol": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "NELSON 1982 (105 kt)",
+    "OWEN 1994 (75 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "hongkong": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "LEO 1999 (110 kt)",
+    "NEOGURI 2008 (55 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "BRENDA 1989 (75 kt)",
+    "MARIAN 1990 (85 kt)"
+   ]
+  }
+ },
+ "taipei": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "KUJIRA 2003 (45 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 3,
+   "n_years": 3,
+   "storms": [
+    "MAC 1986 (45 kt)",
+    "MARIAN 1990 (45 kt)",
+    "CHANCHU 2006 (40 kt)"
+   ]
+  }
+ },
+ "okinawa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "KUJIRA 2003 (40 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 3,
+   "n_years": 3,
+   "storms": [
+    "LEVI 1997 (45 kt)",
+    "LINFA 2003 (55 kt)",
+    "SONGDA 2011 (85 kt)"
+   ]
+  }
+ },
+ "ishigaki": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "KUJIRA 2003 (45 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 5,
+   "n_years": 5,
+   "storms": [
+    "MAC 1986 (45 kt)",
+    "MARIAN 1990 (40 kt)",
+    "CAM 1996 (53 kt)",
+    "SONGDA 2011 (108 kt)",
+    "MAWAR 2023 (65 kt)"
+   ]
+  }
+ },
+ "tokyo": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "EWINIAR 2024 (35 kt)"
+   ]
+  }
+ },
+ "jeju": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sanya": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "NEOGURI 2008 (100 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "CECIL 1989 (75 kt)"
+   ]
+  }
+ },
+ "loscabos": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "lapaz": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "vallarta": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "ADOLPH 1983 (45 kt)",
+    "BUD 2012 (85 kt)"
+   ]
+  }
+ },
+ "huatulco": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 5,
+   "n_years": 5,
+   "storms": [
+    "BARBARA 2013 (70 kt)",
+    "BORIS 1984 (65 kt)",
+    "AGATHA 1986 (35 kt)",
+    "BARBARA 2007 (40 kt)",
+    "AGATHA 2022 (93 kt)"
+   ]
+  }
+ },
+ "zihuatanejo": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 3,
+   "n_years": 3,
+   "storms": [
+    "AGATHA 1986 (65 kt)",
+    "ADOLPH 2001 (125 kt)",
+    "ALETTA 2006 (40 kt)"
+   ]
+  }
+ },
+ "cancun": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "ALBERTO 2018 (35 kt)"
+   ]
+  }
+ },
+ "tulum": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "ARTHUR 2008 (40 kt)"
+   ]
+  }
+ },
+ "merida": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "phoenix": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "palmsprings": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "lasvegas": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sandiego": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "moab": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "miami": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "keywest": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "ALBERTO 2018 (38 kt)"
+   ]
+  }
+ },
+ "naples": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "ALBERTO 2018 (40 kt)"
+   ]
+  }
+ },
+ "orlando": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 1,
+   "storms": [
+    "ALBERTO 2012 (38 kt)",
+    "BERYL 2012 (60 kt)"
+   ]
+  }
+ },
+ "honolulu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "maui": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kona": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "barbados": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "antigua": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "stlucia": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "montegobay": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "nassau": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "puntacana": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "aruba": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "varadero": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "turksandcaicos": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "guanacaste": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "ALMA 2008 (55 kt)"
+   ]
+  }
+ },
+ "perth": {
+  "P1": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "NED 1989 (45 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "fiji": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "KERRY 1989 (38 kt)",
+    "JOSIE 2018 (50 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "IAN 1997 (55 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ }
+}

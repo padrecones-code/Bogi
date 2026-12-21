@@ -1,0 +1,749 @@
+[
+ {
+  "tag": "rsi_boat",
+  "description": "Red Sea International Airport (RSI), Saudi Arabia -> Red Sea Global island resorts (St. Regis Red Sea on Ummahat Island; Nujuma, a Ritz-Carlton Reserve) by car+speedboat or Fly Red Sea seaplane. Six Senses Southern Dunes is inland (road only) and listed as a side note.",
+  "legs": [
+   {
+    "mode": "car + speedboat (combined, operator-published total)",
+    "from": "RSI",
+    "to": "St. Regis Red Sea / Nujuma (via Turtle Bay Hotel jetty or Professional Beach Club)",
+    "duration_min": 90,
+    "schedule": "On demand; must be pre-booked >=48 h before arrival (bookings <24 h before pick-up subject to waiting time). RSI states 'The total duration of the journey is around 90 minutes.' Component split per Visit Red Sea (Nujuma): 30 min car to Turtle Bay + 'an hour boat ride'; Marriott (St. Regis): 'short car journey to the airport's marina' + '30-minute voyage by speed boat'.",
+    "source": [
+     "https://rsiairport.sa/en/arrival/from-airport-transfers/",
+     "https://www.visitredsea.com/en/resorts/nujuma-a-ritz-carlton-reserve",
+     "https://www.marriott.com/en-us/hotels/ejhxr-the-st-regis-red-sea-resort/experiences"
+    ]
+   },
+   {
+    "mode": "seaplane (Fly Red Sea) - alternative",
+    "from": "RSI (Fly Red Sea desk, Welcome Centre)",
+    "to": "St. Regis / Nujuma / Shebara",
+    "duration_min": 30,
+    "schedule": "No public timetable. Booking >=7 days in advance, no waitlist; check in at Fly Red Sea desk on arrival at RSI. RSI: 'approximately 30 minutes'; Visit Red Sea: 27 min to Nujuma; Marriott: 25-minute seaplane to St. Regis. Weather cancellations replaced by boat. Daylight-only operation not stated in any source found.",
+    "source": [
+     "https://rsiairport.sa/en/arrival/from-airport-transfers/",
+     "https://www.visitredsea.com/en/resorts/nujuma-a-ritz-carlton-reserve",
+     "https://www.marriott.com/en-us/hotels/ejhxr-the-st-regis-red-sea-resort/experiences"
+    ]
+   },
+   {
+    "mode": "car - side note (Six Senses Southern Dunes, inland desert resort)",
+    "from": "RSI",
+    "to": "Six Senses Southern Dunes",
+    "duration_min": 60,
+    "schedule": "On demand, pre-booked. Visit Red Sea: 'From RSI, it's just a scenic 60-minute drive'.",
+    "source": "https://www.visitredsea.com/en/resorts/six-senses-southern-dunes-the-red-sea"
+   }
+  ],
+  "total_transfer_min": 90,
+  "typical_wait_note": "No fixed schedule: car+boat and seaplane are pre-booked to meet the arriving flight. No published waiting time. Seaplane option ~30 min (plus unpublished check-in/lounge time). Six Senses Southern Dunes (road) 60 min.",
+  "total_with_min_connection_min": 90,
+  "sources": [
+   "https://rsiairport.sa/en/arrival/from-airport-transfers/",
+   "https://www.visitredsea.com/en/resorts/nujuma-a-ritz-carlton-reserve",
+   "https://www.visitredsea.com/en/resorts/six-senses-southern-dunes-the-red-sea",
+   "https://www.marriott.com/en-us/hotels/ejhxr-the-st-regis-red-sea-resort/experiences"
+  ],
+  "gaps": "Seaplane operating hours/daylight restriction: no data (not stated on RSI or resort pages). Boat-leg duration conflicts (30 min Marriott vs 60 min Visit Red Sea); the RSI-published door-to-door ~90 min was used. sixsenses.com 'how to get there' page returned Access Denied, so Six Senses' own figure is not used. RSI immigration time not included. accessed 2026-12-21"
+ },
+ {
+  "tag": "mara_flight",
+  "description": "Nairobi JKIA (NBO) -> road to Wilson Airport (WIL) -> Safarilink or Airkenya scheduled flight to Masai Mara airstrips -> camp road transfer.",
+  "legs": [
+   {
+    "mode": "road (taxi/transfer)",
+    "from": "JKIA",
+    "to": "Wilson Airport",
+    "duration_min": 60,
+    "schedule": "On demand. ~18 km. thetraveler.org: 25-35 min in light traffic with the Nairobi Expressway, 60-90 min in heavy traffic; kiwitaxi: 40-60 min. 60 used as planning value (range 25-90).",
+    "source": [
+     "https://www.thetraveler.org/nairobi-jkia-to-wilson-airport-safari-flight-transfer-guide/",
+     "https://kiwitaxi.com/en/kenya/wilson-airport-nairobi"
+    ]
+   },
+   {
+    "mode": "scheduled light aircraft (Safarilink)",
+    "from": "Wilson",
+    "to": "Masai Mara (multiple airstrips; times are to first stop)",
+    "duration_min": 60,
+    "schedule": "Daily: dep WIL 07:30 (arr 08:30), 10:00 (11:00), 14:15 (15:15), 16:00 (17:00). Season dates on page: high 16 Dec-31 Mar, low 1 Apr-30 Jun; the four flights are listed as daily without seasonal restriction. Latest check-in at Wilson 60 min before departure (Safarilink terms cl.10). Safarilink guarantees connections only to its own flights (cl.15).",
+    "source": [
+     "https://www.flysafarilink.com/destinations/flights-to-masaimara",
+     "https://flysafarilink.com/travel-information/terms"
+    ]
+   },
+   {
+    "mode": "scheduled light aircraft (Airkenya) - alternative",
+    "from": "Wilson",
+    "to": "Masai Mara (first stop)",
+    "duration_min": 30,
+    "schedule": "Airkenya 2026 timetable (valid 21 Dec 2025-31 Dec 2026): P2 851 dep 07:30 arr 08:00; P2 853 10:30-11:10; P2 951 14:15-15:00. Daily, min 2 pax per strip. 'Times depict the first stop'; later strips vary. Check-in 60 min before departure at Wilson (closes 30 min before).",
+    "source": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf"
+   },
+   {
+    "mode": "camp road transfer (game-drive vehicle)",
+    "from": "Mara airstrip",
+    "to": "camp",
+    "duration_min": 30,
+    "schedule": "Met on arrival. Examples: Ol Seki airstrip to Hemingways Ol Seki ~10 min; &Beyond airstrip to Bateleur/Kichwa Tembo 30-min game drive; Ol Kiombo to Mara Loyk 30-45 min, to Olare Bush Camp 40 min. Range ~10-45 min; 30 used.",
+    "source": [
+     "https://cheetahsafaris.com/accommodation/mara-loyk-luxury-camp/",
+     "https://wild-wings-safaris.com/accommodation/olare-bush-camp-masai-mara",
+     "https://www.audleytravel.com/kenya/accommodation/old-seki-mara-camp",
+     "https://www.andbeyond.com/advice/africa/kenya/masai-mara-national-park/how-do-i-get-to-the-masai-mara-national-reserve/"
+    ]
+   }
+  ],
+  "total_transfer_min": 150,
+  "typical_wait_note": "Fixed departures from Wilson (Safarilink 07:30/10:00/14:15/16:00; Airkenya 07:30/10:30/14:15). Implied minimum from landing at JKIA: immigration + baggage 60-90 min (thetraveler.org planning figure) + road ~60 min + Wilson check-in 60 min before departure = ~3-3.5 h before scheduled Wilson departure; thetraveler.org cites guidance of 4-5 h between JKIA arrival and Wilson departure. To make the last Safarilink departure (16:00) land at JKIA by ~12:30-13:00. Then add wait until the next departure.",
+  "total_with_min_connection_min": 270,
+  "sources": [
+   "https://www.flysafarilink.com/destinations/flights-to-masaimara",
+   "https://flysafarilink.com/travel-information/terms",
+   "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
+   "https://www.thetraveler.org/nairobi-jkia-to-wilson-airport-safari-flight-transfer-guide/",
+   "https://kiwitaxi.com/en/kenya/wilson-airport-nairobi",
+   "https://cheetahsafaris.com/accommodation/mara-loyk-luxury-camp/",
+   "https://wild-wings-safaris.com/accommodation/olare-bush-camp-masai-mara",
+   "https://www.audleytravel.com/kenya/accommodation/old-seki-mara-camp",
+   "https://www.andbeyond.com/advice/africa/kenya/masai-mara-national-park/how-do-i-get-to-the-masai-mara-national-reserve/"
+  ],
+  "gaps": "2027 Airkenya timetable not yet published (2026 version used). Safarilink page undated. Flight time to the passenger's specific airstrip varies (multi-stop; FlightsFrom shows 20 min to Olare, 60 min to Mara North). JKIA immigration time is a third-party planning figure. total_with_min_connection = 60 immigration/bags + 60 road + 60 check-in + 60 flight + 30 camp = 270 min, excluding the wait for the next fixed departure. accessed 2026-12-21"
+ },
+ {
+  "tag": "amboseli_flight",
+  "description": "Nairobi JKIA (NBO) -> road to Wilson (WIL) -> Airkenya/Safarilink to Amboseli airstrip (ASV) -> lodge.",
+  "legs": [
+   {
+    "mode": "road",
+    "from": "JKIA",
+    "to": "Wilson Airport",
+    "duration_min": 60,
+    "schedule": "On demand; 25-90 min range (see mara_flight).",
+    "source": [
+     "https://www.thetraveler.org/nairobi-jkia-to-wilson-airport-safari-flight-transfer-guide/",
+     "https://kiwitaxi.com/en/kenya/wilson-airport-nairobi"
+    ]
+   },
+   {
+    "mode": "scheduled light aircraft (Airkenya)",
+    "from": "Wilson",
+    "to": "Amboseli",
+    "duration_min": 35,
+    "schedule": "Airkenya 2026 timetable: P2 883 dep 07:30 arr 08:05, daily, min 2 pax. Only one departure per day. Check-in 60 min before at Wilson.",
+    "source": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf"
+   },
+   {
+    "mode": "scheduled light aircraft (Safarilink) - alternative",
+    "from": "Wilson",
+    "to": "Amboseli",
+    "duration_min": 40,
+    "schedule": "Safarilink page: High season (16 Dec-31 Mar): flight 011 dep 08:15 arr 08:55 (40 min) and flight 015 dep 14:00 arr 15:20 (80 min). Low season (1 Apr-30 Jun): flight 013 dep 07:30 arr 09:00 (90 min) only. Latest check-in 60 min before (Safarilink terms).",
+    "source": [
+     "https://www.flysafarilink.com/destinations/flights-to-amboseli",
+     "https://flysafarilink.com/travel-information/terms"
+    ]
+   },
+   {
+    "mode": "lodge road transfer",
+    "from": "Amboseli airstrip",
+    "to": "lodge",
+    "duration_min": 30,
+    "schedule": "Ol Tukai Lodge ~15 min (Kuoni); Elewana Tortilis Camp ~45 min (Elewana). 30 used.",
+    "source": [
+     "https://www.kuoni.co.uk/destinations/africa/kenya/amboseli-and-chyulu-hills/hotels/ol-tukai-lodge/",
+     "https://minorhotels.com/en/destinations/kenya/amboseli/elewana-tortilis-camp-amboseli"
+    ]
+   }
+  ],
+  "total_transfer_min": 125,
+  "typical_wait_note": "Departure times are the binding constraint. P1 (21 Mar-4 Apr): until 31 Mar Safarilink 08:15 and 14:00 plus Airkenya 07:30; from 1 Apr only morning departures (Safarilink 07:30, Airkenya 07:30). P2 and P3 (low season): only 07:30 departures (Airkenya, Safarilink). To connect same day in P2/P3 you'd need to land at JKIA by ~04:30 (60-90 min immigration + 60 road + 60 check-in); otherwise you'd need an overnight in Nairobi. In P1 up to 31 Mar the 14:00 Safarilink flight needs landing by ~10:30-11:00.",
+  "total_with_min_connection_min": 245,
+  "sources": [
+   "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
+   "https://www.flysafarilink.com/destinations/flights-to-amboseli",
+   "https://flysafarilink.com/travel-information/terms",
+   "https://www.thetraveler.org/nairobi-jkia-to-wilson-airport-safari-flight-transfer-guide/",
+   "https://kiwitaxi.com/en/kenya/wilson-airport-nairobi",
+   "https://www.kuoni.co.uk/destinations/africa/kenya/amboseli-and-chyulu-hills/hotels/ol-tukai-lodge/",
+   "https://minorhotels.com/en/destinations/kenya/amboseli/elewana-tortilis-camp-amboseli"
+  ],
+  "gaps": "2027 timetables not yet published (Airkenya 2026, Safarilink undated page used). total_with_min_connection = 60 immigration + 60 road + 60 check-in + 35 flight + 30 lodge = 245 min, before any wait for the single daily (low-season) 07:30 departure, which in practice usually means an overnight. accessed 2026-12-21"
+ },
+ {
+  "tag": "serengeti_flight",
+  "description": "Kilimanjaro (JRO) or Arusha (ARK) -> Coastal Aviation scheduled flight to Serengeti (central/Seronera assumed) -> lodge.",
+  "legs": [
+   {
+    "mode": "scheduled light aircraft (Coastal Aviation)",
+    "from": "Kilimanjaro (JRO)",
+    "to": "Serengeti",
+    "duration_min": 85,
+    "schedule": "Coastal destination page (accessed 2026-12-21): JRO dep 10:50 arr 12:15 (85 min); JRO dep 14:30 arr 16:00 (90 min). Days of operation and validity not shown on page.",
+    "source": [
+     "https://coastal.co.tz/en/destinations/serengeti",
+     "https://coastal.co.tz/en/destinations/kilimanjaro"
+    ]
+   },
+   {
+    "mode": "scheduled light aircraft (Coastal) - alternative from Arusha",
+    "from": "Arusha (ARK)",
+    "to": "Serengeti",
+    "duration_min": 70,
+    "schedule": "ARK dep 07:45 arr 08:55 (70 min); ARK dep 10:15 arr 12:15 (120 min). Coastal also lists Nairobi JKIA dep 07:00 arr Serengeti 10:30 (cross-border, 210 min).",
+    "source": [
+     "https://coastal.co.tz/en/destinations/serengeti",
+     "https://coastal.co.tz/en/destinations/arusha"
+    ]
+   },
+   {
+    "mode": "lodge road transfer",
+    "from": "Seronera airstrip (SEU)",
+    "to": "Four Seasons Safari Lodge Serengeti (example)",
+    "duration_min": 45,
+    "schedule": "Four Seasons: 'a 45-minute drive from the Seronera Airstrip (SEU)'. Other central-Serengeti camps vary.",
+    "source": "https://www.fourseasons.com/serengeti/getting-here/"
+   }
+  ],
+  "total_transfer_min": 130,
+  "typical_wait_note": "Fixed departures from JRO at 10:50 and 14:30 (ARK 07:45, 10:15). Flying from JRO avoids the JRO->ARK road leg. Coastal check-in time not published on the pages found; with an assumed 90 min for immigration + check-in (the screen's default international connection assumption, not a published figure) you'd need to land at JRO by ~09:20 for the 10:50 or by ~13:00 for the 14:30.",
+  "total_with_min_connection_min": 220,
+  "sources": [
+   "https://coastal.co.tz/en/destinations/serengeti",
+   "https://coastal.co.tz/en/destinations/kilimanjaro",
+   "https://coastal.co.tz/en/destinations/arusha",
+   "https://www.fourseasons.com/serengeti/getting-here/"
+  ],
+  "gaps": "Coastal's page says 'Serengeti' and doesn't name the airstrip (Seronera assumed); flights are likely multi-stop, given the 85-120 min blocks. Days of operation, validity dates and check-in times: no data (the timetable PDFs found by search return 404). JRO->ARK road time: no data (searches returned only flight times; Coastal flies JRO direct, so the road leg isn't needed). Auric Air / Air Excel schedules not checked. Four Seasons figure taken from search-result quotation of fourseasons.com (page itself not fetched). total_with_min_connection = 90 assumed + 85 + 45 = 220. accessed 2026-12-21"
+ },
+ {
+  "tag": "okavango_flight",
+  "description": "Maun (MUB) -> light-aircraft shuttle (Mack Air / Wilderness Air / Moremi Air) to an Okavango Delta camp airstrip -> camp.",
+  "legs": [
+   {
+    "mode": "light-aircraft shuttle (seat-in-plane)",
+    "from": "Maun (MUB)",
+    "to": "Okavango Delta camp airstrip",
+    "duration_min": 45,
+    "schedule": "Not scheduled: 'operated as a shuttle service... should not be considered as scheduled flights. Departure times and routings may vary'; up to two stops en route (okavango.com). Mack Air: 'never schedule you more than 3 airstrips before your destination'. Flight 'another 15 to 45 minutes'. 45 (upper bound) used because of possible stops. Example: Wilderness Little Vumbura-Maun listed as 40 min in a Wilderness itinerary (search result, not opened).",
+    "source": [
+     "https://www.okavango.com/how-to-get-to-okavango-delta.php",
+     "https://mackair.co.bw/wp-content/uploads/2025/01/Traveller-Information-1.pdf"
+    ]
+   },
+   {
+    "mode": "camp road/boat transfer",
+    "from": "airstrip",
+    "to": "camp",
+    "duration_min": null,
+    "schedule": "'your chosen lodge will pick you and transfer you' - duration varies by camp; no data.",
+    "source": "https://www.okavango.com/how-to-get-to-okavango-delta.php"
+   }
+  ],
+  "total_transfer_min": 45,
+  "typical_wait_note": "Mack Air meets connecting passengers after immigration, baggage and customs at Maun and times the shuttle around the arrival. Passengers already in Maun must arrive 90 min before departure; passengers are collected from the terminal 20-40 min before departure (Mack Air traveller info, Oct 2019). No published timetable, so the wait is unknown; with the 90-min check-in guidance the figure is ~135 min.",
+  "total_with_min_connection_min": 135,
+  "sources": [
+   "https://www.okavango.com/how-to-get-to-okavango-delta.php",
+   "https://mackair.co.bw/wp-content/uploads/2025/01/Traveller-Information-1.pdf"
+  ],
+  "gaps": "No published timetable or per-camp flight times. Daylight-only operation: no source found. Airstrip-to-camp time: no data. Mack Air traveller info is dated October 2019. Wilderness Air / Moremi Air schedules: no data. accessed 2026-12-21"
+ },
+ {
+  "tag": "praslin_flight",
+  "description": "Mahé (SEZ) -> Praslin. (a) Air Seychelles domestic flight SEZ-PRI + road to Côte d'Or/Anse Volbert; (b) road to Victoria + Cat Cocos ferry to Baie Ste Anne + road.",
+  "legs": [
+   {
+    "mode": "domestic flight (Air Seychelles Twin Otter)",
+    "from": "Mahé (SEZ)",
+    "to": "Praslin (PRI)",
+    "duration_min": 20,
+    "schedule": "Flight time 20 min; operated 129 times a week (~18/day); departures 05:50-20:10 (FlightConnections, accessed 2026-12-21). Air Seychelles is the only operator.",
+    "source": "https://www.flightconnections.com/flights-from-sez-to-pri"
+   },
+   {
+    "mode": "road",
+    "from": "Praslin airport",
+    "to": "Anse Volbert / Côte d'Or (example hotel)",
+    "duration_min": 24,
+    "schedule": "Hotel listing: Praslin Island Airport 'about 24 mins from hotel by car (13.0 km)'.",
+    "source": "https://nz.trip.com/hotels/anse-volbert-village-hotel-detail-124543885/praslin-paradise"
+   },
+   {
+    "mode": "road - ferry alternative",
+    "from": "SEZ airport",
+    "to": "Victoria inter-island jetty (Cat Cocos)",
+    "duration_min": 15,
+    "schedule": "~10 km; taxi ~10-20 min.",
+    "source": [
+     "https://www.airporttransferportal.com/ai/airports/sez",
+     "https://kiwitaxi.com/es/seychelles/victoria-airport-victoria"
+    ]
+   },
+   {
+    "mode": "ferry (Cat Cocos) - ferry alternative",
+    "from": "Victoria (Mahé)",
+    "to": "Praslin (Baie Ste Anne)",
+    "duration_min": 75,
+    "schedule": "Cat Cocos 'Schedule for 2026 & 2027', Mahé->Praslin: Mon/Wed/Fri 08:00, 10:30, 16:30; Tue/Thu 10:30, 16:30; Sat 08:00, 11:00, 16:30; Sun 11:00, 14:00, 16:30. Duration Mahé-Praslin 1 h 15 min.",
+    "source": [
+     "https://catcocos.com/wp-content/uploads/2025/08/FERRY-SCHEDULE-1-2026-2027-1.jpg",
+     "https://catcocos.com/schedule/",
+     "https://www.catcocos.com/"
+    ]
+   },
+   {
+    "mode": "road - ferry alternative",
+    "from": "Baie Ste Anne jetty",
+    "to": "Anse Volbert / Côte d'Or",
+    "duration_min": 20,
+    "schedule": "~15-20 min.",
+    "source": [
+     "https://story-seychelles.com/blog/travel/anse-volbert-beach/",
+     "https://kiwitaxi.com/nl/seychelles/praslin-port-anse-volbert"
+    ]
+   }
+  ],
+  "total_transfer_min": 44,
+  "typical_wait_note": "Air: frequent departures (~18/day, 05:50-20:10). The domestic connection/check-in time after an international arrival isn't published. Ferry: total vehicle time ~110 min (15+75+20), with the last sailing 16:30 daily and only 2-3 sailings a day, so a long wait is likely. Third-party guidance says be at the jetty 1 h before.",
+  "total_with_min_connection_min": null,
+  "sources": [
+   "https://www.flightconnections.com/flights-from-sez-to-pri",
+   "https://nz.trip.com/hotels/anse-volbert-village-hotel-detail-124543885/praslin-paradise",
+   "https://catcocos.com/wp-content/uploads/2025/08/FERRY-SCHEDULE-1-2026-2027-1.jpg",
+   "https://catcocos.com/schedule/",
+   "https://www.airporttransferportal.com/ai/airports/sez",
+   "https://kiwitaxi.com/es/seychelles/victoria-airport-victoria",
+   "https://story-seychelles.com/blog/travel/anse-volbert-beach/",
+   "https://kiwitaxi.com/nl/seychelles/praslin-port-anse-volbert"
+  ],
+  "gaps": "Minimum connection from international to domestic flight at SEZ: no data (airseychelles.com was blocked by a bot checkpoint). Exact 2027 domestic timetable: no data (FlightConnections current schedule used). Airport-to-Côte d'Or time is from one hotel listing (trip.com). accessed 2026-12-21"
+ },
+ {
+  "tag": "male_speedboat",
+  "description": "Velana International Airport (MLE) -> North Malé (Kaafu) atoll resort by resort speedboat.",
+  "legs": [
+   {
+    "mode": "speedboat (resort-operated)",
+    "from": "Velana Airport (MLE) jetty",
+    "to": "North Malé atoll resort",
+    "duration_min": 30,
+    "schedule": "Resortlife.travel table of 41 North Malé speedboat resorts: typical 30 min, range 7-60 min (e.g. Bandos 10, Kurumba 10, Sheraton Full Moon 15, Grand Park Kodhipparu 20, Baros 25, Gili Lankanfushi ~30, Coco Bodu Hithi 35, Varu 40, Summer Island/Eri/Patina 45). Grand Park Kodhipparu's own site: 20 min. Mostly scheduled by the resort on demand; some 24/7 (e.g. Oaga 'complimentary 24/7'); some limited (Makunudu 'last departure 18:00 hrs').",
+    "source": [
+     "https://resortlife.travel/maldives-speedboat-resorts",
+     "https://www.parkhotelgroup.com/grand-park-kodhipparu-maldives/our-resort/blog/8-reasons-grand-park-kodhipparu-is-the-best-maldives-resort-near-male-airport"
+    ]
+   }
+  ],
+  "total_transfer_min": 30,
+  "typical_wait_note": "Range 7-60 min by resort. Speedboats are arranged by each resort to meet the arrival (shared boats may wait for other guests; no published wait). Unlike seaplanes, most run after dark, but check individual resorts (e.g. Makunudu last 18:00).",
+  "total_with_min_connection_min": 30,
+  "sources": [
+   "https://resortlife.travel/maldives-speedboat-resorts",
+   "https://www.parkhotelgroup.com/grand-park-kodhipparu-maldives/our-resort/blog/8-reasons-grand-park-kodhipparu-is-the-best-maldives-resort-near-male-airport"
+  ],
+  "gaps": "Waiting time for shared boats: no data. Resortlife.travel shows each resort's stated time and has no date. accessed 2026-12-21"
+ },
+ {
+  "tag": "baa_seaplane",
+  "description": "MLE -> Baa atoll resort by seaplane (Trans Maldivian Airways or Manta Air); daylight only.",
+  "legs": [
+   {
+    "mode": "car/minibus",
+    "from": "MLE arrivals",
+    "to": "seaplane lounge/terminal",
+    "duration_min": 5,
+    "schedule": "Soneva: seaplane lounge 'just a five-minute car ride away'.",
+    "source": "https://soneva.com/resorts/soneva-fushi/your-journey-soneva-fushi/"
+   },
+   {
+    "mode": "seaplane",
+    "from": "Malé seaplane base",
+    "to": "Baa atoll resort",
+    "duration_min": 35,
+    "schedule": "TMA Baa page: Coco Palm Dhunikolhu 'thirty-minute seaplane transfer', Finolhu 'just 30 minutes by seaplane'; Soneva Fushi 30 min (Manta Air; may stop at other resorts en route); Amilla 35 min. 35 used. TMA FAQ: 'fly only from sunrise to sunset'; 'plan to arrive Maldives by 15:30 (LT)'. Soneva: 'The last seaplane flight departs at 17:00, so please ensure your international flight lands in Malé no later than 15:30.'",
+    "source": [
+     "https://www.transmaldivian.com/resorts-categories/baa-atoll/",
+     "https://transmaldivian.com/faq/",
+     "https://soneva.com/resorts/soneva-fushi/your-journey-soneva-fushi/",
+     "https://amilla.com/travel-to-the-maldives/"
+    ]
+   },
+   {
+    "mode": "domestic flight + speedboat - alternative",
+    "from": "MLE",
+    "to": "Dharavandhoo (DRV) then resort",
+    "duration_min": 50,
+    "schedule": "Finolhu (TMA page): '20 minute domestic flight to Dharavandhoo followed by a 30 minute speed boat ride'.",
+    "source": "https://www.transmaldivian.com/resorts-categories/baa-atoll/"
+   }
+  ],
+  "total_transfer_min": 40,
+  "typical_wait_note": "Seaplane departures are allocated by the operator, not on a public timetable. Daylight only: international flights must land by 15:30 (TMA and Soneva); later arrivals need an overnight in Malé/Hulhumalé. Soneva's 15:30 landing for a 17:00 last departure implies ~90 min from landing to take-off, so landing to resort is ~125 min (90 + 35).",
+  "total_with_min_connection_min": 125,
+  "sources": [
+   "https://transmaldivian.com/faq/",
+   "https://www.transmaldivian.com/resorts-categories/baa-atoll/",
+   "https://soneva.com/resorts/soneva-fushi/your-journey-soneva-fushi/",
+   "https://amilla.com/travel-to-the-maldives/"
+  ],
+  "gaps": "TMA doesn't publish per-flight durations or lounge waiting times on its FAQ; actual waits are often longer than the 90-min implied minimum, but there's no published data. accessed 2026-12-21"
+ },
+ {
+  "tag": "havelock_ferry",
+  "description": "Port Blair (IXZ) -> Haddo jetty by road -> private fast ferry (Makruzz / Nautika / Green Ocean) to Havelock (Swaraj Dweep) -> road to Radhanagar beach area.",
+  "legs": [
+   {
+    "mode": "road (taxi)",
+    "from": "Veer Savarkar Airport (IXZ)",
+    "to": "Haddo jetty (private ferries)",
+    "duration_min": 20,
+    "schedule": "~5-6 km; 15-20 min (go2andaman, TrekGo); 15-30 min (Holidify).",
+    "source": [
+     "https://go2andaman.com/book-ferry/haddo-jetty-port-blair/",
+     "https://trekgo.in/blog/how-to-reach-havelock-island-from-port-blair-private-ferry",
+     "https://holidify.com/places/havelock-island/how-to-reach/port-blair-to-havelock-island-2130.html"
+    ]
+   },
+   {
+    "mode": "fast ferry (Makruzz)",
+    "from": "Haddo jetty, Port Blair",
+    "to": "Havelock jetty",
+    "duration_min": 90,
+    "schedule": "go2andaman live board for 22 Dec 2026: Makruzz 06:00-07:30, Makruzz Gold 08:00-09:30, Makruzz Pearl 08:45-10:15, Makruzz 11:30-13:00, Makruzz Gold 14:00-15:30. Andamanworldtravels also lists Nautika 06:15, 07:30, 11:00, 12:30 (90 min) and Green Ocean 06:30, 07:00, 13:15 (120-135 min). Report to the jetty 1 h before departure; private ferries use the Haddo terminal (government ferries use Phoenix Bay).",
+    "source": [
+     "https://www.go2andaman.com/book-ferry/makruzz",
+     "https://www.andamanworldtravels.com/port-blair-to-havelock-ferry.php"
+    ]
+   },
+   {
+    "mode": "road (taxi)",
+    "from": "Havelock jetty",
+    "to": "Radhanagar beach area",
+    "duration_min": 25,
+    "schedule": "~10-12 km; ~20-30 min.",
+    "source": [
+     "https://en.wikipedia.org/wiki/Radhanagar_Beach",
+     "https://www.eternalandamans.com/havelock-island"
+    ]
+   }
+  ],
+  "total_transfer_min": 135,
+  "typical_wait_note": "Fixed daytime sailings only. The last fast ferry is Makruzz Gold at 14:00 (Green Ocean 13:15). With a 1-h reporting time and a 20-min road leg, you'd need to land at IXZ by ~12:30-12:40 (plus baggage time). Minimum from landing = 20 + 60 reporting + 90 + 25 = 195 min, plus the wait for the next sailing.",
+  "total_with_min_connection_min": 195,
+  "sources": [
+   "https://www.go2andaman.com/book-ferry/makruzz",
+   "https://www.andamanworldtravels.com/port-blair-to-havelock-ferry.php",
+   "https://go2andaman.com/book-ferry/haddo-jetty-port-blair/",
+   "https://trekgo.in/blog/how-to-reach-havelock-island-from-port-blair-private-ferry",
+   "https://holidify.com/places/havelock-island/how-to-reach/port-blair-to-havelock-island-2130.html",
+   "https://en.wikipedia.org/wiki/Radhanagar_Beach",
+   "https://www.eternalandamans.com/havelock-island"
+  ],
+  "gaps": "Sailings for Mar-May 2027 not yet published; the December 2026 live board was used. Baggage-claim time at IXZ: no data. accessed 2026-12-21"
+ },
+ {
+  "tag": "kohchang_ferry",
+  "description": "Trat airport (TDX) -> road to Ao Thammachat pier (Ferry Koh Chang) -> car ferry to Ao Sapparot -> road to White Sand Beach. (Centrepoint Ferry suspended since 2024.)",
+  "legs": [
+   {
+    "mode": "road",
+    "from": "Trat airport",
+    "to": "Ao Thammachat pier (Laem Ngop)",
+    "duration_min": 30,
+    "schedule": "iamkohchang 'Trat Airport to the pier: 30 minutes' (the same page elsewhere says 'only 15 minutes drive from the main ferry pier'). 30 used.",
+    "source": "https://iamkohchang.com/getting-here/getting-to-koh-chang.html"
+   },
+   {
+    "mode": "car ferry (Ferry Koh Chang)",
+    "from": "Ao Thammachat",
+    "to": "Ao Sapparot (Koh Chang)",
+    "duration_min": 35,
+    "schedule": "Crossing 25-35 min (30-40 per another source). First ferry 06:30, last 18:30. Since 11 Apr 2026 all but the first and last boats leave when full, roughly hourly or more often in high season; iamkohchang says 'about every 45 minutes'. Centrepoint Ferry 'shut down in 2024' (iamkohchang) / suspended since July 2024.",
+    "source": [
+     "https://explorertom.com/en/ferry-trat-koh-chang-tips/",
+     "https://www.visitthailandtoday.com/guides/koh-chang-ferry",
+     "https://iamkohchang.com/getting-here/getting-to-koh-chang.html"
+    ]
+   },
+   {
+    "mode": "road (songthaew/taxi)",
+    "from": "Ao Sapparot pier",
+    "to": "White Sand Beach",
+    "duration_min": 15,
+    "schedule": "~4 km over the hill; ~15 min (inferred from a shuttle timetable; no direct source).",
+    "source": "https://bookaway.com/ja/routes/thailand/koh-chang/ao-sapparot-pier-pineapple-bay-pier"
+   }
+  ],
+  "total_transfer_min": 80,
+  "typical_wait_note": "The ferry wait is up to ~45-60 min (headway), and the last ferry is 18:30. Published door-to-door figures: private taxi Trat airport -> Koh Chang hotel 1 h 30 m (12go, Thailand Travel Taxi); iamkohchang: 'airport to your hotel on Koh Chang is usually around an hour and a half to 2 hours'; shared van+ferry ~3 h.",
+  "total_with_min_connection_min": 90,
+  "sources": [
+   "https://iamkohchang.com/getting-here/getting-to-koh-chang.html",
+   "https://12go.asia/en/travel/trat-airport/koh-chang/?z=7991476",
+   "https://bookaway.com/ja/routes/thailand/koh-chang/ao-sapparot-pier-pineapple-bay-pier",
+   "https://explorertom.com/en/ferry-trat-koh-chang-tips/",
+   "https://www.visitthailandtoday.com/guides/koh-chang-ferry"
+  ],
+  "gaps": "The pier-to-White Sand Beach time is inferred (no direct source). The iamkohchang page contradicts itself on airport-to-pier time (15 vs 30 min). accessed 2026-12-21"
+ },
+ {
+  "tag": "gili_boat",
+  "description": "Lombok airport (LOP) -> road to Teluk Nara/Teluk Kode (private speedboat) or Bangsal (public/fast boat) -> boat to Gili Trawangan.",
+  "legs": [
+   {
+    "mode": "road",
+    "from": "Lombok Int'l Airport (LOP)",
+    "to": "Teluk Nara or Bangsal harbour",
+    "duration_min": 89,
+    "schedule": "Lombok Network: 'LOP to Teluk Nara or Bangsal Harbor, with normal traffic conditions and non-stop driving... 1 hour 29 mins'.",
+    "source": "https://lomboknetwork.net/tours-prices/private-shuttle-service/lombok-airport"
+   },
+   {
+    "mode": "private speedboat",
+    "from": "Teluk Nare/Kode",
+    "to": "Gili Trawangan",
+    "duration_min": 15,
+    "schedule": "On demand; 'approximately 15 minutes' (Gilibookings).",
+    "source": "https://www.gilibookings.com/lombok-to-gili"
+   },
+   {
+    "mode": "public boat - alternative",
+    "from": "Bangsal",
+    "to": "Gili Trawangan",
+    "duration_min": 30,
+    "schedule": "~30 min; leaves when full (~40 pax), no timetable; office/operation 08:00-17:00 (Lombok Network, 2019-2020 data). Local fast boats from Bangsal about hourly until 4-5 pm (Gilibookings).",
+    "source": [
+     "https://www.lomboknetwork.net/lombok/gili-islands/public-boat-from-bangsal",
+     "https://www.gilibookings.com/lombok-to-gili"
+    ]
+   }
+  ],
+  "total_transfer_min": 104,
+  "typical_wait_note": "Private car+speedboat via Teluk Nara: published total 'LOP to Gili Islands... via Teluk Nara... 2 hour' (Lombok Network), on demand. Public boat: unscheduled, daytime only (until ~16:30-17:00), with a wait until full.",
+  "total_with_min_connection_min": 120,
+  "sources": [
+   "https://lomboknetwork.net/tours-prices/private-shuttle-service/lombok-airport",
+   "https://www.lomboknetwork.net/lombok/gili-islands/public-boat-from-bangsal",
+   "https://www.gilibookings.com/lombok-to-gili"
+  ],
+  "gaps": "Public boat hours are from 2019-2020 data. No motor vehicles on Gili T, so the final leg to the hotel (walk/cidomo) isn't counted. accessed 2026-12-21"
+ },
+ {
+  "tag": "boracay_boat",
+  "description": "Caticlan (MPH) -> e-trike/van to Caticlan Jetty Port -> boat to Cagban Port -> road to hotel. Alternative: Kalibo (KLO) -> road ~2 h to Caticlan jetty -> same.",
+  "legs": [
+   {
+    "mode": "e-trike/van",
+    "from": "Caticlan airport (MPH)",
+    "to": "Caticlan Jetty Port",
+    "duration_min": 10,
+    "schedule": "'about 10 minutes by e-trike or van' (~2 km).",
+    "source": "https://myboracayguide.com/info/boracay-airport"
+   },
+   {
+    "mode": "port registration/fees",
+    "from": "Caticlan Jetty Port",
+    "to": "boat",
+    "duration_min": null,
+    "schedule": "'10 to 20 minutes at busy times' (counted as wait, not vehicle time).",
+    "source": "https://myboracayguide.com/info/boracay-airport"
+   },
+   {
+    "mode": "boat (bangka/ferry)",
+    "from": "Caticlan Jetty Port",
+    "to": "Cagban Port, Boracay",
+    "duration_min": 15,
+    "schedule": "'10 to 15 minutes'. Boats move to Tabon/Tambisaan ports when the sea is rough on the Caticlan side.",
+    "source": "https://myboracayguide.com/info/boracay-airport"
+   },
+   {
+    "mode": "e-trike/van",
+    "from": "Cagban Port",
+    "to": "hotel",
+    "duration_min": 20,
+    "schedule": "'5 to 20 minutes... depending on where you stay'.",
+    "source": "https://myboracayguide.com/info/boracay-airport"
+   },
+   {
+    "mode": "road (bus/van) - Kalibo alternative",
+    "from": "Kalibo airport (KLO)",
+    "to": "Caticlan Jetty Port",
+    "duration_min": 120,
+    "schedule": "'about 2 hours by road' (myboracayguide); Rome2rio: Island Star Express bus ~1 h 30 min (about hourly), Southwest ~1 h 45 min (about every 30 min).",
+    "source": [
+     "https://myboracayguide.com/info/boracay-airport",
+     "https://www.rome2rio.com/s/Kalibo/Caticlan-Jetty-Port"
+    ]
+   }
+  ],
+  "total_transfer_min": 45,
+  "typical_wait_note": "MPH: 'From landing to your hotel takes 45 to 60 minutes' (incl. 10-20 min registration). MPH is domestic-only (no international flights since Royal Air Philippines stopped in Jan 2026), so international arrivals connect via Manila/Cebu/Clark or fly to Kalibo. Kalibo route: ~120 + 15 + 20 = 155 min vehicle time, ~175 min with port formalities.",
+  "total_with_min_connection_min": 60,
+  "sources": [
+   "https://myboracayguide.com/info/boracay-airport",
+   "https://www.rome2rio.com/s/Kalibo/Caticlan-Jetty-Port"
+  ],
+  "gaps": "Boat operating hours: no authoritative source (third-party claims range from 05:30-19:00 to after dark). myboracayguide is a commercial local transfer operator's guide. accessed 2026-12-21"
+ },
+ {
+  "tag": "musandam_khasab",
+  "description": "Musandam (Khasab): (a) scheduled flights to Khasab (KHS) from Muscat; (b) road from Dubai (DXB) via the Al Darah (UAE) / Tibat (Oman) border.",
+  "legs": [
+   {
+    "mode": "scheduled flight (Oman Air)",
+    "from": "Muscat (MCT)",
+    "to": "Khasab (KHS)",
+    "duration_min": 65,
+    "schedule": "FlightConnections (accessed 2026-12-21): only Oman Air operates nonstop MCT-KHS; 5 times a week; departures 08:35-15:05; flight time 1 h 5 min. Times of Oman (16 Apr 2026): Oman Air resumed direct Muscat-Khasab flights from 18 Apr 2026. No SalamAir nonstop listed.",
+    "source": [
+     "https://www.flightconnections.com/flights-from-mct-to-khs",
+     "https://timesofoman.com/article/170692-flights-resume-from-muscat-to-khasab-bahrain-dubai-and-sharjah"
+    ]
+   },
+   {
+    "mode": "road (self-drive/transfer) via Al Darah-Tibat",
+    "from": "Dubai",
+    "to": "Khasab",
+    "duration_min": 180,
+    "schedule": "Operator guide: Dubai->RAK ~1.5 h, RAK->Al Dara border ~30 min, border crossing 15-45 min, border->Khasab ~45 min; 'Total: ~3 hours (without border delays)'; busy weekends (Thu evening/Fri morning) up to 1.5 h at the border. Rome2rio: drive ~2 h 20 m (search-result figure).",
+    "source": [
+     "https://bookmusandam.netlify.app/blog/dubai-to-khasab-drive",
+     "https://www.rome2rio.com/s/Dubai/Khasab"
+    ]
+   }
+  ],
+  "total_transfer_min": 165,
+  "typical_wait_note": "Road: driving ~165 min (90+30+45) + border 15-45 min (up to 90 at weekends) = ~3-3.5 h from Dubai; on demand. Air: from MCT 65 min but only ~5 flights/week, so it needs a connection at Muscat.",
+  "total_with_min_connection_min": 180,
+  "sources": [
+   "https://www.flightconnections.com/flights-from-mct-to-khs",
+   "https://timesofoman.com/article/170692-flights-resume-from-muscat-to-khasab-bahrain-dubai-and-sharjah",
+   "https://bookmusandam.netlify.app/blog/dubai-to-khasab-drive",
+   "https://www.rome2rio.com/s/Dubai/Khasab"
+  ],
+  "gaps": "The road time comes from a commercial operator blog (bookmusandam) and a route planner; there's no official source. The Tibat border's opening hours aren't confirmed by an official source. 2027 Oman Air KHS schedule: no data (current aggregator schedule used). DXB immigration not included. accessed 2026-12-21"
+ },
+ {
+  "tag": "maldives_gan",
+  "description": "Gan (GAN), Addu atoll, Maldives: international and domestic access.",
+  "legs": [
+   {
+    "mode": "international flight (SriLankan)",
+    "from": "Colombo (CMB)",
+    "to": "Gan (GAN)",
+    "duration_min": 110,
+    "schedule": "FlightConnections: only SriLankan operates CMB-GAN, 3 times a week, all departing 12:20, flight time 1 h 50 min (return GAN dep 14:40). SriLankan release (3 Dec 2026) marks 10 years of Gan service.",
+    "source": [
+     "https://www.flightconnections.com/flights-from-cmb-to-gan",
+     "https://www.flightconnections.com/flights-from-gan-to-cmb",
+     "https://www.srilankan.com/de_de/Corporate/news-details/651"
+    ]
+   },
+   {
+    "mode": "domestic flight (Maldivian)",
+    "from": "Malé (MLE)",
+    "to": "Gan (GAN)",
+    "duration_min": 70,
+    "schedule": "FlightConnections: only Maldivian operates MLE-GAN nonstop, 26 times a week (~4/day), departures 02:15-23:30, fastest 1 h 10 min; GAN->MLE listed at 1 h 35 min (19/week). Some services route via Kooddoo (longer).",
+    "source": [
+     "https://www.flightconnections.com/flights-from-mle-to-gan",
+     "https://www.flightconnections.com/flights-from-gan-to-mle"
+    ]
+   }
+  ],
+  "total_transfer_min": 70,
+  "typical_wait_note": "GAN has international service only from Colombo (3x weekly, SriLankan); no Gulf or other international routes were found. Otherwise connect at MLE to a domestic flight (70-95 min; ~4/day). MLE international-to-domestic minimum connection time: no data.",
+  "total_with_min_connection_min": null,
+  "sources": [
+   "https://www.flightconnections.com/flights-from-cmb-to-gan",
+   "https://www.flightconnections.com/flights-from-gan-to-cmb",
+   "https://www.flightconnections.com/flights-from-mle-to-gan",
+   "https://www.flightconnections.com/flights-from-gan-to-mle",
+   "https://www.srilankan.com/de_de/Corporate/news-details/651"
+  ],
+  "gaps": "I couldn't fully confirm that GAN has no other international routes, because the FlightConnections GAN airport page returned 404 and FlightsFrom was blocked. Resort transfer from Gan (e.g. Addu resorts) wasn't researched. accessed 2026-12-21"
+ },
+ {
+  "tag": "sabi_sand",
+  "description": "Sabi Sand (Kruger): Johannesburg (JNB) or Cape Town (CPT) -> Skukuza (SZK) or Kruger Mpumalanga (MQP/KMIA) -> road to Sabi Sand lodges; or Federal Air shuttle JNB -> Sabi Sand airstrip.",
+  "legs": [
+   {
+    "mode": "scheduled flight (Airlink)",
+    "from": "JNB",
+    "to": "Skukuza (SZK)",
+    "duration_min": 60,
+    "schedule": "FlightConnections: Airlink only; 11 times a week (~2/day); departures 10:05-13:05; 1 h. CPT-SZK: Airlink, daily at 10:30, 2 h 25 min.",
+    "source": [
+     "https://www.flightconnections.com/flights-from-jnb-to-szk",
+     "https://www.flightconnections.com/flights-from-cpt-to-szk"
+    ]
+   },
+   {
+    "mode": "road",
+    "from": "Skukuza airport",
+    "to": "Sabi Sand lodge (Sabi Sabi)",
+    "duration_min": 90,
+    "schedule": "Sabi Sabi 2026-27: 'Allow for approximately 90 minutes for transfers to and from Skukuza Airport.' (Ulusaba: SZK 1 h 45 min, per search result.)",
+    "source": [
+     "https://www.sabisabi.com/application/files/3217/8248/4760/Getting_to_SabiSabi_2026-2027-june.pdf",
+     "https://virginlimitededition.com/media/33spsaqu/ulusaba-getting-here-240225.pdf"
+    ]
+   },
+   {
+    "mode": "scheduled flight (Airlink) - alternative",
+    "from": "JNB",
+    "to": "Kruger Mpumalanga (MQP)",
+    "duration_min": 55,
+    "schedule": "FlightConnections: 36 times a week (~5/day), 07:00-18:10, 55 min, 2 airlines incl. Airlink; CPT-MQP 18/week, 07:50-12:15, 2 h 20 min.",
+    "source": [
+     "https://www.flightconnections.com/flights-from-jnb-to-mqp",
+     "https://www.flightconnections.com/flights-from-cpt-to-mqp"
+    ]
+   },
+   {
+    "mode": "road - MQP alternative",
+    "from": "KMIA (MQP)",
+    "to": "Sabi Sand lodge",
+    "duration_min": 90,
+    "schedule": "Sabi Sabi: 'For KMIA / Nelspruit Transfers allow for a minimum of 1.5 hours travel time'. Ulusaba: 2 h; Londolozi: 2.5 h (search results).",
+    "source": [
+     "https://www.sabisabi.com/application/files/3217/8248/4760/Getting_to_SabiSabi_2026-2027-june.pdf",
+     "https://virginlimitededition.com/media/33spsaqu/ulusaba-getting-here-240225.pdf",
+     "https://www.londolozi.com/en/contact/directions-and-map"
+    ]
+   },
+   {
+    "mode": "Federal Air shuttle - alternative",
+    "from": "JNB (Federal Air terminal)",
+    "to": "Sabi Sabi airstrip",
+    "duration_min": 90,
+    "schedule": "Federal Air 2026 (valid 1 Jan-31 Dec 2026), daily: dep JNB 11:30 arr 13:00; dep 13:00 arr 14:30. Latest check-in 1 h before; times may vary up to 1 h for connecting guests. KMIA->Sabi Sabi air hop ~13:00-15:00 (approx.).",
+    "source": "https://www.sabisabi.com/application/files/9017/7314/1450/Federal_Air_Shuttle_Rates_-_2026.pdf"
+   },
+   {
+    "mode": "lodge road transfer",
+    "from": "Sabi Sabi airstrip",
+    "to": "Sabi Sabi lodges",
+    "duration_min": 30,
+    "schedule": "Airstrip to Earth 10 min, Bush/Little Bush 30 min, Selati 45 min.",
+    "source": "https://www.sabisabi.com/application/files/3217/8248/4760/Getting_to_SabiSabi_2026-2027-june.pdf"
+   }
+  ],
+  "total_transfer_min": 120,
+  "typical_wait_note": "Fastest vehicle time from JNB: Federal Air 90 + airstrip-lodge 10-45 (30) = 120 min; Airlink via SZK 60 + 90 = 150 min; via MQP 55 + 90 = 145 min (or 2-2.5 h road for some lodges). Fixed departures: Federal Air 11:30/13:00 (check-in 1 h before), Airlink JNB-SZK 10:05-13:05 only (so a late-morning landing at JNB is needed); JNB-MQP flights run all day. JNB international-to-domestic minimum connection: no published figure; with the screen's 90-min assumption, total ~210 min.",
+  "total_with_min_connection_min": 210,
+  "sources": [
+   "https://www.flightconnections.com/flights-from-jnb-to-szk",
+   "https://www.flightconnections.com/flights-from-cpt-to-szk",
+   "https://www.flightconnections.com/flights-from-jnb-to-mqp",
+   "https://www.flightconnections.com/flights-from-cpt-to-mqp",
+   "https://www.sabisabi.com/application/files/3217/8248/4760/Getting_to_SabiSabi_2026-2027-june.pdf",
+   "https://www.sabisabi.com/application/files/9017/7314/1450/Federal_Air_Shuttle_Rates_-_2026.pdf",
+   "https://virginlimitededition.com/media/33spsaqu/ulusaba-getting-here-240225.pdf",
+   "https://www.londolozi.com/en/contact/directions-and-map"
+  ],
+  "gaps": "The second JNB-MQP airline isn't named on the page read. The 2027 Federal Air timetable isn't published (2026 used). Ulusaba/Londolozi figures are from search-result quotations; their pages weren't opened. The JNB connection time is an assumption (90 min), not published. accessed 2026-12-21"
+ }
+]

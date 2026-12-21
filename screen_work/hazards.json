@@ -1,0 +1,2681 @@
+{
+ "dubai": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon/wet-season onset in any period: UAE rain mostly Dec–Mar (winter) – https://en.wikipedia.org/wiki/Fujairah ; https://en.wikipedia.org/wiki/Climate_of_Oman (no NCM climatology page retrieved)"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United Arab Emirates).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United Arab Emirates; data updated 23 Apr 2025)"
+  }
+ },
+ "abudhabi": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon/wet-season onset in any period: UAE rain mostly Dec–Mar (winter) – https://en.wikipedia.org/wiki/Fujairah ; https://en.wikipedia.org/wiki/Climate_of_Oman (no NCM climatology page retrieved)"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United Arab Emirates).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United Arab Emirates; data updated 23 Apr 2025)"
+  }
+ },
+ "rak": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon/wet-season onset in any period: UAE rain mostly Dec–Mar (winter) – https://en.wikipedia.org/wiki/Fujairah ; https://en.wikipedia.org/wiki/Climate_of_Oman (no NCM climatology page retrieved)"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United Arab Emirates).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United Arab Emirates; data updated 23 Apr 2025)"
+  }
+ },
+ "fujairah": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon/wet-season onset in any period: UAE rain mostly Dec–Mar (winter) – https://en.wikipedia.org/wiki/Fujairah ; https://en.wikipedia.org/wiki/Climate_of_Oman (no NCM climatology page retrieved)"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United Arab Emirates).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United Arab Emirates; data updated 23 Apr 2025)"
+  }
+ },
+ "doha": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: rainfall 'confined to the winter months' – https://en.wikipedia.org/wiki/Climate_of_Qatar"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Qatar).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Qatar; data updated 23 Apr 2025)"
+  }
+ },
+ "muscat": {
+  "monsoon": {
+   "P1": "Tail of light winter-rain period (Dec–Apr); not a monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Muscat rain falls mostly Dec–Apr, May–Nov only traces – https://en.wikipedia.org/wiki/Muscat"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Oman; data updated 23 Apr 2025)"
+  }
+ },
+ "salalah": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Khareef (SW monsoon) normally begins ~21 June, i.e. ~3 weeks after P3 – not under way in any period.",
+   "source": "https://timesofoman.com/article/173241-dhofars-khareef-season-begins-tomorrow-as-oman-prepares-for-surge-in-visitors ; https://www.accuweather.com/en/weather-blogs/international/khareef-season-explained-and-outlook-for-2020/736507"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging dust/haze in these periods (no data)"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Oman; data updated 23 Apr 2025)"
+  }
+ },
+ "khasab": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: precipitation mostly Dec–Mar – https://en.wikipedia.org/wiki/Khasab"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Oman; data updated 23 Apr 2025)"
+  }
+ },
+ "nizwa": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: interior Oman precipitation falls mid/late winter – https://en.wikipedia.org/wiki/Climate_of_Oman"
+  },
+  "haze_dust": {
+   "P1": "Spring dust storms (Feb–Mar season tail).",
+   "P2": "",
+   "P3": "Summer shamal typically begins ~30 May (end of period).",
+   "source": "UAE: EAD says dust storms often occur Feb–Mar and Jun–Aug – https://www.thenationalnews.com/uae/environment/dust-storms-prompt-concerns-over-uae-s-air-quality-1.755594 ; summer shamal typically begins ~30 May – https://science.nasa.gov/earth/earth-observatory/sandy-shamal-season-92522/"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Oman; data updated 23 Apr 2025)"
+  }
+ },
+ "aqaba": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon applies; no Jordan Met climatology retrieved for Aqaba/Petra (no data on exact rain-season dates)"
+  },
+  "haze_dust": {
+   "P1": "Spring khamsin/dust storms possible.",
+   "P2": "Spring dust-storm peak (April).",
+   "P3": "Khamsin dust episodes still possible (JMD warnings in May 2026).",
+   "source": "Jordan: 'most spring dust storms occur in April' (NASA); Red Sea lows bring dust storms in spring – https://science.nasa.gov/earth/earth-observatory/mediterranean-dust-storm ; https://petra.gov.jo/gravity/index.php/en/news/strong-winds-dust-sweep-across-kingdom-ahead-of-cooler-thursday"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Jordan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Jordan; data updated 23 Apr 2025)"
+  }
+ },
+ "petra": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon applies; no Jordan Met climatology retrieved for Aqaba/Petra (no data on exact rain-season dates)"
+  },
+  "haze_dust": {
+   "P1": "Spring khamsin/dust storms possible.",
+   "P2": "Spring dust-storm peak (April).",
+   "P3": "Khamsin dust episodes still possible (JMD warnings in May 2026).",
+   "source": "Jordan: 'most spring dust storms occur in April' (NASA); Red Sea lows bring dust storms in spring – https://science.nasa.gov/earth/earth-observatory/mediterranean-dust-storm ; https://petra.gov.jo/gravity/index.php/en/news/strong-winds-dust-sweep-across-kingdom-ahead-of-cooler-thursday"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Jordan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Jordan; data updated 23 Apr 2025)"
+  }
+ },
+ "deadsea_jo": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: <50 mm/yr, rain in winter – https://en.wikipedia.org/wiki/Dead_Sea"
+  },
+  "haze_dust": {
+   "P1": "Spring khamsin/dust storms possible.",
+   "P2": "Spring dust-storm peak (April).",
+   "P3": "Khamsin dust episodes still possible (JMD warnings in May 2026).",
+   "source": "Jordan: 'most spring dust storms occur in April' (NASA); Red Sea lows bring dust storms in spring – https://science.nasa.gov/earth/earth-observatory/mediterranean-dust-storm ; https://petra.gov.jo/gravity/index.php/en/news/strong-winds-dust-sweep-across-kingdom-ahead-of-cooler-thursday"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Jordan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Jordan; data updated 23 Apr 2025)"
+  }
+ },
+ "sharm": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "dahab": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "hurghada": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "marsaalam": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "luxor": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "aswan": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "cairo": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: Egypt's rain falls mostly in winter (north coast Oct–Mar); hot desert – https://en.wikipedia.org/wiki/Egypt"
+  },
+  "haze_dust": {
+   "P1": "Khamsin dust-storm season (Mar–May).",
+   "P2": "Khamsin season (April typical peak).",
+   "P3": "Khamsin season (Mar–Jun).",
+   "source": "Khamsin: hot dusty S/SW wind 'sometime from March to June' – https://en.wikipedia.org/wiki/Climate_of_Egypt ; usually April – https://en.wikipedia.org/wiki/Khamsin ; EMA warnings e.g. Apr 2025 – https://english.ahram.org.eg/News/545393.aspx"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Egypt).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Egypt; data updated 23 Apr 2025)"
+  }
+ },
+ "paphos": {
+  "monsoon": {
+   "P1": "Tail end of winter rainy season (Nov–mid-Mar); spring transition.",
+   "P2": "",
+   "P3": "",
+   "source": "Cyprus: 'rainy, rather changeable winters from November to mid-March', dry summer from mid-May – https://en.wikipedia.org/wiki/Climate_of_Cyprus ; https://climateknowledgeportal.worldbank.org/node/1343"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Cyprus).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Cyprus; data updated 23 Apr 2025)"
+  }
+ },
+ "ayianapa": {
+  "monsoon": {
+   "P1": "Tail end of winter rainy season (Nov–mid-Mar); spring transition.",
+   "P2": "",
+   "P3": "",
+   "source": "Cyprus: 'rainy, rather changeable winters from November to mid-March', dry summer from mid-May – https://en.wikipedia.org/wiki/Climate_of_Cyprus ; https://climateknowledgeportal.worldbank.org/node/1343"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Cyprus).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Cyprus; data updated 23 Apr 2025)"
+  }
+ },
+ "rhodes": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "heraklion": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "chania": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "kos": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "santorini": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "mykonos": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "corfu": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "athens": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter wet season (rain falls mainly in winter); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Greece (summers sunny and dry; precipitation concentrated in cool season) – no Greek met-service onset/cessation dates found"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "antalya": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter rainy season ('mild, rainy winters'); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Turkey"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Türkiye (Turkey)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Türkiye (Turkey); data updated 23 Apr 2025)"
+  }
+ },
+ "kas": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter rainy season ('mild, rainy winters'); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Turkey"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Türkiye (Turkey)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Türkiye (Turkey); data updated 23 Apr 2025)"
+  }
+ },
+ "fethiye": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter rainy season ('mild, rainy winters'); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Turkey"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Türkiye (Turkey)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Türkiye (Turkey); data updated 23 Apr 2025)"
+  }
+ },
+ "bodrum": {
+  "monsoon": {
+   "P1": "Late in the Mediterranean winter rainy season ('mild, rainy winters'); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Turkey"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust episodes (spring peak in E. Med).",
+   "P2": "Saharan dust episodes (spring peak).",
+   "P3": "Saharan dust episodes (spring peak).",
+   "source": "Saharan dust transport 'peaks in spring over the eastern basin' – https://acp.copernicus.org/articles/26/12395/2026/ ; Cyprus: spring peak – https://cao.cyi.ac.cy/wp-content/uploads/Achilleos.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Türkiye (Turkey)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Türkiye (Turkey); data updated 23 Apr 2025)"
+  }
+ },
+ "cappadocia": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Central Anatolian steppe; no monsoon/wet-season onset applies – no specific source found (no data on spring rainfall regime)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging dust/haze for inland Cappadocia (no data)"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Türkiye (Turkey)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Türkiye (Turkey); data updated 23 Apr 2025)"
+  }
+ },
+ "malta": {
+  "monsoon": {
+   "P1": "Late in winter wet season ('Rain occurs mainly in winter'); no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Malta"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust (calima) events, mostly in spring.",
+   "P2": "Saharan dust events (spring).",
+   "P3": "Saharan dust events (spring).",
+   "source": "https://en.wikipedia.org/wiki/Calima_(Saharan_sand) (affects Malta, Sicily, Crete 'mostly during the spring months')"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Malta).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Malta; data updated 23 Apr 2025)"
+  }
+ },
+ "marrakech": {
+  "monsoon": {
+   "P1": "Rainy season (Nov–Mar) just ending.",
+   "P2": "",
+   "P3": "",
+   "source": "Morocco: 'rainy season ... concentrated between November and March' – https://en.wikipedia.org/wiki/Climate_of_Morocco"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust storms: spring is peak season (DGM).",
+   "P2": "Spring dust-storm season.",
+   "P3": "Spring dust-storm season.",
+   "source": "Morocco DGM via https://en.yabiladi.com/articles/details/191471/whatsapp:/send ; NASA – https://science.nasa.gov/earth/earth-observatory/march-of-the-harmattan/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Morocco).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Morocco; data updated 23 Apr 2025)"
+  }
+ },
+ "agadir": {
+  "monsoon": {
+   "P1": "Rainy season (Nov–Mar) just ending.",
+   "P2": "",
+   "P3": "",
+   "source": "Morocco: 'rainy season ... concentrated between November and March' – https://en.wikipedia.org/wiki/Climate_of_Morocco"
+  },
+  "haze_dust": {
+   "P1": "Saharan dust storms: spring is peak season (DGM).",
+   "P2": "Spring dust-storm season.",
+   "P3": "Spring dust-storm season.",
+   "source": "Morocco DGM via https://en.yabiladi.com/articles/details/191471/whatsapp:/send ; NASA – https://science.nasa.gov/earth/earth-observatory/march-of-the-harmattan/"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Morocco).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Morocco; data updated 23 Apr 2025)"
+  }
+ },
+ "djerba": {
+  "monsoon": {
+   "P1": "Late in mild-rainy-winter season; no monsoon.",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Tunisia"
+  },
+  "haze_dust": {
+   "P1": "Sirocco/ghibli dust winds most common in spring.",
+   "P2": "Sirocco season (spring).",
+   "P3": "Sirocco season (spring).",
+   "source": "https://skybrary.aero/articles/sirocco (gale-force sirocco most common in spring)"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Tunisia).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Tunisia; data updated 23 Apr 2025)"
+  }
+ },
+ "tenerife": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon applies; no AEMET seasonal definition retrieved (no data on exact winter-rain cessation)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Calima occurs on ~40% of days in the Canaries but no month-specific source found – https://m.murciatoday.com/the-canary-islands-are-now-experiencing-calima-on-almost-five-months-of-the-year-and-its-getting-worse_1000271778-a.html (no data on period frequency)"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Canary Islands (Spain)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Canary Islands (Spain); data updated 23 Apr 2025)"
+  }
+ },
+ "grancanaria": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon applies; no AEMET seasonal definition retrieved (no data on exact winter-rain cessation)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Calima occurs on ~40% of days in the Canaries but no month-specific source found – https://m.murciatoday.com/the-canary-islands-are-now-experiencing-calima-on-almost-five-months-of-the-year-and-its-getting-worse_1000271778-a.html (no data on period frequency)"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Canary Islands (Spain)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Canary Islands (Spain); data updated 23 Apr 2025)"
+  }
+ },
+ "lanzarote": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No monsoon applies; no AEMET seasonal definition retrieved (no data on exact winter-rain cessation)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Calima occurs on ~40% of days in the Canaries but no month-specific source found – https://m.murciatoday.com/the-canary-islands-are-now-experiencing-calima-on-almost-five-months-of-the-year-and-its-getting-worse_1000271778-a.html (no data on period frequency)"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Canary Islands (Spain)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Canary Islands (Spain); data updated 23 Apr 2025)"
+  }
+ },
+ "madeira": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet-season onset: 'Mediterranean summer droughts and winter rain' – https://en.wikipedia.org/wiki/Madeira"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Calima occurs on ~40% of days in the Canaries but no month-specific source found – https://m.murciatoday.com/the-canary-islands-are-now-experiencing-calima-on-almost-five-months-of-the-year-and-its-getting-worse_1000271778-a.html (no data on period frequency)"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Madeira Islands (Portugal)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Madeira Islands (Portugal); data updated 23 Apr 2025)"
+  }
+ },
+ "sal": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Cape Verde rainy season Jul/Aug–Oct (after all periods) – https://climateknowledgeportal.worldbank.org/country/cape-verde/climate-data-historical ; https://www.climatestotravel.com/climate/cape-verde"
+  },
+  "haze_dust": {
+   "P1": "Harmattan/'bruma seca' Saharan dust season (Nov–Mar; Dec–Apr per one source).",
+   "P2": "Possible tail of bruma seca (to April per one source).",
+   "P3": "",
+   "source": "https://www.climatestotravel.com/climate/cape-verde ; https://www.yachtmollymawk.com/?p=2871"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Cape Verde).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Cape Verde; data updated 23 Apr 2025)"
+  }
+ },
+ "zanzibar": {
+  "monsoon": {
+   "P1": "Masika long rains starting/under way (Mar–May).",
+   "P2": "Masika at/near peak (April usually wettest per climate guides).",
+   "P3": "Masika continuing, easing toward end of May.",
+   "source": "TMA: Masika rains Mar–May over bimodal areas (Lake Victoria Basin incl. Mara region; NE Highlands Arusha/Manyara/Kilimanjaro; Northern Coast incl. Zanzibar); NE Highlands onset normally 2nd–3rd week of March; cessation ~4th week May/1st week June – https://allafrica.com/stories/202602060367.html ; https://wamis.org/wamis/wp-content/uploads/2024/07/TMA-Seasonal-Agromet-bulletin-for-March-to-May-2024-MAM.pdf ; https://www.climatestotravel.com/climate/zanzibar"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Tanzania: 'All areas below 1,800 m elevation'; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Tanzania; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/tanzania.jpg"
+  }
+ },
+ "diani": {
+  "monsoon": {
+   "P1": "Long rains under way (MAM main season; S Coast onset typically late Feb–Mar).",
+   "P2": "Long rains under way, building to coastal peak.",
+   "P3": "Long rains at peak: KMD says Coast peak is in May (rains can continue into June).",
+   "source": "KMD MAM 2026 outlook (1991–2020 climatology: Mar–May is the main 'Long Rains' season; peak April except Coast, where peak is May) – https://meteo.go.ke/documents/2537/March-April-May_MAM_2026_Seasonal_Weather_Forecast.pdf ; onset criteria/dates – https://meteo.go.ke/documents/2706/MAM_2026_Season_forecast_Onset_Update.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Kenya: 'All areas (including game parks) <2,500 m elevation'; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Kenya; data updated 23 Apr 2025)"
+  }
+ },
+ "mara": {
+  "monsoon": {
+   "P1": "Long rains under way (MAM main rainy season).",
+   "P2": "Long rains at peak (KMD: peak in April for most regions).",
+   "P3": "Long rains continuing/easing; cessation typically late May.",
+   "source": "KMD MAM 2026 outlook (1991–2020 climatology: Mar–May is the main 'Long Rains' season; peak April except Coast, where peak is May) – https://meteo.go.ke/documents/2537/March-April-May_MAM_2026_Seasonal_Weather_Forecast.pdf ; onset criteria/dates – https://meteo.go.ke/documents/2706/MAM_2026_Season_forecast_Onset_Update.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Kenya: 'All areas (including game parks) <2,500 m elevation'; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Kenya; data updated 23 Apr 2025)"
+  }
+ },
+ "amboseli": {
+  "monsoon": {
+   "P1": "Long rains under way (MAM main rainy season).",
+   "P2": "Long rains at peak (KMD: peak in April for most regions).",
+   "P3": "Long rains continuing/easing; cessation typically late May.",
+   "source": "KMD MAM 2026 outlook (1991–2020 climatology: Mar–May is the main 'Long Rains' season; peak April except Coast, where peak is May) – https://meteo.go.ke/documents/2537/March-April-May_MAM_2026_Seasonal_Weather_Forecast.pdf ; onset criteria/dates – https://meteo.go.ke/documents/2706/MAM_2026_Season_forecast_Onset_Update.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Kenya: 'All areas (including game parks) <2,500 m elevation'; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Kenya; data updated 23 Apr 2025)"
+  }
+ },
+ "serengeti": {
+  "monsoon": {
+   "P1": "Masika under way (Lake Victoria Basin onset ~late Feb/early Mar).",
+   "P2": "Masika under way.",
+   "P3": "Masika ending (cessation ~4th week May/1st week June).",
+   "source": "TMA: Masika rains Mar–May over bimodal areas (Lake Victoria Basin incl. Mara region; NE Highlands Arusha/Manyara/Kilimanjaro; Northern Coast incl. Zanzibar); NE Highlands onset normally 2nd–3rd week of March; cessation ~4th week May/1st week June – https://allafrica.com/stories/202602060367.html ; https://wamis.org/wamis/wp-content/uploads/2024/07/TMA-Seasonal-Agromet-bulletin-for-March-to-May-2024-MAM.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Tanzania: 'All areas below 1,800 m elevation'; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Tanzania; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/tanzania.jpg"
+  }
+ },
+ "tarangire": {
+  "monsoon": {
+   "P1": "Masika onset normally 2nd–3rd week of March (NE Highlands) – starts just before/at P1.",
+   "P2": "Masika under way.",
+   "P3": "Masika ending (cessation ~4th week May/1st week June).",
+   "source": "TMA: Masika rains Mar–May over bimodal areas (Lake Victoria Basin incl. Mara region; NE Highlands Arusha/Manyara/Kilimanjaro; Northern Coast incl. Zanzibar); NE Highlands onset normally 2nd–3rd week of March; cessation ~4th week May/1st week June – https://allafrica.com/stories/202602060367.html ; https://wamis.org/wamis/wp-content/uploads/2024/07/TMA-Seasonal-Agromet-bulletin-for-March-to-May-2024-MAM.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Tanzania: 'All areas below 1,800 m elevation' (Tarangire and Ngorongoro crater floor are below 1,800 m; crater-rim lodges sit above it); chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Tanzania; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/tanzania.jpg"
+  }
+ },
+ "rwanda": {
+  "monsoon": {
+   "P1": "Long rainy season under way (Musanze onset ~20 Feb–2 Mar in 2025 outlook).",
+   "P2": "Long rains at peak (April is the wettest month).",
+   "P3": "Long rains ending (Musanze cessation 10–20 May in 2025 outlook; some years into June).",
+   "source": "Meteo Rwanda MAM 2025 forecast – https://meteorwanda.gov.rw/fileadmin/user_upload/MAM_2025_SEASONAL_FORECAST.pdf ; https://www.meteorwanda.gov.rw/fileadmin/user_upload/Weather_Forecast_for_April_2024_Final.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Rwanda: transmission 'All'; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Rwanda; data updated 23 Apr 2025)"
+  }
+ },
+ "kruger": {
+  "monsoon": {
+   "P1": "End of summer rainy season (SANParks: rains Oct–Mar/Apr).",
+   "P2": "",
+   "P3": "",
+   "source": "SANParks – https://www.sanparks.org/parks/kruger/tourism/climate.php"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC South Africa lists 'Mpumalanga Province: Ehlanzeni District' and 'Kruger National Park' (Sabi Sand lies in Ehlanzeni, adjoining Kruger); chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: South Africa; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/south-africa.jpg"
+  }
+ },
+ "capetown": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Winter rainfall season (May–Aug/Sep) begins – rain increasing in late May.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_South_Africa ('gentle rain falls from May to August'); https://open.uct.ac.za/bitstreams/e59c98ef-7336-4fec-a0f7-9b45f8e58b25/download (winter May–Sep)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Western Cape is not among South Africa's listed transmission areas (risk only along the Mozambique/Zimbabwe borders, KZN uMkhanyakude etc.).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: South Africa; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/south-africa.jpg"
+  }
+ },
+ "durban": {
+  "monsoon": {
+   "P1": "Late summer rainfall season (summer-rainfall region).",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_South_Africa – no SAWS onset/cessation dates found for Durban"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: eThekwini (Durban/Umhlanga) is not among the listed KwaZulu-Natal transmission districts (uMkhanyakude; King Cetshwayo and Zululand few cases).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: South Africa; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/south-africa.jpg"
+  }
+ },
+ "okavango": {
+  "monsoon": {
+   "P1": "End of rainy season (Oct–Mar/Apr; April transitional).",
+   "P2": "",
+   "P3": "",
+   "source": "Botswana Tourism – https://botswanatourism.co.bw/climate ; DMS 2024/25 outlook (season Oct–Mar) – https://www.meteo.gov.bw/dms/download/bdms_bulletin_seasonal_rainfall/seasonal_rainfall_outlook_statement.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Botswana lists Ngamiland and Okavango districts; chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Botswana; data updated 23 Apr 2025)"
+  }
+ },
+ "chobe": {
+  "monsoon": {
+   "P1": "End of rainy season (Oct–Mar/Apr; April transitional).",
+   "P2": "",
+   "P3": "",
+   "source": "Botswana Tourism – https://botswanatourism.co.bw/climate ; DMS 2024/25 outlook (season Oct–Mar) – https://www.meteo.gov.bw/dms/download/bdms_bulletin_seasonal_rainfall/seasonal_rainfall_outlook_statement.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Botswana lists 'Chobe (including Chobe National Park)'; chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Botswana; data updated 23 Apr 2025)"
+  }
+ },
+ "vicfalls": {
+  "monsoon": {
+   "P1": "End of rainy season (Nov–Apr).",
+   "P2": "Rains ending (April last rainy month).",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Zambia (rainy season November to April) – no Zimbabwe MSD source found"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Zimbabwe: 'All' and Zambia: 'All'; chemoprophylaxis recommended in both.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Zimbabwe; data updated 23 Apr 2025); https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Zambia; data updated 23 Apr 2025)"
+  }
+ },
+ "luangwa": {
+  "monsoon": {
+   "P1": "End of rainy season (Nov–Apr).",
+   "P2": "Rains ending (April last rainy month).",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Zambia (rainy season November to April) – no Zimbabwe MSD source found"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Zambia: transmission 'All'; chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Zambia; data updated 23 Apr 2025)"
+  }
+ },
+ "etosha": {
+  "monsoon": {
+   "P1": "End of rainy season (Nov–Apr).",
+   "P2": "April = transition to dry season.",
+   "P3": "",
+   "source": "https://www.roughguides.com/namibia/best-time-to-visit-etosha-national-park/ ; https://www.intrepidtravel.com/en/namibia/best-time-to-visit-namibia (travel sources; no Namibia Met Service page found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: Etosha lies in Kunene/Oshana/Oshikoto/Otjozondjupa, all CDC-listed regions; CDC map shades them 'Chemoprophylaxis and mosquito avoidance recommended'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Namibia; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/namibia.jpg"
+  }
+ },
+ "sossusvlei": {
+  "monsoon": {
+   "P1": "Rainy season (Nov–Apr) nominally applies but rainfall in the Namib is very low.",
+   "P2": "",
+   "P3": "",
+   "source": "https://www.intrepidtravel.com/en/namibia/best-time-to-visit-namibia (travel source)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: Sossusvlei (Hardap region) is in CDC's 'Rare in other parts of the country' category; map: 'Mosquito avoidance only recommended'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Namibia; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/namibia.jpg"
+  }
+ },
+ "vilanculos": {
+  "monsoon": {
+   "P1": "End of rainy season (INAM: southern zone climatologically ends in March).",
+   "P2": "",
+   "P3": "",
+   "source": "INAM via https://clubofmozambique.com/news/mozambique-2025-26-rainy-season-started-earlier-across-the-country-inam/ ; https://www.expertafrica.com/mozambique/info/mozambique-weather-and-climate"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Mozambique: transmission 'All'; chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mozambique; data updated 23 Apr 2025)"
+  }
+ },
+ "nosybe": {
+  "monsoon": {
+   "P1": "Wet season (Nov–Apr) under way, ending.",
+   "P2": "Wet season tail / transition (dry season from Apr–May).",
+   "P3": "",
+   "source": "https://climatestotravel.com/climate/madagascar/nosy-be (travel climate guide; no Madagascar met-service page found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Madagascar: 'All; except in Antananarivo'; chemoprophylaxis recommended outside Antananarivo.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Madagascar; data updated 23 Apr 2025)"
+  }
+ },
+ "mauritius_nw": {
+  "monsoon": {
+   "P1": "Summer rainy season (Nov–Apr; heaviest Dec–Mar) under way.",
+   "P2": "Summer season ending (May transitional).",
+   "P3": "",
+   "source": "https://climateknowledgeportal.worldbank.org/node/2553 ; https://weather.metoffice.gov.uk/travel/holiday-weather/africa/mauritius-weather"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Mauritius).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mauritius; data updated 23 Apr 2025)"
+  }
+ },
+ "mauritius_e": {
+  "monsoon": {
+   "P1": "Summer rainy season (Nov–Apr; heaviest Dec–Mar) under way.",
+   "P2": "Summer season ending (May transitional).",
+   "P3": "",
+   "source": "https://climateknowledgeportal.worldbank.org/node/2553 ; https://weather.metoffice.gov.uk/travel/holiday-weather/africa/mauritius-weather"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Mauritius).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mauritius; data updated 23 Apr 2025)"
+  }
+ },
+ "reunion": {
+  "monsoon": {
+   "P1": "Rainy season (Nov/Dec–Apr) under way; west coast much drier than east.",
+   "P2": "Rainy season ending (dry season May–Nov).",
+   "P3": "",
+   "source": "https://meteofrance.re/sites/default/files/files/editorial/Bulletin-Previ_saison-MFOI-202510.pdf ; https://www.lonelyplanet.fr/destinations/france/reunion/quand-partir"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Réunion (France)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Réunion (France); data updated 23 Apr 2025)"
+  }
+ },
+ "mahe": {
+  "monsoon": {
+   "P1": "NW monsoon (Dec–Mar) ending.",
+   "P2": "April inter-monsoon (calm transition).",
+   "P3": "SE trade-wind monsoon begins (May–Oct; drier, windier).",
+   "source": "Govt of Seychelles – https://www.gov.sc/GovernmentAgencies/natcesym/climate.ASPX ; https://www.jamstec.go.jp/cindy/materials/Report_from_Seychelles_20111122.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Seychelles).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Seychelles; data updated 23 Apr 2025)"
+  }
+ },
+ "praslin": {
+  "monsoon": {
+   "P1": "NW monsoon (Dec–Mar) ending.",
+   "P2": "April inter-monsoon (calm transition).",
+   "P3": "SE trade-wind monsoon begins (May–Oct; drier, windier).",
+   "source": "Govt of Seychelles – https://www.gov.sc/GovernmentAgencies/natcesym/climate.ASPX ; https://www.jamstec.go.jp/cindy/materials/Report_from_Seychelles_20111122.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Seychelles).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Seychelles; data updated 23 Apr 2025)"
+  }
+ },
+ "maldives_male": {
+  "monsoon": {
+   "P1": "",
+   "P2": "April transition month before SW monsoon.",
+   "P3": "SW (wet) monsoon 'Hulhangu' normally established from ~first week of May – under way.",
+   "source": "Maldives Met Service via ECMWF Newsletter 179: SW monsoon onset ~first week of May (NE monsoon Jan–Mar, April transitional) – https://www.ecmwf.int/en/newsletter/179/news/predicting-onset-monsoon-winds-over-maldives"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Maldives).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Maldives; data updated 23 Apr 2025)"
+  }
+ },
+ "maldives_baa": {
+  "monsoon": {
+   "P1": "",
+   "P2": "April transition month before SW monsoon.",
+   "P3": "SW (wet) monsoon 'Hulhangu' normally established from ~first week of May – under way.",
+   "source": "Maldives Met Service via ECMWF Newsletter 179: SW monsoon onset ~first week of May (NE monsoon Jan–Mar, April transitional) – https://www.ecmwf.int/en/newsletter/179/news/predicting-onset-monsoon-winds-over-maldives"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Maldives).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Maldives; data updated 23 Apr 2025)"
+  }
+ },
+ "maldives_addu": {
+  "monsoon": {
+   "P1": "",
+   "P2": "April transition month before SW monsoon.",
+   "P3": "SW (wet) monsoon 'Hulhangu' normally established from ~first week of May – under way.",
+   "source": "Maldives Met Service via ECMWF Newsletter 179: SW monsoon onset ~first week of May (NE monsoon Jan–Mar, April transitional) – https://www.ecmwf.int/en/newsletter/179/news/predicting-onset-monsoon-winds-over-maldives"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Maldives).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Maldives; data updated 23 Apr 2025)"
+  }
+ },
+ "srilanka_sw": {
+  "monsoon": {
+   "P1": "First inter-monsoon (Mar–Apr): afternoon thunderstorms.",
+   "P2": "First inter-monsoon (thunderstorms).",
+   "P3": "SW monsoon onset normally late May (2026: ~26–27 May; expected ~22 May) – wet season starting on SW coast.",
+   "source": "Sri Lanka Dept of Meteorology seasons (1st inter-monsoon Mar–Apr; SW monsoon May–Sep), cited in IMD Met monograph – https://mausam.imd.gov.in/responsive/pdf_viewer_css/met1/Chapter-7%20page%20155-173/Chapter-7.1.pdf ; 2026 onset ~26–27 May – https://www.dailymirror.lk/print/breaking-news/Southwest-monsoon-fully-established-Showery-conditions-to-continue-across-island/108-341373"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Sri Lanka).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Sri Lanka; data updated 23 Apr 2025)"
+  }
+ },
+ "srilanka_trinco": {
+  "monsoon": {
+   "P1": "First inter-monsoon (Mar–Apr) thunderstorms possible.",
+   "P2": "First inter-monsoon thunderstorms possible.",
+   "P3": "SW monsoon season begins late May; east coast is leeward (dry side) of SW monsoon.",
+   "source": "Sri Lanka Dept of Meteorology seasons (1st inter-monsoon Mar–Apr; SW monsoon May–Sep), cited in IMD Met monograph – https://mausam.imd.gov.in/responsive/pdf_viewer_css/met1/Chapter-7%20page%20155-173/Chapter-7.1.pdf ; 2026 onset ~26–27 May – https://www.dailymirror.lk/print/breaking-news/Southwest-monsoon-fully-established-Showery-conditions-to-continue-across-island/108-341373"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Sri Lanka).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Sri Lanka; data updated 23 Apr 2025)"
+  }
+ },
+ "srilanka_arugam": {
+  "monsoon": {
+   "P1": "First inter-monsoon (Mar–Apr) thunderstorms possible.",
+   "P2": "First inter-monsoon thunderstorms possible.",
+   "P3": "SW monsoon season begins late May; east coast is leeward (dry side) of SW monsoon.",
+   "source": "Sri Lanka Dept of Meteorology seasons (1st inter-monsoon Mar–Apr; SW monsoon May–Sep), cited in IMD Met monograph – https://mausam.imd.gov.in/responsive/pdf_viewer_css/met1/Chapter-7%20page%20155-173/Chapter-7.1.pdf ; 2026 onset ~26–27 May – https://www.dailymirror.lk/print/breaking-news/Southwest-monsoon-fully-established-Showery-conditions-to-continue-across-island/108-341373"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Sri Lanka).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Sri Lanka; data updated 23 Apr 2025)"
+  }
+ },
+ "sigiriya": {
+  "monsoon": {
+   "P1": "First inter-monsoon (Mar–Apr) thunderstorms.",
+   "P2": "First inter-monsoon thunderstorms.",
+   "P3": "SW monsoon season starts late May (central/dry zone less affected than SW).",
+   "source": "Sri Lanka Dept of Meteorology seasons (1st inter-monsoon Mar–Apr; SW monsoon May–Sep), cited in IMD Met monograph – https://mausam.imd.gov.in/responsive/pdf_viewer_css/met1/Chapter-7%20page%20155-173/Chapter-7.1.pdf ; 2026 onset ~26–27 May – https://www.dailymirror.lk/print/breaking-news/Southwest-monsoon-fully-established-Showery-conditions-to-continue-across-island/108-341373"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Sri Lanka).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Sri Lanka; data updated 23 Apr 2025)"
+  }
+ },
+ "goa": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "SW monsoon normal onset 7 June (one week after P3).",
+   "source": "IMD new normal onset dates (1961–2019): Thiruvananthapuram 1 Jun, Panjim (Goa) 7 Jun, Jaipur 1 Jul, Agra 30 Jun, Ajmer 1 Jul – https://pib.gov.in/PressReleasePage.aspx?PRID=1614696"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC India: 'Throughout the country' except areas >2,000 m; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: India; data updated 23 Apr 2025)"
+  }
+ },
+ "kerala": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Pre-monsoon thunderstorms (April–May main thunderstorm months).",
+   "P3": "Pre-monsoon showers; SW monsoon normal onset 1 June (within ~2 weeks after P3 ends; recent onsets as early as 24 May).",
+   "source": "IMD new normal onset dates (1961–2019): Thiruvananthapuram 1 Jun, Panjim (Goa) 7 Jun, Jaipur 1 Jul, Agra 30 Jun, Ajmer 1 Jul – https://pib.gov.in/PressReleasePage.aspx?PRID=1614696 ; https://mausam.imd.gov.in/Forecast/marquee_data/Special%20Press%20Release..pdf ; https://www.pressreader.com/india/the-hindu-thiruvananthapuram-9WWe/20240403/281758454303996"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC India: 'Throughout the country' except areas >2,000 m; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: India; data updated 23 Apr 2025)"
+  }
+ },
+ "jaipur": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "IMD new normal onset dates (1961–2019): Thiruvananthapuram 1 Jun, Panjim (Goa) 7 Jun, Jaipur 1 Jul, Agra 30 Jun, Ajmer 1 Jul – https://pib.gov.in/PressReleasePage.aspx?PRID=1614696 (monsoon onset ~30 Jun–1 Jul; Udaipur not in table – nearest Ajmer 1 Jul)"
+  },
+  "haze_dust": {
+   "P1": "Pre-monsoon dust-storm season (Mar–May).",
+   "P2": "Pre-monsoon dust storms (Rajasthan/Agra; e.g. 2 May 2018 Agra storm).",
+   "P3": "Pre-monsoon dust storms (season continues to June).",
+   "source": "Pre-monsoon dust storms/thunderstorms peak Mar–May (IMD officials quoted) – https://india.mongabay.com/2018/05/dust-storms-may-increase-in-india-due-to-climate-change/"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC India: 'Throughout the country' except areas >2,000 m; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: India; data updated 23 Apr 2025)"
+  }
+ },
+ "udaipur": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "IMD new normal onset dates (1961–2019): Thiruvananthapuram 1 Jun, Panjim (Goa) 7 Jun, Jaipur 1 Jul, Agra 30 Jun, Ajmer 1 Jul – https://pib.gov.in/PressReleasePage.aspx?PRID=1614696 (monsoon onset ~30 Jun–1 Jul; Udaipur not in table – nearest Ajmer 1 Jul)"
+  },
+  "haze_dust": {
+   "P1": "Pre-monsoon dust-storm season (Mar–May).",
+   "P2": "Pre-monsoon dust storms (Rajasthan/Agra; e.g. 2 May 2018 Agra storm).",
+   "P3": "Pre-monsoon dust storms (season continues to June).",
+   "source": "Pre-monsoon dust storms/thunderstorms peak Mar–May (IMD officials quoted) – https://india.mongabay.com/2018/05/dust-storms-may-increase-in-india-due-to-climate-change/"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC India: 'Throughout the country' except areas >2,000 m; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: India; data updated 23 Apr 2025)"
+  }
+ },
+ "agra": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "IMD new normal onset dates (1961–2019): Thiruvananthapuram 1 Jun, Panjim (Goa) 7 Jun, Jaipur 1 Jul, Agra 30 Jun, Ajmer 1 Jul – https://pib.gov.in/PressReleasePage.aspx?PRID=1614696 (monsoon onset ~30 Jun–1 Jul; Udaipur not in table – nearest Ajmer 1 Jul)"
+  },
+  "haze_dust": {
+   "P1": "Pre-monsoon dust-storm season (Mar–May).",
+   "P2": "Pre-monsoon dust storms (Rajasthan/Agra; e.g. 2 May 2018 Agra storm).",
+   "P3": "Pre-monsoon dust storms (season continues to June).",
+   "source": "Pre-monsoon dust storms/thunderstorms peak Mar–May (IMD officials quoted) – https://india.mongabay.com/2018/05/dust-storms-may-increase-in-india-due-to-climate-change/"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC India: 'Throughout the country' except areas >2,000 m; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: India; data updated 23 Apr 2025)"
+  }
+ },
+ "andaman": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "SW monsoon normal onset over S. Andaman Sea ~20 May and Port Blair ~21–22 May – starts during P3.",
+   "source": "https://www.skymetweather.com/content/climate-change/no-consensus-between-models-for-monsoon-onset-over-andaman-sea ; https://www.downtoearth.org.in/climate-change/southwest-monsoon-has-arrived-in-andaman-and-nicobar-to-hit-kerala-on-may-26-imd"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC India: 'Throughout the country' except areas >2,000 m; chemoprophylaxis recommended (atovaquone-proguanil, doxycycline, mefloquine, tafenoquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: India; data updated 23 Apr 2025)"
+  }
+ },
+ "kathmandu": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Pre-monsoon thunderstorm season.",
+   "P3": "Pre-monsoon; DHM normal monsoon onset 13 June (2 weeks after P3).",
+   "source": "DHM – https://www.dhm.gov.np/uploads/dhm/climateService/monsoon_onset_and_withdrawal_dates_english3.pdf"
+  },
+  "haze_dust": {
+   "P1": "Spring forest-fire smoke: PM2.5 rises late Mar–early Apr (ICIMOD 2025).",
+   "P2": "Forest-fire season peaks last week of April (experts, Kathmandu Post).",
+   "P3": "",
+   "source": "https://blog.icimod.org/air/kathmandus-pre-monsoon-air-pollution-propelled-by-regional-emissions-exacerbated-by-local-meteorological-conditions/print ; https://kathmandupost.com/health/2026/04/15/after-brief-relief-kathmandu-air-slips-back-to-unhealthy"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission in Kathmandu (the capital), Pokhara, or on typical Himalayan treks'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Nepal; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/nepal.jpg"
+  }
+ },
+ "paro": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Pre-monsoon storms (Mar–May).",
+   "P3": "Pre-monsoon; NCHM normal monsoon onset ~5 June.",
+   "source": "NCHM via IMD TPRCC presentation – https://mausam.imd.gov.in/tprcc/Sonam_Lhamo.pdf ; https://www.bbs.bt/pre-monsoon-seasons-erratic-weather-pattern"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None at Paro/Thimphu per CDC: only 'Rare cases in rural areas <1,700 m in districts along the southern border shared with India'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Bhutan; data updated 23 Apr 2025)"
+  }
+ },
+ "phuket": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "SW monsoon rainy season starts mid–late May (Andaman coast) – under way during P3.",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC: 'Rare to few cases' incl. 'on the islands of ... Phuket'; map: mosquito avoidance only.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "krabi": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "SW monsoon rainy season starts mid–late May (Andaman coast) – under way during P3.",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: Krabi mainland (Ao Nang) is in CDC's 'Rare to few cases in other parts'; CDC says no transmission on Krabi's islands (Phi Phi, Lanta, Yao); map: avoidance only.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "samui": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025 ; Samui's main rains are Oct–Dec (NE monsoon) – https://weather.metoffice.gov.uk/travel/holiday-weather/asia/thailand ; https://webeng.ldd.go.th/pv/?cd=229"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC: 'Rare to few cases' incl. 'Koh Samui'; map: mosquito avoidance only.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "bangkok": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season officially starts mid–late May (2026: 15 May) – under way during P3.",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025"
+  },
+  "haze_dust": {
+   "P1": "PM2.5 haze season (Dec–Mar) tail; occasional spikes.",
+   "P2": "",
+   "P3": "",
+   "source": "PCD via https://www.khaosodenglish.com/news/2026/03/11/bangkok-past-pm2-5-crisis-stage-pollution-agency-says/ ; https://hub.mnre.go.th/en/knowledge/detail/65642"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC: 'Rare to few cases' incl. 'Bangkok'; map: mosquito avoidance only.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "chiangmai": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season officially starts mid–late May (2026: 15 May) – under way during P3.",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025"
+  },
+  "haze_dust": {
+   "P1": "Burning-season smoke (Feb–Apr; PM2.5 often world-worst).",
+   "P2": "Burning season (Feb–Apr) tail.",
+   "P3": "",
+   "source": "https://www.aljazeera.com/news/2023/4/12/how-chiang-mai-became-the-worlds-most-polluted-city ; https://www.iqair.com/newsroom/thailand-2021-burning-season"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW in city: CDC 'Rare to few cases' incl. city of Chiang Mai; but Chiang Mai province borders Myanmar and its rural forest areas are chemoprophylaxis zone on CDC map.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "huahin": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season officially starts mid–late May (2026: 15 May) – under way during P3.",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH (rural forest): Prachuap Khiri Khan borders Myanmar; CDC map shades it 'Chemoprophylaxis and mosquito avoidance recommended', risk mainly rural forest/forest-fringe.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "kohchang": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season officially starts mid–late May (2026: 15 May) – under way during P3.",
+   "source": "TMD declares rainy season mid–late May (2026: 15 May; criteria >60% of upper Thailand with rain 3 days) – https://www.thailand.go.th/event-detail/the-thai-meteorological-department-tmd-has-officially-announced-the-start-of-the-rainy-season-following-a-series-of-downpours-that-have-affected-more-than-60-of-the-countrys-upper-regions-over-the-past-three-days-this-transition-from-summer-observed ; https://www.tmd.go.th/en/climate/summarymonthly/052025"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH (rural forest): Trat province (incl. Koh Chang) borders Cambodia; CDC map shades it 'Chemoprophylaxis and mosquito avoidance recommended', risk mainly forest areas.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Thailand; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/thailand.jpg"
+  }
+ },
+ "danang": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Vietnam (rainy-season onset by region: North April–May; South from May; South-Central/North-Central coast rains begin Aug–Sep) – dry season through all periods"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in Da Nang per CDC ('None in the cities of Da Nang ...'); CDC: 'Rural areas only' elsewhere (Hoi An town not separately named).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Vietnam; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/vietnam.jpg"
+  }
+ },
+ "nhatrang": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Vietnam (rainy-season onset by region: North April–May; South from May; South-Central/North-Central coast rains begin Aug–Sep) – dry season through all periods"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in Nha Trang city per CDC; note rural Khánh Hòa province is in CDC's higher-risk province list.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Vietnam; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/vietnam.jpg"
+  }
+ },
+ "phuquoc": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Late April: transition (rainy season in South begins in May).",
+   "P3": "Rainy season (from May) under way.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Vietnam (rainy-season onset by region: North April–May; South from May; South-Central/North-Central coast rains begin Aug–Sep) ; https://ph.trip.com/guide/info/vietnam-weather.html"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Vietnam 'Rural areas only; rare cases in the Mekong ... Deltas' (Phu Quoc, Kiên Giang, Mekong Delta region; no chemoprophylaxis there).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Vietnam; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/vietnam.jpg"
+  }
+ },
+ "halong": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Rainy season beginning (North East: April–May).",
+   "P3": "Rainy season under way.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Vietnam (rainy-season onset by region: North April–May; South from May; South-Central/North-Central coast rains begin Aug–Sep)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW/UNCLEAR: CDC Vietnam 'Rural areas only' (chemoprophylaxis listed for rural areas outside the deltas); Ha Long city is not named either way.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Vietnam; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/vietnam.jpg"
+  }
+ },
+ "hcmc": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Late April: transition (rainy season in South begins in May).",
+   "P3": "Rainy season (from May) under way.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Vietnam (rainy-season onset by region: North April–May; South from May; South-Central/North-Central coast rains begin Aug–Sep) ; https://ph.trip.com/guide/info/vietnam-weather.html"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'None in the cities of ... Ho Chi Minh City (Saigon)'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Vietnam; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/vietnam.jpg"
+  }
+ },
+ "siemreap": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Late April: SW monsoon arriving.",
+   "P3": "SW monsoon rainy season (May–Oct) under way.",
+   "source": "https://www.roughguides.com/cambodia/when-to-go/may/ ; https://www.travelfish.org/weather/cambodia/may (travel sources; no Cambodian MoWRAM page found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No (or negligible) malaria transmission in ... Siem Reap' and 'at the main temple complex at Angkor Wat'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Cambodia; data updated 23 Apr 2025)"
+  }
+ },
+ "luangprabang": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season starting (May); no Lao met-service source found.",
+   "source": "No official source found; general SE-Asia SW-monsoon timing per TMD (mid-May) – https://www.tmd.go.th/en/climate/summarymonthly/052025 (no data for Laos specifically)"
+  },
+  "haze_dust": {
+   "P1": "Burning-season smoke peaks Mar–Apr (WHO); fire season Feb–May (FAO).",
+   "P2": "Burning-season smoke (Mar–Apr peak).",
+   "P3": "Fire season tail (to May, FAO).",
+   "source": "https://www.who.int/laos/news/spotlights/addressing-lao-pdrs-complex-air-pollution-situation ; https://kpl.gov.la/detail.aspx?id=71085"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'None in the cities of Luang Prabang and Vientiane'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Laos; data updated 23 Apr 2025)"
+  }
+ },
+ "langkawi": {
+  "monsoon": {
+   "P1": "Inter-monsoon begins late March (2023: 23 Mar) – frequent afternoon thunderstorms.",
+   "P2": "Inter-monsoon: heavy afternoon/evening thunderstorms on west coast.",
+   "P3": "SW monsoon from mid-May (2025: ~10 May; earlier year 14 May) – generally drier.",
+   "source": "MetMalaysia via https://www.thestar.com.my/news/nation/2023/03/20/metmalaysia-monsoon-transition-phase-to-begin-on-march-23 ; https://www.thestar.com.my/news/nation/2016/04/12/metmalaysia-intermonsoon-season-is-starting/ ; https://says.com/my/news/southwest-monsoon-starts-14-may-expect-dry-weather-haze-early-morning-rain"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Malaysia: only zoonotic P. knowlesi 'in rural, forested areas'; 'No malaria transmission in other areas' (Langkawi resorts not named).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Malaysia; data updated 23 Apr 2025)"
+  }
+ },
+ "penang": {
+  "monsoon": {
+   "P1": "Inter-monsoon begins late March (2023: 23 Mar) – frequent afternoon thunderstorms.",
+   "P2": "Inter-monsoon: heavy afternoon/evening thunderstorms on west coast.",
+   "P3": "SW monsoon from mid-May (2025: ~10 May; earlier year 14 May) – generally drier.",
+   "source": "MetMalaysia via https://www.thestar.com.my/news/nation/2023/03/20/metmalaysia-monsoon-transition-phase-to-begin-on-march-23 ; https://www.thestar.com.my/news/nation/2016/04/12/metmalaysia-intermonsoon-season-is-starting/ ; https://says.com/my/news/southwest-monsoon-starts-14-may-expect-dry-weather-haze-early-morning-rain"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission ... in Penang State, on Penang Island, or in George Town'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Malaysia; data updated 23 Apr 2025)"
+  }
+ },
+ "kotakinabalu": {
+  "monsoon": {
+   "P1": "Inter-monsoon thunderstorms.",
+   "P2": "Inter-monsoon thunderstorms (MetMalaysia warnings for west Sabah, e.g. 28 Apr 2026).",
+   "P3": "SW monsoon from mid-May; west-coast Sabah still gets squall-line rain.",
+   "source": "https://www.businesstoday.com.my/2026/04/28/thunderstorms-heavy-rain-to-lash-sabahs-west-coast-until-3pm/ ; https://www.thestar.com.my/news/nation/2016/04/12/metmalaysia-intermonsoon-season-is-starting/"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Malaysia: P. knowlesi in 'rural, forested areas' only (relevant to Borneo jungle trips); none in other areas incl. cities.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Malaysia; data updated 23 Apr 2025)"
+  }
+ },
+ "singapore": {
+  "monsoon": {
+   "P1": "Late-March inter-monsoon onset: thundery showers most days.",
+   "P2": "Inter-monsoon (Apr–May): frequent thunderstorms.",
+   "P3": "Inter-monsoon; SW monsoon from June.",
+   "source": "NEA/MSS – https://www.nea.gov.sg/media/news/advisories/index/thundery-showers-on-most-days-with-onset-of-inter-monsoon-conditions ; https://climateknowledgeportal.worldbank.org/node/3682"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Singapore).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Singapore; data updated 23 Apr 2025)"
+  }
+ },
+ "bali": {
+  "monsoon": {
+   "P1": "End of wet season (Nov–Mar); BMKG dry-season onset in Bali/Nusa Tenggara typically Mar–May by zone.",
+   "P2": "Transition to dry season (BMKG: NTB/NTT many zones enter dry season in April).",
+   "P3": "",
+   "source": "BMKG – https://www.bmkg.go.id/siaran-pers/bmkg-musim-kemarau-2026-datang-lebih-awal-puncak-terjadi-agustus-mendatang ; https://infopublik.id/kategori/nasional-sosial-budaya/961215/musim-kemarau-2026-diprediksi-datang-lebih-awal (2026 forecasts; no normal-date table found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission in the resort areas of Bali'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Indonesia; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/indonesia.jpg"
+  }
+ },
+ "lombok": {
+  "monsoon": {
+   "P1": "End of wet season (Nov–Mar); BMKG dry-season onset in Bali/Nusa Tenggara typically Mar–May by zone.",
+   "P2": "Transition to dry season (BMKG: NTB/NTT many zones enter dry season in April).",
+   "P3": "",
+   "source": "BMKG – https://www.bmkg.go.id/siaran-pers/bmkg-musim-kemarau-2026-datang-lebih-awal-puncak-terjadi-agustus-mendatang ; https://infopublik.id/kategori/nasional-sosial-budaya/961215/musim-kemarau-2026-diprediksi-datang-lebih-awal (2026 forecasts; no normal-date table found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "MIXED: CDC: 'Rural areas of ... West Nusa Tenggara (includes the island of Lombok)' have transmission; 'No malaria transmission in ... the Gili Islands'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Indonesia; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/indonesia.jpg"
+  }
+ },
+ "labuanbajo": {
+  "monsoon": {
+   "P1": "End of wet season (Nov–Mar); BMKG dry-season onset in Bali/Nusa Tenggara typically Mar–May by zone.",
+   "P2": "Transition to dry season (BMKG: NTB/NTT many zones enter dry season in April).",
+   "P3": "",
+   "source": "BMKG – https://www.bmkg.go.id/siaran-pers/bmkg-musim-kemarau-2026-datang-lebih-awal-puncak-terjadi-agustus-mendatang ; https://infopublik.id/kategori/nasional-sosial-budaya/961215/musim-kemarau-2026-diprediksi-datang-lebih-awal (2026 forecasts; no normal-date table found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC names 'the town of Labuan Bajo and the Komodo Islands' (East Nusa Tenggara); chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Indonesia; data updated 23 Apr 2025); map https://www.cdc.gov/yellow-book/media/images/malaria/indonesia.jpg"
+  }
+ },
+ "boracay": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season onset possible from late May (usually late May–mid June).",
+   "source": "PAGASA: rainy-season onset (habagat) usually late May–mid June; hot dry season Mar–May – https://mb.com.ph/2026/05/19/is-the-warm-dry-season-finally-over-heres-what-pagasa-says ; https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monsoon/2024_May29%20-%20Onset%20of%20Rainy%20Season%20OS.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Philippine transmission limited to Palawan and Mindanao; 'No malaria transmission in ... other urban areas'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Philippines; data updated 23 Apr 2025)"
+  }
+ },
+ "elnido": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season onset possible from late May (usually late May–mid June).",
+   "source": "PAGASA: rainy-season onset (habagat) usually late May–mid June; hot dry season Mar–May – https://mb.com.ph/2026/05/19/is-the-warm-dry-season-finally-over-heres-what-pagasa-says ; https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monsoon/2024_May29%20-%20Onset%20of%20Rainy%20Season%20OS.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Philippines: 'Province of Palawan and the Mindanao Island group'; chemoprophylaxis recommended.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Philippines; data updated 23 Apr 2025)"
+  }
+ },
+ "bohol": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Type IV climate: rain fairly evenly distributed all year (no pronounced dry/wet season); habagat onset late May–mid June.",
+   "source": "PAGASA: rainy-season onset (habagat) usually late May–mid June; hot dry season Mar–May – https://mb.com.ph/2026/05/19/is-the-warm-dry-season-finally-over-heres-what-pagasa-says ; https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/climate/monsoon/2024_May29%20-%20Onset%20of%20Rainy%20Season%20OS.pdf ; https://pidswebs.pids.gov.ph/CDN/PUBLICATIONS/pidseid0502.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Philippine transmission limited to Palawan and Mindanao; 'No malaria transmission in ... other urban areas'.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Philippines; data updated 23 Apr 2025)"
+  }
+ },
+ "hongkong": {
+  "monsoon": {
+   "P1": "Spring fog season (Feb–Apr); no wet season yet.",
+   "P2": "",
+   "P3": "Rainfall increases significantly in May with SW monsoon onset (wet season May–Sep).",
+   "source": "HKO – https://www.hko.gov.hk/en/education/climate/general-climatology/00261-onset-of-southwest-monsoon-end-of-the-fog-season-and-start-of-the-rain-season.html"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Hong Kong (China)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Hong Kong (China); data updated 23 Apr 2025)"
+  }
+ },
+ "taipei": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Mei-yu (plum rain) season May–June; northern Taiwan usually starts in first half of May – under way.",
+   "source": "CWA – https://www.cwa.gov.tw/V8/E/K/Encyclopedia/nous/climate-04.txt ; https://www.taipeitimes.com/News/taiwan/archives/2025/04/30/2003836071"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Taiwan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Taiwan; data updated 23 Apr 2025)"
+  }
+ },
+ "okinawa": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Tsuyu/baiu under way: JMA normal onset (1991–2020) Okinawa ~10 May (withdrawal ~21 June).",
+   "source": "JMA – https://www.data.jma.go.jp/gmd/cpd/longfcst/en/tourist_baiu.html"
+  },
+  "haze_dust": {
+   "P1": "Kosa possible (JMA: Japan Mar–May); fewer events this far south – no Okinawa-specific frequency found.",
+   "P2": "Kosa possible.",
+   "P3": "",
+   "source": "JMA TCC News – https://www.data.jma.go.jp/tcc/data/news/tccnews37.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Japan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Japan; data updated 23 Apr 2025)"
+  }
+ },
+ "ishigaki": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Tsuyu/baiu under way: JMA normal onset (1991–2020) Okinawa ~10 May (withdrawal ~21 June).",
+   "source": "JMA – https://www.data.jma.go.jp/gmd/cpd/longfcst/en/tourist_baiu.html"
+  },
+  "haze_dust": {
+   "P1": "Kosa possible (JMA: Japan Mar–May); fewer events this far south – no Okinawa-specific frequency found.",
+   "P2": "Kosa possible.",
+   "P3": "",
+   "source": "JMA TCC News – https://www.data.jma.go.jp/tcc/data/news/tccnews37.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Japan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Japan; data updated 23 Apr 2025)"
+  }
+ },
+ "tokyo": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Baiu not yet: JMA normal onset Kanto-Koshin ~7 June (1 week after P3).",
+   "source": "JMA – https://www.data.jma.go.jp/gmd/cpd/longfcst/en/tourist_baiu.html"
+  },
+  "haze_dust": {
+   "P1": "Kosa (Asian dust) season: JMA says often observed Mar–May.",
+   "P2": "Kosa season (Mar–May).",
+   "P3": "Kosa season (Mar–May).",
+   "source": "JMA TCC News – https://www.data.jma.go.jp/tcc/data/news/tccnews37.pdf ; https://www.env.go.jp/en/earth/dss/pamph/pdf/p4.pdf"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Japan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Japan; data updated 23 Apr 2025)"
+  }
+ },
+ "jeju": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Jangma not yet: normal onset Jeju ~19 June.",
+   "source": "KMA normal via https://www.koreajoongangdaily.com/korea/monsoon-set-to-reach-jeju-tuesday-marking-delayed-rainy-season/12747458 ; https://mbiz.heraldcorp.com/article/10793982"
+  },
+  "haze_dust": {
+   "P1": "Yellow dust (hwangsa): 59% of Jeju's ~6 dust days/yr fall in Mar–May.",
+   "P2": "Yellow dust season.",
+   "P3": "Yellow dust season.",
+   "source": "Jeju 2013–2023 analysis – https://www.asiae.co.kr/en/article/2023041211404091052"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: South Korea risk limited to rural northern Incheon, Gangwon and Gyeonggi (incl. DMZ), March–December.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: South Korea; data updated 23 Apr 2025)"
+  }
+ },
+ "sanya": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season (May–Oct) beginning.",
+   "source": "https://www.chinaxiantour.com/hainan-travel-guide/weather ; https://www.weather-atlas.com/en/china/sanya-climate (travel/climate sites; no Hainan met bureau page found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (China).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: China; data updated 23 Apr 2025)"
+  }
+ },
+ "loscabos": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Baja California Sur arid; summer rains July–Oct – https://en.wikipedia.org/wiki/Climate_of_Mexico ; https://www.currentresults.com/Weather/Mexico/weather-mexico-beaches-june.php"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "lapaz": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Baja California Sur arid; summer rains July–Oct – https://en.wikipedia.org/wiki/Climate_of_Mexico ; https://www.currentresults.com/Weather/Mexico/weather-mexico-beaches-june.php"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "vallarta": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season starts in June (after P3).",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Mexico ('rainy season from June to mid-October'); https://www.vallarta-adventures.com/en/weather-puerto-vallarta"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "huatulco": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rains begin to establish in second half of May on the Pacific (SMN-reported), consolidating in June.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Mexico ; https://www.foxsports.com.mx/2026/04/08/se-adelanta-el-inicio-de-la-temporada-de-lluvias-2026-en-mexico-esto-dice-el-smn/"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Mexico: 'Rare in the states of Oaxaca ...'; no chemoprophylaxis (mosquito avoidance only).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "zihuatanejo": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rains begin to establish in second half of May on the Pacific (SMN-reported), consolidating in June.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Mexico ; https://www.foxsports.com.mx/2026/04/08/se-adelanta-el-inicio-de-la-temporada-de-lluvias-2026-en-mexico-esto-dice-el-smn/"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "cancun": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season (May–Oct) starting.",
+   "source": "https://climatestotravel.com/climate/mexico/cancun ; https://www.theweathernetwork.com/en/vacation/mx/quintana-roo/cancun-2 (no SMN page found)"
+  },
+  "haze_dust": {
+   "P1": "Occasional smoke from Yucatán Peninsula fires in burning season (Mar–May).",
+   "P2": "Occasional peninsula fire smoke.",
+   "P3": "Occasional peninsula fire smoke.",
+   "source": "https://yucatanmagazine.com/playa-del-carmen-hit-by-smoke-from-nearby-fires/ ; https://www.kut.org/en-espanol/2024-05-30/te-preocupa-el-smog-te-explicamos-porque-la-calidad-del-aire-en-austin-ha-sido-tan-mala-en-primavera"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "tulum": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season (May–Oct) starting.",
+   "source": "https://climatestotravel.com/climate/mexico/cancun ; https://www.theweathernetwork.com/en/vacation/mx/quintana-roo/cancun-2 (no SMN page found)"
+  },
+  "haze_dust": {
+   "P1": "Occasional smoke from Yucatán Peninsula fires in burning season (Mar–May).",
+   "P2": "Occasional peninsula fire smoke.",
+   "P3": "Occasional peninsula fire smoke.",
+   "source": "https://yucatanmagazine.com/playa-del-carmen-hit-by-smoke-from-nearby-fires/ ; https://www.kut.org/en-espanol/2024-05-30/te-preocupa-el-smog-te-explicamos-porque-la-calidad-del-aire-en-austin-ha-sido-tan-mala-en-primavera"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "merida": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season (May–Oct) starting.",
+   "source": "https://climatestotravel.com/climate/mexico/cancun ; https://www.theweathernetwork.com/en/vacation/mx/quintana-roo/cancun-2 (no SMN page found)"
+  },
+  "haze_dust": {
+   "P1": "Agricultural/forest-fire burning season (mid-Mar–May) – smoke reaches Mérida.",
+   "P2": "Burning-season smoke.",
+   "P3": "Burning-season smoke.",
+   "source": "https://yucatanmagazine.com/air-quality-likely-to-suffer-as-the-agricultural-burning-season-starts/ ; https://www.kut.org/en-espanol/2024-05-30/te-preocupa-el-smog-te-explicamos-porque-la-calidad-del-aire-en-austin-ha-sido-tan-mala-en-primavera"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: Mexico transmission listed only in Campeche, Chiapas, southern Chihuahua; rare in Oaxaca, Sinaloa, Sonora, Tabasco.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Mexico; data updated 23 Apr 2025)"
+  }
+ },
+ "phoenix": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet season in Mar–May; North American monsoon officially 15 Jun–30 Sep (NWS) – https://en.wikipedia.org/wiki/Climate_of_Phoenix"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "palmsprings": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet season in Mar–May; North American monsoon officially 15 Jun–30 Sep (NWS) – https://en.wikipedia.org/wiki/Climate_of_Phoenix"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "lasvegas": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet season in Mar–May; North American monsoon officially 15 Jun–30 Sep (NWS) – https://en.wikipedia.org/wiki/Climate_of_Phoenix"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "sandiego": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Rain concentrated Dec–Mar; 'May Gray' marine cloud (not rain) in May – https://en.wikipedia.org/wiki/Climate_of_San_Diego"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "moab": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No wet season in Mar–May; North American monsoon officially 15 Jun–30 Sep (NWS) – https://en.wikipedia.org/wiki/Climate_of_Phoenix"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "miami": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season begins (NWS Miami: 15 May).",
+   "source": "NWS Miami: rainy season fixed start 15 May (observed start varies late Apr–early Jun; median ~20 May) – https://www.weather.gov/mfl/summer_season ; https://www.weather.gov/media/mfl/news/RainySeasonOutlook2025.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "keywest": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season begins (NWS Miami: 15 May).",
+   "source": "NWS Miami: rainy season fixed start 15 May (observed start varies late Apr–early Jun; median ~20 May) – https://www.weather.gov/mfl/summer_season ; https://www.weather.gov/media/mfl/news/RainySeasonOutlook2025.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "naples": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season begins (NWS Miami: 15 May).",
+   "source": "NWS Miami: rainy season fixed start 15 May (observed start varies late Apr–early Jun; median ~20 May) – https://www.weather.gov/mfl/summer_season ; https://www.weather.gov/media/mfl/news/RainySeasonOutlook2025.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "orlando": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season (May–Oct) beginning.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Florida ('defined rainy season from May through October')"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "honolulu": {
+  "monsoon": {
+   "P1": "Late in winter wet season (Oct–Apr).",
+   "P2": "End of wet season.",
+   "P3": "",
+   "source": "NWS Honolulu – https://www.weather.gov/hfo/climate_summary"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "maui": {
+  "monsoon": {
+   "P1": "Late in winter wet season (Oct–Apr).",
+   "P2": "End of wet season.",
+   "P3": "",
+   "source": "NWS Honolulu – https://www.weather.gov/hfo/climate_summary"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "kona": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Kona coast has a summer rainfall maximum (afternoon convective showers); seasonal rise from late spring.",
+   "source": "NWS/PEAC (Atlas of Hawaii) – https://www.weather.gov/peac/kona ; https://www.weather.gov/hfo/climate_summary"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (United States of America).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: United States of America; data updated 23 Apr 2025)"
+  }
+ },
+ "barbados": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Dry season Dec–May; wet season June–Nov – https://climateknowledgeportal.worldbank.org/country/barbados/climate-data-historical ; https://weather.metoffice.gov.uk/travel/holiday-weather/americas/caribbean/st-lucia"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Barbados).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Barbados; data updated 23 Apr 2025)"
+  }
+ },
+ "antigua": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Transition toward wet season (sources differ: wet May–Nov or Jun–Nov).",
+   "source": "https://celebritycruises.com/blog/best-time-to-visit-antigua ; https://www.weather-atlas.com/en/antigua-and-barbuda-climate (no Antigua Met Service page found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Antigua and Barbuda).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Antigua and Barbuda; data updated 23 Apr 2025)"
+  }
+ },
+ "stlucia": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Dry season Dec–May; wet season June–Nov – https://climateknowledgeportal.worldbank.org/country/barbados/climate-data-historical ; https://weather.metoffice.gov.uk/travel/holiday-weather/americas/caribbean/st-lucia"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Saint Lucia).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Saint Lucia; data updated 23 Apr 2025)"
+  }
+ },
+ "montegobay": {
+  "monsoon": {
+   "P1": "",
+   "P2": "Early wet season begins (Jamaica Met Service: wet season April–October; April–May = early wet season).",
+   "P3": "Early wet season (May) under way.",
+   "source": "https://jis.gov.jm/met-service-projects-below-normal-rainfall-for-early-wet-season/"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Jamaica).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Jamaica; data updated 23 Apr 2025)"
+  }
+ },
+ "nassau": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "May transitions into wet season (Bahamas Dept of Meteorology: dry Nov–Apr; wet from June).",
+   "source": "https://met.gov.bs/wp-content/uploads/2022/03/Climate-of-the-Bahamas.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Bahamas).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Bahamas; data updated 23 Apr 2025)"
+  }
+ },
+ "puntacana": {
+  "monsoon": {
+   "P1": "",
+   "P2": "April = transitional month.",
+   "P3": "Convective rainy season (May–Jul); May is climatologically the month with most frequent rain nationally (Punta Cana May normal 129 mm).",
+   "source": "ONAMET – https://onamet.panel-dev-pys.ogtic.gob.do/wp-content/uploads/2024/08/DESVIO-1991-2020-MAYO-2024.pdf ; https://onamet.panel-dev-pys.ogtic.gob.do/wp-content/uploads/2024/08/Resumen-agrometeorologico-Mayo-2024.pdf"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "HIGH: CDC Dominican Republic lists 'La Altagracia' province '(including resort areas)'; chemoprophylaxis recommended (incl. chloroquine).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Dominican Republic; data updated 23 Apr 2025)"
+  }
+ },
+ "aruba": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Departamento Meteorologico Aruba: dry Feb–Jun, rainy Sep–Jan – https://meteo.aw/climate.php"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Aruba (Netherlands)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Aruba (Netherlands); data updated 23 Apr 2025)"
+  }
+ },
+ "turksandcaicos": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "May sometimes wetter; transition to wet season (May/Jun–Nov).",
+   "source": "https://www.visittci.com/weather-and-astronomy/rain (no TCI met-service page found)"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "Saharan Air Layer dust outbreaks begin late spring (peak Jun–Jul) – possible late May.",
+   "source": "NOAA HRD via https://www.nesdis.noaa.gov/news/saharan-dust-blows-across-the-atlantic ; https://www.nbcnews.com/science/environment/cloud-sahara-dust-smothering-caribbean-en-route-us-rcna210586"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Turks and Caicos Islands (U.K.)).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Turks and Caicos Islands (U.K.); data updated 23 Apr 2025)"
+  }
+ },
+ "guanacaste": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "Rainy season onset in Guanacaste usually late May–early June (IMN: 2019 projected 21–25 May west / 31 May–4 Jun east).",
+   "source": "IMN – https://imn.ac.cr/documents/10179/473622/BAC+-+01-04-2019++-+Volumen+1+-+N%C2%BA%201 ; https://imn.ac.cr/documents/10179/490190/MAYO"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "No source found flagging seasonal smoke/haze/dust for this area in these periods"
+  },
+  "malaria": {
+   "flag": true,
+   "text": "LOW: CDC Costa Rica: present in Alajuela and Limón; 'Rare to no transmission in other parts' (Guanacaste); no chemoprophylaxis.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Costa Rica; data updated 23 Apr 2025)"
+  }
+ }
+}

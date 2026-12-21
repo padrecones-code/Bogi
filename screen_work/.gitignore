@@ -1,0 +1,11 @@
+# Raw downloads (large; regenerable by the scripts)
+fa_cache/
+ibtracs/
+om_year/
+om_cache/
+aq_cache/
+sst_cache/
+wiki_cache/
+ne/
+__pycache__/
+*.log

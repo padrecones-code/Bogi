@@ -1,0 +1,1712 @@
+{
+"dubai": {
+"title": "Climate of Dubai",
+"revid": 1390513599,
+"boxes": [
+{
+"location": "Dubai (maximum records from both Jebel Ali and international airport)",
+"source": "Dubai Meteorological Office climatebase.ru (extremes)<ref name=\"climatebase\">{{cite web",
+"raindays_unit": "",
+"Mar": {
+"high": 30.0,
+"low": 18.3,
+"sun": 270.0,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": 13.5,
+"humidity": 61.0
+},
+"Apr": {
+"high": 34.0,
+"low": 21.7,
+"sun": 306.0,
+"d_sun": null,
+"precip_days": 2.6,
+"dew": 17.1,
+"humidity": 54.0
+},
+"May": {
+"high": 37.5,
+"low": 25.1,
+"sun": 350.0,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": 20.9,
+"humidity": 50.0
+}
+},
+{
+"location": "Dubai International Airport 1991-2020 normals",
+"source": " ",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 28.9,
+"low": 18.6,
+"sun": 288.0,
+"d_sun": null,
+"precip_days": 3.4,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 33.7,
+"low": 22.3,
+"sun": 315.6,
+"d_sun": null,
+"precip_days": 1.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 38.2,
+"low": 26.1,
+"sun": 350.0,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"abudhabi": {
+"title": "Abu Dhabi",
+"revid": 1392028031,
+"boxes": [
+{
+"location": "Abu Dhabi (Zayed International Airport), 1991\u20132020 normals",
+"source": "[[NOAA]] (humidity 1981-2010)<ref name=\"NOAA\">{{cite web Climate Yearly Report<ref name=\"National Center of Meteorology\">",
+"raindays_unit": "1&nbsp;mm",
+"Mar": {
+"high": 29.7,
+"low": 17.5,
+"sun": 267.8,
+"d_sun": null,
+"precip_days": 2.9,
+"dew": null,
+"humidity": 61.0
+},
+"Apr": {
+"high": 35.0,
+"low": 21.1,
+"sun": 294.6,
+"d_sun": null,
+"precip_days": 1.4,
+"dew": null,
+"humidity": 53.0
+},
+"May": {
+"high": 39.6,
+"low": 24.6,
+"sun": 342.9,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": 50.0
+}
+}
+]
+},
+"rak": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"fujairah": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"doha": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"muscat": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"salalah": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"khasab": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"nizwa": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"aqaba": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"petra": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"deadsea_jo": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"eilat": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"telaviv": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"sharm": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"dahab": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"hurghada": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"marsaalam": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"luxor": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"aswan": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"cairo": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"paphos": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"ayianapa": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"rhodes": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"heraklion": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"chania": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"kos": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"santorini": {
+"title": "Santorini",
+"revid": 1391976017,
+"boxes": [
+{
+"location": "Santorini 183 m a.s.l.",
+"source": "[[National Observatory of Athens]] Monthly Bulletins (Jul 2013-Mar 2025) ",
+"raindays_unit": "",
+"Mar": {
+"high": 16.1,
+"low": 11.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 19.6,
+"low": 13.6,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 23.3,
+"low": 16.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"mykonos": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"corfu": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"athens": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"antalya": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"kas": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"fethiye": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"bodrum": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"cappadocia": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"malta": {
+"title": "Climate of Malta",
+"revid": 1366788197,
+"boxes": [
+{
+"location": "Malta",
+"source": "MaltaWeather (Mean daily and monthly sunshine hours), climatemps.com (Percent possible sunshine)}} ",
+"raindays_unit": "",
+"Mar": {
+"high": null,
+"low": null,
+"sun": 227.2,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": null,
+"low": null,
+"sun": 253.8,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": null,
+"low": null,
+"sun": 309.7,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta (Balzan in the central part of the island)",
+"source": "MaltaWeather.com}} ",
+"raindays_unit": "0.1 mm",
+"Mar": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta",
+"source": "[[World Meteorological Organization]]<ref name=\"Weather Information for Malta\">{{cite web ",
+"raindays_unit": "0.1 mm",
+"Mar": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.9,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.8,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Luqa",
+"source": "[[NOAA]] ",
+"raindays_unit": "",
+"Mar": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 79.0
+},
+"Apr": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 77.0
+},
+"May": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 74.0
+}
+},
+{
+"location": "Malta",
+"source": "Malta Airport Meteorological Office (extremes 1947\u20132010) https://www.independent.com.mt/articles/2022-01-19/local-news/2021-was-a-year-of-meteorological-records-6736239923",
+"raindays_unit": "",
+"Mar": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta (Balzan in the central part of the island. 1985\u20132017)",
+"source": "MaltaWeather.com}} ",
+"raindays_unit": "",
+"Mar": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": null,
+"low": null,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta (Balzan in the central part of main island, since 1985)",
+"source": "MaltaWeather.com<ref name=MaltaWeather>{{cite web ",
+"raindays_unit": "",
+"Mar": {
+"high": 17.8,
+"low": 11.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 20.0,
+"low": 13.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 24.2,
+"low": 16.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta (Luqa in the south-east part of main island, 1991\u20132020)",
+"source": "''Meteo Climate'' (1991\u20132020 data), MaltaWeather.com (Sun data)|date=October 2013}} ",
+"raindays_unit": "1.0&nbsp;mm",
+"Mar": {
+"high": 17.4,
+"low": 10.9,
+"sun": 227.2,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 20.0,
+"low": 12.8,
+"sun": 253.8,
+"d_sun": null,
+"precip_days": 3.8,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 24.2,
+"low": 15.8,
+"sun": 309.7,
+"d_sun": null,
+"precip_days": 1.5,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta (Luqa in the south-east part of main island, historical data of 1981\u20132010)",
+"source": "''Meteo Climate'' (1981\u20132010 data),<ref>{{cite web ",
+"raindays_unit": "1.0&nbsp;mm",
+"Mar": {
+"high": 17.3,
+"low": 10.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 19.8,
+"low": 12.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 24.1,
+"low": 15.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+}
+},
+{
+"location": "Malta (Luqa in the south-east part of main island, historical dada of 1961\u20131990)",
+"source": "[[World Meteorological Organization]], National Statistics Office, Malta (sun data) ",
+"raindays_unit": "0.1 mm",
+"Mar": {
+"high": 16.7,
+"low": 10.1,
+"sun": 224.0,
+"d_sun": null,
+"precip_days": 8.9,
+"dew": null,
+"humidity": 79.0
+},
+"Apr": {
+"high": 19.1,
+"low": 11.9,
+"sun": 247.0,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": 77.0
+},
+"May": {
+"high": 23.3,
+"low": 14.9,
+"sun": 300.0,
+"d_sun": null,
+"precip_days": 2.8,
+"dew": null,
+"humidity": 74.0
+}
+}
+]
+},
+"marrakech": {
+"title": "Marrakesh",
+"revid": 1392543937,
+"boxes": [
+{
+"location": "",
+"source": "[[NOAA]] (sun 1981\u20132010)<ref name=WMOCLINO>{{cite web [[Deutscher Wetterdienst]] (record highs for February, April, May, September and November, and humidity),<ref name = DWD>{{cite web",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 23.6,
+"low": 10.3,
+"sun": 252.8,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 61.0
+},
+"Apr": {
+"high": 25.7,
+"low": 12.4,
+"sun": 270.2,
+"d_sun": null,
+"precip_days": 2.9,
+"dew": null,
+"humidity": 60.0
+},
+"May": {
+"high": 29.4,
+"low": 15.2,
+"sun": 303.1,
+"d_sun": null,
+"precip_days": 1.5,
+"dew": null,
+"humidity": 58.0
+}
+}
+]
+},
+"agadir": {
+"title": "Agadir",
+"revid": 1391189086,
+"boxes": [
+{
+"location": "Agadir (Inezgane) (1991\u20132020)",
+"source": " ",
+"raindays_unit": "1 mm",
+"Mar": {
+"high": 23.4,
+"low": 12.3,
+"sun": 266.8,
+"d_sun": null,
+"precip_days": 3.2,
+"dew": 10.3,
+"humidity": 68.2
+},
+"Apr": {
+"high": 23.2,
+"low": 14.1,
+"sun": 273.5,
+"d_sun": null,
+"precip_days": 1.7,
+"dew": 11.5,
+"humidity": 71.6
+},
+"May": {
+"high": 24.2,
+"low": 15.9,
+"sun": 297.1,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": 13.1,
+"humidity": 75.1
+}
+}
+]
+},
+"djerba": {
+"title": "Djerba",
+"revid": 1392529058,
+"boxes": [
+{
+"location": "Djerba (1981\u20132010, extremes 1898\u2013present)",
+"source": "Institut National de la M\u00e9t\u00e9orologie (precipitation days/humidity 1961\u20131990)<ref name=IMN1>{{cite web NOAA (humidity and daily sun 1961\u20131990),<ref name= NOAA>{{Cite FTP | url = ftp://ftp.atdd.noaa.gov/pub/GCOS/WMO-Normals/RA-I/TS/60769.TXT",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 20.3,
+"low": 11.6,
+"sun": 247.1,
+"d_sun": null,
+"precip_days": 2.7,
+"dew": null,
+"humidity": 66.0
+},
+"Apr": {
+"high": 23.1,
+"low": 14.2,
+"sun": 275.5,
+"d_sun": null,
+"precip_days": 1.8,
+"dew": null,
+"humidity": 66.0
+},
+"May": {
+"high": 26.6,
+"low": 17.5,
+"sun": 311.3,
+"d_sun": null,
+"precip_days": 1.1,
+"dew": null,
+"humidity": 65.0
+}
+}
+]
+},
+"tenerife": {
+"title": "Tenerife South Airport",
+"revid": 1390437417,
+"boxes": []
+},
+"grancanaria": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"lanzarote": {
+"title": "Lanzarote Airport",
+"revid": 1388870636,
+"boxes": []
+},
+"madeira": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"sal": {
+"title": "Sal, Cape Verde",
+"revid": 1364197172,
+"boxes": [
+{
+"location": "Sal, Cape Verde (Am\u00edlcar Cabral International Airport) 1991\u20132020, extremes 1950\u20131990",
+"source": "NOAA,<ref name=\"WMONormals\">{{cite web [[Deutscher Wetterdienst]] (extremes, sun)<ref>",
+"raindays_unit": "0.1 mm",
+"Mar": {
+"high": 25.2,
+"low": 18.9,
+"sun": 201.5,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": null,
+"humidity": 70.9
+},
+"Apr": {
+"high": 25.5,
+"low": 19.6,
+"sun": 216.0,
+"d_sun": null,
+"precip_days": 0.2,
+"dew": null,
+"humidity": 70.6
+},
+"May": {
+"high": 26.1,
+"low": 20.6,
+"sun": 204.6,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": null,
+"humidity": 73.3
+}
+}
+]
+},
+"zanzibar": {
+"title": "Zanzibar City",
+"revid": 1388519459,
+"boxes": [
+{
+"location": "Zanzibar City (1991\u20132020)",
+"source": " Tokyo Climate Center (mean temperatures 1991\u20132020)<ref name=TCC1>",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 32.5,
+"low": 24.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 30.6,
+"low": 24.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 17.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 29.7,
+"low": 23.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 13.8,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"diani": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"mara": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"amboseli": {
+"title": "Amboseli National Park",
+"revid": 1390284539,
+"boxes": []
+},
+"serengeti": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"tarangire": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"rwanda": {
+"title": "Musanze",
+"revid": 1378108630,
+"boxes": []
+},
+"kruger": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"capetown": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"durban": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"okavango": {
+"title": "Maun",
+"revid": 1246393861,
+"boxes": []
+},
+"chobe": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"vicfalls": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"luangwa": {
+"title": "Mfuwe",
+"revid": 1376427850,
+"boxes": [
+{
+"location": "Mfuwe (1991\u20132020)",
+"source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web ",
+"raindays_unit": "",
+"Mar": {
+"high": 32.5,
+"low": 20.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 32.5,
+"low": 18.2,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 32.1,
+"low": 14.5,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"etosha": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"sossusvlei": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"vilanculos": {
+"title": "Vilankulo",
+"revid": 1376972397,
+"boxes": [
+{
+"location": "Vilanculos (1961\u20131990)",
+"source": "[[World Meteorological Organization]]<ref>{{cite web ",
+"raindays_unit": "",
+"Mar": {
+"high": 30.7,
+"low": 22.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 29.3,
+"low": 20.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 27.4,
+"low": 16.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"nosybe": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"mauritius_nw": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"mauritius_e": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"reunion": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"mahe": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"praslin": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"maldives_male": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"maldives_baa": {
+"title": "Hanimaadhoo",
+"revid": 1375368252,
+"boxes": [
+{
+"location": "Hanimaadhoo International Airport, (elevation {{convert|1.4|m|ft|abbr=on}}, 1991\u22122020 normals)",
+"source": "[[NOAA]]<ref name=NOAA>{{cite web ",
+"raindays_unit": "0.1 mm",
+"Mar": {
+"high": 32.1,
+"low": 25.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.9,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 32.6,
+"low": 26.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 32.0,
+"low": 26.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 13.4,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"maldives_addu": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"srilanka_sw": {
+"title": "Galle",
+"revid": 1390036113,
+"boxes": [
+{
+"location": "Galle (1991\u20132020 normals)",
+"source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web Department of Meteorology (records up to 2007)<ref name = records>",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 31.6,
+"low": 24.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.9,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 31.4,
+"low": 25.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 11.8,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 30.4,
+"low": 26.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 17.2,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"srilanka_trinco": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"srilanka_arugam": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"sigiriya": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"goa": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"kerala": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"jaipur": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"udaipur": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"agra": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"andaman": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"kathmandu": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"paro": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"phuket": {
+"title": "Phuket province",
+"revid": 1390895484,
+"boxes": [
+{
+"location": "Phuket (Mueang Phuket district) (1981\u20132010)",
+"source": "Thai Meteorological Department<ref name=TMD1>{{cite web Office of Water Management and Hydrology, Royal Irrigation Department (sun and humidity)<ref name=RID>{{cite web",
+"raindays_unit": "",
+"Mar": {
+"high": 34.0,
+"low": 25.4,
+"sun": 204.6,
+"d_sun": null,
+"precip_days": 6.7,
+"dew": null,
+"humidity": 71.0
+},
+"Apr": {
+"high": 33.9,
+"low": 25.8,
+"sun": 183.0,
+"d_sun": null,
+"precip_days": 11.8,
+"dew": null,
+"humidity": 75.0
+},
+"May": {
+"high": 32.8,
+"low": 25.6,
+"sun": 151.9,
+"d_sun": null,
+"precip_days": 18.8,
+"dew": null,
+"humidity": 79.0
+}
+},
+{
+"location": "Phuket (Phuket International Airport) (1981\u20132010)",
+"source": "Thai Meteorological Department{{rp|27\u201328}} Office of Water Management and Hydrology, Royal Irrigation Department (sun and humidity){{rp|117}}",
+"raindays_unit": "",
+"Mar": {
+"high": 33.6,
+"low": 23.4,
+"sun": 201.5,
+"d_sun": null,
+"precip_days": 7.9,
+"dew": null,
+"humidity": 76.0
+},
+"Apr": {
+"high": 33.4,
+"low": 24.2,
+"sun": 183.0,
+"d_sun": null,
+"precip_days": 12.9,
+"dew": null,
+"humidity": 80.0
+},
+"May": {
+"high": 32.2,
+"low": 24.7,
+"sun": 155.0,
+"d_sun": null,
+"precip_days": 20.2,
+"dew": null,
+"humidity": 82.0
+}
+}
+]
+},
+"krabi": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"samui": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"bangkok": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"chiangmai": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"huahin": {
+"title": "Hua Hin",
+"revid": 1391198609,
+"boxes": [
+{
+"location": "Hua Hin (1991\u20132020, extremes 1954-present)",
+"source": " ",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 32.3,
+"low": 24.9,
+"sun": 248.0,
+"d_sun": null,
+"precip_days": 2.2,
+"dew": 23.2,
+"humidity": 73.9
+},
+"Apr": {
+"high": 33.4,
+"low": 26.0,
+"sun": 234.4,
+"d_sun": null,
+"precip_days": 2.7,
+"dew": 24.1,
+"humidity": 73.3
+},
+"May": {
+"high": 33.7,
+"low": 26.3,
+"sun": 196.5,
+"d_sun": null,
+"precip_days": 8.5,
+"dew": 24.2,
+"humidity": 74.0
+}
+}
+]
+},
+"kohchang": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"danang": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"nhatrang": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"phuquoc": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"halong": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"hcmc": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"siemreap": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"luangprabang": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"langkawi": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"penang": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"kotakinabalu": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"singapore": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"bali": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"lombok": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"labuanbajo": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"boracay": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"elnido": {
+"title": "El Nido",
+"revid": 985060455,
+"boxes": []
+},
+"bohol": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"hongkong": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"taipei": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"okinawa": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"ishigaki": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"tokyo": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"jeju": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"sanya": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"loscabos": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"lapaz": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"vallarta": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"huatulco": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"zihuatanejo": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"cancun": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"tulum": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"merida": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"phoenix": {
+"title": "Climate of Phoenix",
+"revid": 1390642493,
+"boxes": []
+},
+"palmsprings": {
+"title": "Palm Springs, California",
+"revid": 1392420879,
+"boxes": [
+{
+"location": "Palm Springs, California (1991\u20132020 normals, extremes 1922\u2013present)",
+"source": " ",
+"raindays_unit": "",
+"Mar": {
+"high": 27.0,
+"low": 12.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 30.4,
+"low": 15.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.1,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 34.8,
+"low": 18.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"lasvegas": {
+"title": "Las Vegas",
+"revid": 1392499802,
+"boxes": [
+{
+"location": "Harry Reid International Airport (Paradise, Nevada), 1991\u20132020 normals,{{efn|Mean monthly maxima and minima (i.e. the highest and lowest temperature readings during an entire month or year) calculated based on data at said location from 1991 to 2020.}} extremes 1937\u2013present",
+"source": " ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 21.7,
+"low": 10.3,
+"sun": 314.6,
+"d_sun": null,
+"precip_days": 2.8,
+"dew": -4.5,
+"humidity": 33.1
+},
+"Apr": {
+"high": 25.8,
+"low": 13.8,
+"sun": 346.1,
+"d_sun": null,
+"precip_days": 1.6,
+"dew": -4.4,
+"humidity": 25.0
+},
+"May": {
+"high": 31.4,
+"low": 18.9,
+"sun": 388.1,
+"d_sun": null,
+"precip_days": 1.1,
+"dew": -2.1,
+"humidity": 21.3
+}
+}
+]
+},
+"sandiego": {
+"title": "Climate of San Diego",
+"revid": 1390433008,
+"boxes": []
+},
+"moab": {
+"title": "Moab, Utah",
+"revid": 1390672156,
+"boxes": [
+{
+"location": "",
+"source": "NOAA<ref name = NOAA> National Weather Service<ref name = NOWData>",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 18.1,
+"low": 2.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.5,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 22.4,
+"low": 5.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.4,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 28.1,
+"low": 10.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.8,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"miami": {
+"title": "Climate of Miami",
+"revid": 1392524079,
+"boxes": [
+{
+"location": "Miami Beach, 1991\u22122020 normals",
+"source": "NOAA (extremes 1927\u2212present) ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 24.7,
+"low": 18.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.9,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 26.4,
+"low": 21.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 28.2,
+"low": 23.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.9,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"keywest": {
+"title": "Key West",
+"revid": 1391095519,
+"boxes": []
+},
+"naples": {
+"title": "Naples, Florida",
+"revid": 1389883371,
+"boxes": [
+{
+"location": "Naples, Florida (Naples Airport (Florida)|Naples Airport), 1991\u20132020 normals, extremes 1942\u2013present",
+"source": "NOAA<ref>{{cite web ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 26.5,
+"low": 16.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.4,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 28.8,
+"low": 18.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 30.8,
+"low": 21.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.9,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"orlando": {
+"title": "Orlando, Florida",
+"revid": 1386952896,
+"boxes": [
+{
+"location": "Orlando (Orlando International Airport), Florida (1991\u20132020 normals, extremes 1892\u2013present)",
+"source": "NOAA<ref>{{cite web ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 26.1,
+"low": 13.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.8,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 28.7,
+"low": 15.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.3,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 31.3,
+"low": 19.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.4,
+"dew": null,
+"humidity": null
+}
+}
+]
+},
+"honolulu": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"maui": {
+"title": "Kahului, Hawaii",
+"revid": 1390418943,
+"boxes": [
+{
+"location": "Kahului Airport, Hawaii (1991\u22122020 normals,<ref>Mean monthly maxima and minima (i.e. the expected highest and lowest temperature readings at any point during the year or given month) calculated based on data at said location from 1991 to 2020.</ref> extremes 1905\u2212present)",
+"source": "[[NOAA]] (relative humidity and sun 1961\u22121990)<ref name= NOAA> ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 28.3,
+"low": 18.4,
+"sun": 239.6,
+"d_sun": null,
+"precip_days": 10.2,
+"dew": null,
+"humidity": 74.1
+},
+"Apr": {
+"high": 29.2,
+"low": 19.2,
+"sun": 235.6,
+"d_sun": null,
+"precip_days": 8.6,
+"dew": null,
+"humidity": 72.2
+},
+"May": {
+"high": 30.3,
+"low": 19.8,
+"sun": 275.3,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": null,
+"humidity": 71.3
+}
+}
+]
+},
+"kona": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"barbados": {
+"title": "Bridgetown",
+"revid": 1391415150,
+"boxes": [
+{
+"location": "Bridgetown (Grantley Adams International Airport) 1991\u20132020, extremes 1944\u2013present",
+"source": "Barbados Meteorological Services<ref name=BMS>{{Cite web Meteo Climat (record highs and lows)<ref name = meteoclimat>{{Cite web",
+"raindays_unit": "",
+"Mar": {
+"high": 29.7,
+"low": 23.4,
+"sun": 272.8,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 75.0
+},
+"Apr": {
+"high": 30.2,
+"low": 24.2,
+"sun": 261.0,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 76.0
+},
+"May": {
+"high": 30.6,
+"low": 25.0,
+"sun": 263.5,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 77.0
+}
+}
+]
+},
+"antigua": {
+"title": "Antigua",
+"revid": 1390261400,
+"boxes": []
+},
+"stlucia": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"montegobay": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"nassau": {
+"title": "Nassau, Bahamas",
+"revid": 1392588824,
+"boxes": [
+{
+"location": "",
+"source": "Bahamas Department of Meteorology Weather.Directory<ref name=\"Weather.Directory\">",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 27.2,
+"low": 19.1,
+"sun": 251.0,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 73.3
+},
+"Apr": {
+"high": 28.7,
+"low": 21.0,
+"sun": 282.0,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 75.0
+},
+"May": {
+"high": 30.2,
+"low": 22.4,
+"sun": 282.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 78.4
+}
+},
+{
+"location": "",
+"source": " ",
+"raindays_unit": "",
+"Mar": {
+"high": 26.5,
+"low": 17.7,
+"sun": 257.3,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 76.0
+},
+"Apr": {
+"high": 27.7,
+"low": 19.0,
+"sun": 276.0,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 74.0
+},
+"May": {
+"high": 29.2,
+"low": 21.0,
+"sun": 269.7,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 77.0
+}
+}
+]
+},
+"puntacana": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"aruba": {
+"title": "Aruba",
+"revid": 1392112148,
+"boxes": []
+},
+"turksandcaicos": {
+"error": "HTTP Error 429: Too Many Requests"
+},
+"guanacaste": {
+"title": "Liberia, Costa Rica",
+"revid": 1380439200,
+"boxes": [
+{
+"location": "Liberia, Costa Rica",
+"source": "Instituto Meteorologico Nacional (precipitation 1957\u20132012, temperatures 1977\u20132013, sun 1976\u20132012, humidity 1976\u20132013)<ref name=IMN>{{cite web ",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 35.4,
+"low": 21.6,
+"sun": 303.8,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 19.0,
+"humidity": 60.5
+},
+"Apr": {
+"high": 35.9,
+"low": 22.7,
+"sun": 267.0,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": 20.5,
+"humidity": 62.0
+},
+"May": {
+"high": 33.9,
+"low": 23.4,
+"sun": 204.6,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": 23.4,
+"humidity": 73.2
+}
+}
+]
+}
+}

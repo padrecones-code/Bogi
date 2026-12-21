@@ -1,0 +1,141 @@
+dubai | Dubai (Marina/JBR beach) | United Arab Emirates | lat 25.08, lon 55.14
+abudhabi | Abu Dhabi (Saadiyat Island) | United Arab Emirates | lat 24.54, lon 54.43
+rak | Ras Al Khaimah (Al Marjan beaches) | United Arab Emirates | lat 25.68, lon 55.74
+fujairah | Fujairah east coast (Al Aqah) | United Arab Emirates | lat 25.5, lon 56.36
+doha | Doha | Qatar | lat 25.29, lon 51.53
+muscat | Muscat coast | Oman | lat 23.59, lon 58.4
+salalah | Salalah | Oman | lat 17.02, lon 54.09
+khasab | Musandam (Khasab) | Oman | lat 26.18, lon 56.25
+nizwa | Nizwa / Jebel Akhdar foothills | Oman | lat 22.93, lon 57.53
+aqaba | Aqaba (Red Sea coast) | Jordan | lat 29.45, lon 34.98
+petra | Petra / Wadi Musa | Jordan | lat 30.32, lon 35.47
+deadsea_jo | Dead Sea (Jordan, Sweimeh resorts) | Jordan | lat 31.72, lon 35.59
+sharm | Sharm el-Sheikh | Egypt | lat 27.91, lon 34.33
+dahab | Dahab | Egypt | lat 28.5, lon 34.51
+hurghada | Hurghada / El Gouna | Egypt | lat 27.2, lon 33.84
+marsaalam | Marsa Alam | Egypt | lat 25.07, lon 34.89
+luxor | Luxor | Egypt | lat 25.69, lon 32.64
+aswan | Aswan | Egypt | lat 24.09, lon 32.9
+cairo | Cairo / Giza | Egypt | lat 29.98, lon 31.13
+paphos | Paphos | Cyprus | lat 34.77, lon 32.42
+ayianapa | Ayia Napa / Protaras | Cyprus | lat 34.99, lon 34.0
+rhodes | Rhodes (Lindos/Faliraki) | Greece | lat 36.2, lon 28.1
+heraklion | Crete – Heraklion coast | Greece | lat 35.34, lon 25.13
+chania | Crete – Chania | Greece | lat 35.51, lon 24.02
+kos | Kos | Greece | lat 36.89, lon 27.29
+santorini | Santorini | Greece | lat 36.42, lon 25.43
+mykonos | Mykonos | Greece | lat 37.45, lon 25.33
+corfu | Corfu | Greece | lat 39.62, lon 19.92
+athens | Athens Riviera | Greece | lat 37.86, lon 23.75
+antalya | Antalya | Turkey | lat 36.88, lon 30.7
+kas | Kaş / Kalkan | Turkey | lat 36.2, lon 29.64
+fethiye | Fethiye / Ölüdeniz | Turkey | lat 36.55, lon 29.12
+bodrum | Bodrum | Turkey | lat 37.03, lon 27.43
+cappadocia | Cappadocia (Göreme) | Turkey | lat 38.64, lon 34.83
+malta | Malta | Malta | lat 35.9, lon 14.5
+marrakech | Marrakech | Morocco | lat 31.63, lon -8.0
+agadir | Agadir | Morocco | lat 30.42, lon -9.6
+djerba | Djerba | Tunisia | lat 33.8, lon 10.85
+tenerife | Tenerife south (Costa Adeje) | Spain (Canary Islands) | lat 28.08, lon -16.73
+grancanaria | Gran Canaria (Maspalomas) | Spain (Canary Islands) | lat 27.76, lon -15.58
+lanzarote | Lanzarote | Spain (Canary Islands) | lat 28.92, lon -13.66
+madeira | Madeira (Funchal) | Portugal | lat 32.65, lon -16.91
+sal | Sal (Santa Maria) | Cape Verde | lat 16.6, lon -22.9
+zanzibar | Zanzibar (Nungwi) | Tanzania | lat -5.73, lon 39.3
+diani | Diani Beach | Kenya | lat -4.32, lon 39.58
+mara | Masai Mara | Kenya | lat -1.5, lon 35.15
+amboseli | Amboseli | Kenya | lat -2.65, lon 37.26
+serengeti | Serengeti (Seronera) | Tanzania | lat -2.45, lon 34.83
+tarangire | Tarangire / Ngorongoro | Tanzania | lat -3.85, lon 36.0
+rwanda | Volcanoes NP (Musanze) | Rwanda | lat -1.5, lon 29.63
+kruger | Kruger (Sabi Sand) | South Africa | lat -24.85, lon 31.5
+capetown | Cape Town | South Africa | lat -33.92, lon 18.42
+durban | Durban / Umhlanga | South Africa | lat -29.73, lon 31.09
+okavango | Okavango Delta | Botswana | lat -19.3, lon 22.9
+chobe | Chobe (Kasane) | Botswana | lat -17.8, lon 25.15
+vicfalls | Victoria Falls | Zimbabwe / Zambia | lat -17.93, lon 25.83
+luangwa | South Luangwa | Zambia | lat -13.1, lon 31.8
+etosha | Etosha | Namibia | lat -19.0, lon 15.9
+sossusvlei | Sossusvlei | Namibia | lat -24.73, lon 15.3
+vilanculos | Bazaruto / Vilanculos | Mozambique | lat -21.98, lon 35.32
+nosybe | Nosy Be | Madagascar | lat -13.32, lon 48.26
+mauritius_nw | Mauritius north-west (Grand Baie / Flic en Flac) | Mauritius | lat -20.1, lon 57.55
+mauritius_e | Mauritius east (Belle Mare) | Mauritius | lat -20.19, lon 57.77
+reunion | Réunion west coast (St-Gilles) | France (Réunion) | lat -21.05, lon 55.22
+mahe | Seychelles – Mahé | Seychelles | lat -4.62, lon 55.45
+praslin | Seychelles – Praslin | Seychelles | lat -4.33, lon 55.74
+maldives_male | Maldives – North Malé atoll (speedboat resort) | Maldives | lat 4.3, lon 73.5
+maldives_baa | Maldives – Baa atoll (seaplane resort) | Maldives | lat 5.1, lon 73.0
+maldives_addu | Maldives – Addu atoll (Gan) | Maldives | lat -0.65, lon 73.15
+srilanka_sw | Sri Lanka south-west coast (Bentota–Galle) | Sri Lanka | lat 6.2, lon 80.05
+srilanka_trinco | Sri Lanka east coast (Trincomalee/Nilaveli) | Sri Lanka | lat 8.68, lon 81.2
+srilanka_arugam | Sri Lanka east coast (Arugam Bay) | Sri Lanka | lat 6.84, lon 81.83
+sigiriya | Sri Lanka Cultural Triangle (Sigiriya) | Sri Lanka | lat 7.95, lon 80.76
+goa | Goa (north) | India | lat 15.55, lon 73.75
+kerala | Kerala (Kovalam) | India | lat 8.4, lon 76.98
+jaipur | Jaipur | India | lat 26.92, lon 75.82
+udaipur | Udaipur | India | lat 24.58, lon 73.71
+agra | Agra | India | lat 27.17, lon 78.04
+andaman | Andaman Islands (Havelock) | India | lat 11.97, lon 92.99
+kathmandu | Kathmandu | Nepal | lat 27.7, lon 85.32
+paro | Paro / Thimphu | Bhutan | lat 27.43, lon 89.42
+phuket | Phuket (Andaman coast) | Thailand | lat 7.9, lon 98.3
+krabi | Krabi / Ao Nang (Andaman coast) | Thailand | lat 8.03, lon 98.82
+samui | Koh Samui (Gulf coast) | Thailand | lat 9.5, lon 100.0
+bangkok | Bangkok | Thailand | lat 13.75, lon 100.5
+chiangmai | Chiang Mai | Thailand | lat 18.79, lon 98.98
+huahin | Hua Hin (Gulf coast) | Thailand | lat 12.57, lon 99.96
+kohchang | Koh Chang (eastern Gulf) | Thailand | lat 12.05, lon 102.33
+danang | Da Nang / Hoi An | Vietnam | lat 15.9, lon 108.33
+nhatrang | Nha Trang | Vietnam | lat 12.24, lon 109.19
+phuquoc | Phu Quoc | Vietnam | lat 10.2, lon 103.97
+halong | Ha Long Bay | Vietnam | lat 20.95, lon 107.05
+hcmc | Ho Chi Minh City | Vietnam | lat 10.78, lon 106.7
+siemreap | Siem Reap (Angkor) | Cambodia | lat 13.36, lon 103.86
+luangprabang | Luang Prabang | Laos | lat 19.89, lon 102.13
+langkawi | Langkawi | Malaysia | lat 6.35, lon 99.8
+penang | Penang | Malaysia | lat 5.42, lon 100.33
+kotakinabalu | Kota Kinabalu (Borneo) | Malaysia | lat 5.98, lon 116.07
+singapore | Singapore | Singapore | lat 1.29, lon 103.85
+bali | Bali (south) | Indonesia | lat -8.72, lon 115.17
+lombok | Lombok / Gili Islands | Indonesia | lat -8.35, lon 116.04
+labuanbajo | Labuan Bajo (Komodo) | Indonesia | lat -8.5, lon 119.88
+boracay | Boracay | Philippines | lat 11.97, lon 121.92
+elnido | El Nido (Palawan) | Philippines | lat 11.18, lon 119.39
+bohol | Bohol (Panglao) | Philippines | lat 9.58, lon 123.77
+hongkong | Hong Kong | Hong Kong (China) | lat 22.3, lon 114.17
+taipei | Taipei | Taiwan | lat 25.03, lon 121.56
+okinawa | Okinawa (Naha) | Japan | lat 26.21, lon 127.68
+ishigaki | Ishigaki | Japan | lat 24.34, lon 124.16
+tokyo | Tokyo | Japan | lat 35.68, lon 139.76
+jeju | Jeju | South Korea | lat 33.5, lon 126.53
+sanya | Sanya (Hainan) | China | lat 18.25, lon 109.5
+loscabos | Los Cabos | Mexico | lat 22.89, lon -109.92
+lapaz | La Paz (Baja California Sur) | Mexico | lat 24.14, lon -110.31
+vallarta | Puerto Vallarta | Mexico | lat 20.62, lon -105.23
+huatulco | Huatulco (Oaxaca coast) | Mexico | lat 15.77, lon -96.13
+zihuatanejo | Ixtapa / Zihuatanejo | Mexico | lat 17.64, lon -101.55
+cancun | Cancún | Mexico | lat 21.13, lon -86.75
+tulum | Tulum / Playa del Carmen | Mexico | lat 20.21, lon -87.46
+merida | Mérida | Mexico | lat 20.97, lon -89.62
+phoenix | Phoenix / Scottsdale | USA | lat 33.49, lon -111.93
+palmsprings | Palm Springs | USA | lat 33.83, lon -116.55
+lasvegas | Las Vegas | USA | lat 36.17, lon -115.14
+sandiego | San Diego | USA | lat 32.72, lon -117.16
+moab | Moab (Arches/Canyonlands) | USA | lat 38.57, lon -109.55
+miami | Miami Beach | USA | lat 25.79, lon -80.13
+keywest | Florida Keys (Key West) | USA | lat 24.55, lon -81.78
+naples | Florida Gulf coast (Naples) | USA | lat 26.14, lon -81.79
+orlando | Orlando | USA | lat 28.54, lon -81.38
+honolulu | Hawaii – Honolulu (Waikiki) | USA | lat 21.28, lon -157.83
+maui | Hawaii – Maui (Wailea) | USA | lat 20.73, lon -156.45
+kona | Hawaii – Big Island (Kona) | USA | lat 19.64, lon -155.99
+barbados | Barbados | Barbados | lat 13.1, lon -59.6
+antigua | Antigua | Antigua and Barbuda | lat 17.12, lon -61.85
+stlucia | St Lucia | St Lucia | lat 13.9, lon -60.97
+montegobay | Montego Bay | Jamaica | lat 18.47, lon -77.92
+nassau | Nassau | Bahamas | lat 25.06, lon -77.35
+puntacana | Punta Cana | Dominican Republic | lat 18.58, lon -68.37
+aruba | Aruba | Aruba (Netherlands) | lat 12.52, lon -70.03
+turksandcaicos | Turks and Caicos (Providenciales) | Turks and Caicos | lat 21.79, lon -72.2
+guanacaste | Guanacaste coast | Costa Rica | lat 10.6, lon -85.7

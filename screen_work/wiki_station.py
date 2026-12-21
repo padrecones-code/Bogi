@@ -1,7 +1,7 @@
 import json, time, sys
 from wiki_map import W
 import wiki_climate as wc
-ids = json.load(open("step2_survivors.json"))
+ids = sys.argv[2:] if len(sys.argv) > 2 else json.load(open("step2_survivors.json"))
 out = json.load(open("wiki_station.json")) if len(sys.argv) > 1 and sys.argv[1] == "keep" else {}
 def ok(b): return all(b[m]["high"] is not None for m in ("Mar", "Apr", "May"))
 for cid in ids:

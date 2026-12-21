@@ -2970,5 +2970,381 @@
 },
 "n_boxes": 2,
 "note": ""
+},
+"luangprabang": {
+"title": "Luang Prabang",
+"box": {
+"location": "Luang Prabang, elevation {{convert|305|m|ft|abbr=on}}, (1991\u20132020)",
+"source": "[[World Meteorological Organization]] [[NOAA]] (humidity, 1961\u20131990),<ref>{{cite web",
+"raindays_unit": "1.0 mm",
+"Mar": {
+"high": 34.1,
+"low": 18.3,
+"sun": 174.3,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 74.0
+},
+"Apr": {
+"high": 35.2,
+"low": 21.6,
+"sun": 185.3,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 76.0
+},
+"May": {
+"high": 34.6,
+"low": 23.3,
+"sun": 184.0,
+"d_sun": null,
+"precip_days": 14.0,
+"dew": null,
+"humidity": 81.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"lombok": {
+"title": "Mataram (city)",
+"box": {
+"location": "Mataram",
+"source": " ",
+"raindays_unit": "",
+"Mar": {
+"high": 30.7,
+"low": 22.4,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 31.3,
+"low": 21.7,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 31.0,
+"low": 21.1,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"labuanbajo": {
+"title": "Labuan Bajo",
+"box": {
+"location": "Labuan Bajo",
+"source": "Climate-Data.org<ref>{{cite web ",
+"raindays_unit": "",
+"Mar": {
+"high": 30.5,
+"low": 20.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 31.0,
+"low": 20.6,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 30.8,
+"low": 19.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"boracay": {
+"title": "Boracay",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"bohol": {
+"title": "Tagbilaran",
+"box": {
+"location": "Tagbilaran City (1981\u20132010)",
+"source": "[[Philippine Atmospheric, Geophysical and Astronomical Services Administration|PAGASA]]<ref name=PAGASAnormals> ",
+"raindays_unit": "0.1 mm <!--If entering the average number of days, then the unit requirement should be used, because this varies between countries. Eg. 0.2 cm, 0.2 mm.-->",
+"Mar": {
+"high": 32.4,
+"low": 22.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": null,
+"humidity": 79.0
+},
+"Apr": {
+"high": 33.3,
+"low": 23.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 78.0
+},
+"May": {
+"high": 33.5,
+"low": 24.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 79.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"ishigaki": {
+"title": "Ishigaki (city)",
+"box": {
+"location": "Ishigaki (1991\u20132020 normals, extremes 1896\u2013present)",
+"source": "Japan Meteorological Agency<ref>{{cite web ",
+"raindays_unit": "0.5 mm",
+"Mar": {
+"high": 23.7,
+"low": 18.6,
+"sun": 118.1,
+"d_sun": null,
+"precip_days": 11.7,
+"dew": null,
+"humidity": 74.0
+},
+"Apr": {
+"high": 26.0,
+"low": 21.3,
+"sun": 130.3,
+"d_sun": null,
+"precip_days": 10.3,
+"dew": null,
+"humidity": 77.0
+},
+"May": {
+"high": 28.7,
+"low": 23.9,
+"sun": 164.3,
+"d_sun": null,
+"precip_days": 11.1,
+"dew": null,
+"humidity": 79.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"lapaz": {
+"title": "La Paz, Baja California Sur",
+"box": {
+"location": "La Paz (1991\u20132020, extremes 1940\u2013present)",
+"source": "[[Servicio Meteorol\u00f3gico Nacional (Mexico)|Servicio Meteorologico Nacional]]<ref name=SMN1>{{cite web [[World Meteorological Organization]] (relative humidity and sun 1981\u20132010)<ref name=WMO>",
+"raindays_unit": "0.1 mm",
+"Mar": {
+"high": 29.3,
+"low": 13.7,
+"sun": 274.0,
+"d_sun": null,
+"precip_days": 0.6,
+"dew": null,
+"humidity": 60.6
+},
+"Apr": {
+"high": 32.2,
+"low": 15.2,
+"sun": 292.9,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": null,
+"humidity": 57.4
+},
+"May": {
+"high": 35.3,
+"low": 16.9,
+"sun": 323.2,
+"d_sun": null,
+"precip_days": 0.6,
+"dew": null,
+"humidity": 60.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"honolulu": {
+"title": "Honolulu",
+"box": {
+"location": "",
+"source": "NOAA (relative humidity and sun 1961\u20131990)<ref name=\"NOAA\"> UV Index Today (1995 to 2022)<ref name = \"UVIT\">",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 27.3,
+"low": 20.1,
+"sun": 259.2,
+"d_sun": null,
+"precip_days": 8.7,
+"dew": null,
+"humidity": 68.8
+},
+"Apr": {
+"high": 28.4,
+"low": 21.2,
+"sun": 251.8,
+"d_sun": null,
+"precip_days": 7.5,
+"dew": null,
+"humidity": 67.3
+},
+"May": {
+"high": 29.3,
+"low": 21.9,
+"sun": 280.6,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 66.1
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"maui": {
+"title": "Kahului, Hawaii",
+"box": {
+"location": "Kahului Airport, Hawaii (1991\u22122020 normals,<ref>Mean monthly maxima and minima (i.e. the expected highest and lowest temperature readings at any point during the year or given month) calculated based on data at said location from 1991 to 2020.</ref> extremes 1905\u2212present)",
+"source": "[[NOAA]] (relative humidity and sun 1961\u22121990)<ref name= NOAA> ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 28.3,
+"low": 18.4,
+"sun": 239.6,
+"d_sun": null,
+"precip_days": 10.2,
+"dew": null,
+"humidity": 74.1
+},
+"Apr": {
+"high": 29.2,
+"low": 19.2,
+"sun": 235.6,
+"d_sun": null,
+"precip_days": 8.6,
+"dew": null,
+"humidity": 72.2
+},
+"May": {
+"high": 30.3,
+"low": 19.8,
+"sun": 275.3,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": null,
+"humidity": 71.3
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"kona": {
+"title": "Kailua-Kona, Hawaii",
+"box": {
+"location": "Kona International Airport (1991\u20132020 normals, extremes 1998\u2013present)",
+"source": " ",
+"raindays_unit": "0.01 in",
+"Mar": {
+"high": 27.9,
+"low": 20.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.8,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 28.4,
+"low": 21.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.2,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 28.8,
+"low": 22.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"perth": {
+"title": "Perth",
+"box": {
+"location": "Perth Metro",
+"source": " ",
+"raindays_unit": "1 mm",
+"Mar": {
+"high": 29.7,
+"low": 16.9,
+"sun": 297.6,
+"d_sun": null,
+"precip_days": 2.6,
+"dew": 11.7,
+"humidity": null
+},
+"Apr": {
+"high": 26.0,
+"low": 13.8,
+"sun": 249.0,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": 11.0,
+"humidity": null
+},
+"May": {
+"high": 22.4,
+"low": 10.5,
+"sun": 207.0,
+"d_sun": null,
+"precip_days": 8.7,
+"dew": 9.7,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
 }
 }

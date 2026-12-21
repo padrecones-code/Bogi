@@ -21,4 +21,5 @@ W = {
 "miami":"Climate of Miami","keywest":"Key West, Florida","naples":"Naples, Florida","orlando":"Orlando, Florida","honolulu":"Honolulu","maui":"Kahului, Hawaii",
 "kona":"Kailua, Hawaii County, Hawaii","barbados":"Bridgetown","antigua":"Antigua","stlucia":"Castries","montegobay":"Montego Bay","nassau":"Nassau, Bahamas",
 "puntacana":"Punta Cana","aruba":"Aruba","turksandcaicos":"Providenciales","guanacaste":"Liberia, Costa Rica",
+    "perth": "Perth",
 }

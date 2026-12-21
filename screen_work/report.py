@@ -1,6 +1,8 @@
 import json, collections
 from candidates import C
-rows = json.load(open("rows.json"))
+import os
+SUFFIX = os.environ.get("SCREEN_SUFFIX", "")
+rows = json.load(open(f"rows{SUFFIX}.json"))
 by = collections.defaultdict(dict)
 for r in rows: by[r["id"]][r["period"]] = r
 ORDER = [c[0] for c in C]
@@ -32,7 +34,7 @@ def flags(r):
     return "; ".join(out)
 L = []
 A = L.append
-A(open("report_intro.md").read())
+A(open(os.environ.get("SCREEN_INTRO", "report_intro.md")).read())
 for p in ("P1", "P2", "P3"):
     A(f"\n## {PL[p]}: destinations that pass or are borderline\n")
     A("Listed by region, not ranked. (B) = borderline on that value. Travel times are door to door: flights + layovers + transfer to the destination.\n")
@@ -148,5 +150,5 @@ for cid in ORDER:
             A(f"| {r['destination']} | {p} | {e[2]} | {f(r.get('us_aqi_mean'), 0)} | {f(r.get('pct_days_aqi_max_over_150'), 0)}% |")
 A("\nThe AQI is a CAMS model estimate. At Salalah and Aswan it is driven mostly by dust, and it varies widely between years (see Methods). Salalah in P1 would be on the shortlist apart from this rule.\n")
 A(open("report_methods.md").read())
-open("../screen_report.md", "w").write("\n".join(L))
+open(f"../screen_report{SUFFIX}.md", "w").write("\n".join(L))
 print("written", len(L))

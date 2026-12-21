@@ -1,5 +1,6 @@
 import json, csv, os, re
 from candidates import C
+SUFFIX = os.environ.get("SCREEN_SUFFIX", "")
 import travel_final as T, advice
 from crit import judge
 from wiki_map import W
@@ -70,7 +71,7 @@ for c in C:
         row.update(step1_travel=s1, step1_reason=s1_reason)
         row.update(fcdo_advice={"none": "no advice against travel", "AABE": "advise against all but essential travel", "AAT": "advise against all travel"}[f_lv],
                    fcdo_detail=f_note, fcdo_page_updated=f_upd, fcdo_checked=CHECKED, fcdo_url=f_url,
-                   smartraveller_level=sr_lv if sr_lv is not None else "no data", smartraveller_detail=sr_note[:300], smartraveller_updated=sr_upd,
+                   smartraveller_level=sr_lv if sr_lv is not None else ("n/a (Australia is domestic for the Melbourne traveller)" if c[2] == "Australia" else "no data"), smartraveller_detail=sr_note[:300], smartraveller_updated=sr_upd,
                    smartraveller_checked=CHECKED + " (via search-engine summaries; site blocked from this environment)", smartraveller_confidence=sr_conf, smartraveller_source=sr_src,
                    step2_advice=s2, step2_reason=s2_reason)
         s3 = "not assessed"
@@ -92,7 +93,7 @@ for c in C:
                 if stn["wet"] is not None and abs(stn["wet"] - v["wet_pct"]) >= 10: dis.append(f"wet days {stn['wet']:.0f}% vs ERA5 {v['wet_pct']:.0f}%")
                 row.update(station_name=clean_wiki(stn["name"], stn["page"]), station_page=f"https://en.wikipedia.org/wiki/{stn['page'].replace(' ', '_')}", station_tmax_c=r1(stn["tmax"]), station_tmin_c=r1(stn["tmin"]),
                            station_sunshine_h=r1(stn["sun"]) if stn["sun"] is not None else "no data", station_wet_days_pct=r1(stn["wet"]) if stn["wet"] is not None else "no data",
-                           station_raindays_threshold=_html.unescape(stn["unit"] or "unspecified").replace("\xa0", " "), station_material_disagreement="; ".join(dis))
+                           station_raindays_threshold=_html.unescape(_re.sub(r"<!--.*?-->", "", stn["unit"] or "", flags=_re.S).strip() or "unspecified").replace("\xa0", " "), station_material_disagreement="; ".join(dis))
             else:
                 row.update(station_name="no data", station_material_disagreement=WIKI.get(cid, {}).get("note", "no station table found"))
         elif s2 == "PASS":
@@ -128,8 +129,8 @@ cols = []
 for r in rows:
     for k in r:
         if k not in cols: cols.append(k)
-with open("../screen_results.csv", "w", newline="") as f:
+with open(f"../screen_results{SUFFIX}.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
-json.dump(rows, open("rows.json", "w"), indent=0)
+json.dump(rows, open(f"rows{SUFFIX}.json", "w"), indent=0)
 import collections
 print(len(rows), collections.Counter((r["period"], r["overall"]) for r in rows))

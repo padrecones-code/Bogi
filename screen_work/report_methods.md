@@ -54,7 +54,8 @@
   - Overnight low: daily minimum temperature.
 - **Air quality rule.** A period fails if the mean hourly CAMS US AQI over that period's days in 2023–2026 is above 150. Using the median of the yearly means instead gives the same result for Salalah P1 (yearly means 57, 303, 236 and 160) and Aswan P3 (66, 120, 232 and 209). Aswan P3 fails on heat anyway.
 - **Station check.**
-  - Monthly normals were weighted to each period: P1 = 11/15 March + 4/15 April; P2 = April; P3 = May.
+  - Monthly normals were turned into daily values. Each month's normal sits at the middle of the month, and the days between are interpolated linearly between neighbouring months (February to June were read). The daily values were then averaged over the period's own calendar days. Late May therefore leans towards June, and Easter towards a mix of late March and early April.
+  - This interpolation does not exactly preserve each month's average, but the error is small next to the other differences between station and ERA5.
   - Sunshine per day = monthly hours ÷ days in the month.
   - Rain days % = days ÷ days in the month. The rain-day threshold differs between stations (≥ 0.1, 0.2, 0.25, 0.5 or 1 mm, or ≥ 0.01 in; some tables do not state one) and is recorded per row.
   - A disagreement counts as material if the high differs by ≥ 1.5 °C, sunshine by ≥ 1.5 h, or rain days by ≥ 10 percentage points.

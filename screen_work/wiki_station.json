@@ -5,6 +5,15 @@
 "location": "Dubai (maximum records from both Jebel Ali and international airport)",
 "source": "Dubai Meteorological Office climatebase.ru (extremes)<ref name=\"climatebase\">{{cite web",
 "raindays_unit": "",
+"Feb": {
+"high": 25.0,
+"low": 15.5,
+"sun": 241.0,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": 11.2,
+"humidity": 64.0
+},
 "Mar": {
 "high": 30.0,
 "low": 18.3,
@@ -31,6 +40,15 @@
 "precip_days": 0.3,
 "dew": 20.9,
 "humidity": 50.0
+},
+"Jun": {
+"high": 39.9,
+"low": 26.9,
+"sun": 345.0,
+"d_sun": null,
+"precip_days": 0.2,
+"dew": 23.8,
+"humidity": 55.0
 }
 },
 "n_boxes": 2,
@@ -42,6 +60,15 @@
 "location": "Abu Dhabi (Zayed International Airport), 1991\u20132020 normals",
 "source": "[[NOAA]] (humidity 1981-2010)<ref name=\"NOAA\">{{cite web Climate Yearly Report<ref name=\"National Center of Meteorology\">",
 "raindays_unit": "1&nbsp;mm",
+"Feb": {
+"high": 26.5,
+"low": 15.9,
+"sun": 245.7,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": 66.0
+},
 "Mar": {
 "high": 29.7,
 "low": 17.5,
@@ -68,6 +95,15 @@
 "precip_days": 1.0,
 "dew": null,
 "humidity": 50.0
+},
+"Jun": {
+"high": 41.4,
+"low": 26.9,
+"sun": 341.3,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": 54.0
 }
 },
 "n_boxes": 1,
@@ -79,6 +115,15 @@
 "location": "Ras Al Khaimah International Airport (1991\u20132020)",
 "source": "[[NOAA]] (humidity 1981-2010) ",
 "raindays_unit": "1 mm",
+"Feb": {
+"high": 27.0,
+"low": 13.6,
+"sun": 221.0,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": 69.0
+},
 "Mar": {
 "high": 30.3,
 "low": 16.2,
@@ -105,6 +150,15 @@
 "precip_days": 1.0,
 "dew": null,
 "humidity": 46.0
+},
+"Jun": {
+"high": 42.0,
+"low": 26.7,
+"sun": 318.3,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": 50.0
 }
 },
 "n_boxes": 1,
@@ -116,6 +170,15 @@
 "location": "Fujairah International Airport (1991\u20132020)",
 "source": "[[NOAA]] (humidity 1981-2010) ",
 "raindays_unit": "1 mm",
+"Feb": {
+"high": 25.9,
+"low": 18.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.4,
+"dew": null,
+"humidity": 64.0
+},
 "Mar": {
 "high": 28.6,
 "low": 20.5,
@@ -142,6 +205,15 @@
 "precip_days": 1.6,
 "dew": null,
 "humidity": 47.0
+},
+"Jun": {
+"high": 39.3,
+"low": 31.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": 57.0
 }
 },
 "n_boxes": 1,
@@ -153,6 +225,15 @@
 "location": "Doha (1992\u20132021, extremes 1962\u20132013)",
 "source": " ",
 "raindays_unit": "",
+"Feb": {
+"high": 24.0,
+"low": 15.8,
+"sun": 234.5,
+"d_sun": null,
+"precip_days": null,
+"dew": 14.4,
+"humidity": 73.0
+},
 "Mar": {
 "high": 27.7,
 "low": 18.5,
@@ -179,6 +260,15 @@
 "precip_days": null,
 "dew": 21.5,
 "humidity": 49.0
+},
+"Jun": {
+"high": 42.2,
+"low": 30.5,
+"sun": 345.0,
+"d_sun": null,
+"precip_days": null,
+"dew": 22.9,
+"humidity": 46.0
 }
 },
 "n_boxes": 1,
@@ -190,6 +280,15 @@
 "location": "Muscat (Muscat International Airport) (1991\u20132020 normals, extremes 1961\u20131990)",
 "source": "NOAA (humidity and sun 1991\u20131960) Starlings Roost Weather",
 "raindays_unit": "",
+"Feb": {
+"high": 26.3,
+"low": 17.8,
+"sun": 244.8,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 64.0
+},
 "Mar": {
 "high": 29.4,
 "low": 20.3,
@@ -216,6 +315,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": 42.0
+},
+"Jun": {
+"high": 39.4,
+"low": 30.4,
+"sun": 325.7,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 49.0
 }
 },
 "n_boxes": 1,
@@ -227,6 +335,15 @@
 "location": "Salalah (Salalah International Airport) (1991\u20132020 normals, extremes 1960\u20131990, 1999\u20132023)",
 "source": "NOAA (humidity and sun 1961\u20131990)<ref name= NOAA>{{cite web Starlings Roost Weather<ref>{{cite web |url=http://starlingsroost.ddns.net/weather/worldclimate/graphs.php?climate=9120&code=41316",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 28.1,
+"low": 20.0,
+"sun": 256.8,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": null,
+"humidity": 58.0
+},
 "Mar": {
 "high": 30.1,
 "low": 22.1,
@@ -253,6 +370,15 @@
 "precip_days": 0.8,
 "dew": null,
 "humidity": 75.0
+},
+"Jun": {
+"high": 31.9,
+"low": 27.6,
+"sun": 199.5,
+"d_sun": null,
+"precip_days": 1.2,
+"dew": null,
+"humidity": 80.0
 }
 },
 "n_boxes": 2,
@@ -264,6 +390,15 @@
 "location": "(Khasab Airport) (1991\u20132020 normals and extremes 2005\u20132022)",
 "source": "NOAA (precipitation and humidity 1961\u20131990)<ref name= NOAA>{{Cite FTP |url = ftp://ftp.atdd.noaa.gov/pub/GCOS/WMO-Normals/RA-II/OM/41240.TXT Starlings Roost Weather<ref>{{cite web |url=http://starlingsroost.ddns.net/weather/worldclimate/graphs.php?climate=9120&code=41241",
 "raindays_unit": "",
+"Feb": {
+"high": 26.0,
+"low": 18.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": 15.6,
+"humidity": 66.0
+},
 "Mar": {
 "high": 30.0,
 "low": 21.6,
@@ -290,6 +425,15 @@
 "precip_days": null,
 "dew": 26.4,
 "humidity": 60.0
+},
+"Jun": {
+"high": 41.3,
+"low": 32.5,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": 28.6,
+"humidity": 63.0
 }
 },
 "n_boxes": 1,
@@ -301,6 +445,15 @@
 "location": "Nizwa, elevation {{convert|462|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 2003\u20132023)",
 "source": "''World Meteorological Organization'' (precipitation 1999\u20132009) Starlings Roost Weather<ref>{{cite web |url=http://starlingsroost.ddns.net/weather/worldclimate/graphs.php?climate=9120&code=41255",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 28.8,
+"low": 14.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 32.8,
 "low": 17.6,
@@ -327,6 +480,15 @@
 "precip_days": 0.9,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 43.3,
+"low": 28.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.3,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -338,6 +500,15 @@
 "location": "Aqaba (1991\u20132020 normals, extremes 1950\u2013present)",
 "source": "Jordan Meteorological Department<ref>{{Cite web ",
 "raindays_unit": "",
+"Feb": {
+"high": 22.6,
+"low": 10.7,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 45.0
+},
 "Mar": {
 "high": 26.4,
 "low": 13.7,
@@ -364,6 +535,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": 30.0
+},
+"Jun": {
+"high": 40.1,
+"low": 24.8,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 27.0
 }
 },
 "n_boxes": 1,
@@ -375,6 +555,15 @@
 "location": "",
 "source": " ",
 "raindays_unit": "",
+"Feb": {
+"high": 13.1,
+"low": 2.8,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 16.6,
 "low": 5.6,
@@ -401,6 +590,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 28.6,
+"low": 14.1,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -412,6 +610,15 @@
 "location": "",
 "source": "Israel Meteorological Service ",
 "raindays_unit": "",
+"Feb": {
+"high": 21.7,
+"low": 13.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.5,
+"dew": null,
+"humidity": 38.0
+},
 "Mar": {
 "high": 24.8,
 "low": 16.7,
@@ -438,6 +645,15 @@
 "precip_days": 0.2,
 "dew": null,
 "humidity": 24.0
+},
+"Jun": {
+"high": 37.6,
+"low": 27.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": 23.0
 }
 },
 "n_boxes": 1,
@@ -449,6 +665,15 @@
 "location": "Hurghada 1961\u20131990",
 "source": "NOAA<ref name= NOAA>{{cite web ",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 22.2,
+"low": 11.1,
+"sun": 277.6,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 5.2,
+"humidity": 46.0
+},
 "Mar": {
 "high": 24.4,
 "low": 13.9,
@@ -475,6 +700,15 @@
 "precip_days": 0.0,
 "dew": 11.9,
 "humidity": 42.0
+},
+"Jun": {
+"high": 32.8,
+"low": 24.6,
+"sun": 348.0,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 14.2,
+"humidity": 41.0
 }
 },
 "n_boxes": 2,
@@ -486,6 +720,15 @@
 "location": "Luxor (1991\u20132020)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]] (humidity 1961\u20131990) [[Weather2Travel]] (sunshine hours)",
 "raindays_unit": "1 mm",
+"Feb": {
+"high": 25.3,
+"low": 8.9,
+"sun": 277.7,
+"d_sun": null,
+"precip_days": 0.4,
+"dew": null,
+"humidity": 47.0
+},
 "Mar": {
 "high": 29.7,
 "low": 12.8,
@@ -512,6 +755,15 @@
 "precip_days": 0.3,
 "dew": null,
 "humidity": 29.0
+},
+"Jun": {
+"high": 41.2,
+"low": 25.0,
+"sun": 369.9,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": 27.0
 }
 },
 "n_boxes": 1,
@@ -523,6 +775,15 @@
 "location": "Aswan (1991\u20132020, extremes 1918\u2013present)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]] (humidity, dew point, sun 1961\u20131990)<ref name=WMOCLINO> Meteo Climat (record temperatures)<ref name = meteoclimat>",
 "raindays_unit": "1 mm",
+"Feb": {
+"high": 25.9,
+"low": 11.7,
+"sun": 281.1,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 0.1,
+"humidity": 32.0
+},
 "Mar": {
 "high": 30.3,
 "low": 15.5,
@@ -549,6 +810,15 @@
 "precip_days": 0.0,
 "dew": 2.2,
 "humidity": 17.0
+},
+"Jun": {
+"high": 41.6,
+"low": 26.7,
+"sun": 363.2,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 3.1,
+"humidity": 16.0
 }
 },
 "n_boxes": 1,
@@ -560,6 +830,15 @@
 "location": "Cairo (Cairo International Airport), 1991\u20132020 normals",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]] (humidity, dew point, records 1961\u20131990)<ref name=WMOCLINO> Danish Meteorological Institute for sunshine (1931\u20131960)<ref name=DMI>",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 20.5,
+"low": 11.0,
+"sun": 234.0,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": 5.0,
+"humidity": 54.0
+},
 "Mar": {
 "high": 23.8,
 "low": 13.2,
@@ -586,6 +865,15 @@
 "precip_days": 0.6,
 "dew": 10.1,
 "humidity": 46.0
+},
+"Jun": {
+"high": 34.6,
+"low": 22.2,
+"sun": 357.0,
+"d_sun": null,
+"precip_days": 0.6,
+"dew": 13.9,
+"humidity": 49.0
 }
 },
 "n_boxes": 1,
@@ -597,6 +885,15 @@
 "location": "Paphos (Paphos International Airport) (1991\u20132020)",
 "source": " ",
 "raindays_unit": "",
+"Feb": {
+"high": 17.6,
+"low": 8.5,
+"sun": 191.2,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 69.0
+},
 "Mar": {
 "high": 19.2,
 "low": 9.6,
@@ -623,6 +920,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": 72.0
+},
+"Jun": {
+"high": 28.1,
+"low": 18.5,
+"sun": 371.8,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 73.0
 }
 },
 "n_boxes": 1,
@@ -634,6 +940,15 @@
 "location": "Larnaca (Larnaca International Airport) (1991\u20132020 normals, extremes 1881-present)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web Meteo Climat (record highs and lows)<ref name = meteoclimat>",
 "raindays_unit": "",
+"Feb": {
+"high": 17.5,
+"low": 7.6,
+"sun": 189.4,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 71.0
+},
 "Mar": {
 "high": 19.9,
 "low": 9.1,
@@ -660,6 +975,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": 63.0
+},
+"Jun": {
+"high": 30.6,
+"low": 20.1,
+"sun": 378.6,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 64.0
 }
 },
 "n_boxes": 1,
@@ -671,6 +995,15 @@
 "location": "",
 "source": "[[HNMS]] (1955\u20132010 normals) [[Deutscher Wetterdienst]] (Extremes 1961\u20131990), Info Climat (Extremes 1991\u2013present)",
 "raindays_unit": "",
+"Feb": {
+"high": 14.1,
+"low": 7.1,
+"sun": 134.4,
+"d_sun": null,
+"precip_days": 11.4,
+"dew": null,
+"humidity": 68.0
+},
 "Mar": {
 "high": 15.9,
 "low": 8.5,
@@ -697,6 +1030,15 @@
 "precip_days": 6.4,
 "dew": null,
 "humidity": 58.2
+},
+"Jun": {
+"high": 29.2,
+"low": 20.3,
+"sun": 336.0,
+"d_sun": null,
+"precip_days": 3.6,
+"dew": null,
+"humidity": 51.8
 }
 },
 "n_boxes": 2,
@@ -708,6 +1050,15 @@
 "location": "Antalya (1991\u20132020, extremes 1930\u2013present)",
 "source": "[[Turkish State Meteorological Service]]<ref name = TSMS>{{cite web [[NOAA]] (humidity, 1991-2020),<ref name=WMOCLINO>{{cite web",
 "raindays_unit": "",
+"Feb": {
+"high": 15.9,
+"low": 6.5,
+"sun": 161.0,
+"d_sun": null,
+"precip_days": 9.6,
+"dew": null,
+"humidity": 64.8
+},
 "Mar": {
 "high": 18.4,
 "low": 8.3,
@@ -734,6 +1085,15 @@
 "precip_days": 4.97,
 "dew": null,
 "humidity": 66.8
+},
+"Jun": {
+"high": 31.6,
+"low": 20.1,
+"sun": 330.0,
+"d_sun": null,
+"precip_days": 2.13,
+"dew": null,
+"humidity": 59.6
 }
 },
 "n_boxes": 1,
@@ -745,6 +1105,15 @@
 "location": "Skukuza, elevation {{convert|271|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1960\u20132023)",
 "source": "Starlings Roost Weather (precipitation 1911\u20132023)<ref> ",
 "raindays_unit": "0.25 mm",
+"Feb": {
+"high": 33.1,
+"low": 20.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.3,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 32.9,
 "low": 19.3,
@@ -771,6 +1140,15 @@
 "precip_days": 0.1,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 26.9,
+"low": 5.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -782,6 +1160,15 @@
 "location": "Cape Town (Cape Town International Airport) (1991\u20132020 normals)",
 "source": " [[South African Weather Service]] / [[National Oceanic and Atmospheric Administration|NOAA]]",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 27.3,
+"low": 16.5,
+"sun": 304.0,
+"d_sun": null,
+"precip_days": 1.8,
+"dew": null,
+"humidity": 72.0
+},
 "Mar": {
 "high": 26.0,
 "low": 15.0,
@@ -808,6 +1195,15 @@
 "precip_days": 7.4,
 "dew": null,
 "humidity": 81.0
+},
+"Jun": {
+"high": 18.2,
+"low": 8.1,
+"sun": 175.9,
+"d_sun": null,
+"precip_days": 10.1,
+"dew": null,
+"humidity": 81.0
 }
 },
 "n_boxes": 1,
@@ -819,6 +1215,15 @@
 "location": "Durban (Durban International Airport) (1991\u20132020 normals, extremes 1961\u20131990)",
 "source": "NOAA (sun, extremes and humidity 1961\u20131990)<ref name=\"NOAA\">{{cite web Starlings Roost Weather<ref>{{cite web",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 28.6,
+"low": 21.3,
+"sun": 178.8,
+"d_sun": null,
+"precip_days": 8.5,
+"dew": null,
+"humidity": 80.0
+},
 "Mar": {
 "high": 27.9,
 "low": 20.5,
@@ -845,6 +1250,15 @@
 "precip_days": 4.0,
 "dew": null,
 "humidity": 76.0
+},
+"Jun": {
+"high": 23.6,
+"low": 11.2,
+"sun": 224.9,
+"d_sun": null,
+"precip_days": 2.4,
+"dew": null,
+"humidity": 72.0
 }
 },
 "n_boxes": 1,
@@ -856,6 +1270,15 @@
 "location": "Port Louis",
 "source": "World Meteorological Organization. BBC Weather, Weather.Directory",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 31.4,
+"low": 24.0,
+"sun": 226.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 82.0
+},
 "Mar": {
 "high": 31.5,
 "low": 23.8,
@@ -882,6 +1305,15 @@
 "precip_days": 6.0,
 "dew": null,
 "humidity": 77.9
+},
+"Jun": {
+"high": 27.6,
+"low": 19.9,
+"sun": 210.0,
+"d_sun": null,
+"precip_days": 4.0,
+"dew": null,
+"humidity": 74.8
 }
 },
 "n_boxes": 1,
@@ -893,6 +1325,15 @@
 "location": "Port Louis",
 "source": "World Meteorological Organization. BBC Weather, Weather.Directory",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 31.4,
+"low": 24.0,
+"sun": 226.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 82.0
+},
 "Mar": {
 "high": 31.5,
 "low": 23.8,
@@ -919,6 +1360,15 @@
 "precip_days": 6.0,
 "dew": null,
 "humidity": 77.9
+},
+"Jun": {
+"high": 27.6,
+"low": 19.9,
+"sun": 210.0,
+"d_sun": null,
+"precip_days": 4.0,
+"dew": null,
+"humidity": 74.8
 }
 },
 "n_boxes": 1,
@@ -930,6 +1380,15 @@
 "location": "Victoria (Seychelles International Airport) 1991\u20132020",
 "source": "[[World Meteorological Organization]]",
 "raindays_unit": "",
+"Feb": {
+"high": 30.6,
+"low": 25.3,
+"sun": 177.8,
+"d_sun": null,
+"precip_days": null,
+"dew": 23.9,
+"humidity": 80.0
+},
 "Mar": {
 "high": 31.3,
 "low": 25.4,
@@ -956,6 +1415,15 @@
 "precip_days": null,
 "dew": 24.1,
 "humidity": 78.6
+},
+"Jun": {
+"high": 29.5,
+"low": 25.1,
+"sun": 215.7,
+"d_sun": null,
+"precip_days": null,
+"dew": 23.1,
+"humidity": 79.0
 }
 },
 "n_boxes": 2,
@@ -967,6 +1435,15 @@
 "location": "",
 "source": "[[World Meteorological Organization]] (humidity 1981-2010)<ref name=\"WMO\"> Meteo Climat (record highs and lows)<ref name = meteoclimat>{{cite web",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 31.0,
+"low": 26.3,
+"sun": 263.5,
+"d_sun": null,
+"precip_days": 3.2,
+"dew": null,
+"humidity": 76.0
+},
 "Mar": {
 "high": 31.6,
 "low": 26.8,
@@ -993,6 +1470,15 @@
 "precip_days": 15.0,
 "dew": null,
 "humidity": 80.0
+},
+"Jun": {
+"high": 31.1,
+"low": 26.4,
+"sun": 210.5,
+"d_sun": null,
+"precip_days": 12.9,
+"dew": null,
+"humidity": 80.0
 }
 },
 "n_boxes": 1,
@@ -1004,6 +1490,15 @@
 "location": "Hanimaadhoo International Airport, (elevation {{convert|1.4|m|ft|abbr=on}}, 1991\u22122020 normals)",
 "source": "[[NOAA]]<ref name=NOAA>{{cite web ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 31.2,
+"low": 24.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.7,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 32.1,
 "low": 25.6,
@@ -1030,6 +1525,15 @@
 "precip_days": 13.4,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 31.0,
+"low": 25.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 17.1,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -1041,6 +1545,15 @@
 "location": "Gan, (elevation {{convert|1.8|m|ft|abbr=on}}, 1991\u22122020 normals)",
 "source": "[[NOAA]]<ref name=NOAA>{{cite web ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 31.2,
+"low": 25.6,
+"sun": 247.9,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 31.6,
 "low": 25.5,
@@ -1067,6 +1580,15 @@
 "precip_days": 13.4,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 31.2,
+"low": 25.3,
+"sun": 217.4,
+"d_sun": null,
+"precip_days": 9.3,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -1078,6 +1600,15 @@
 "location": "Galle (1991\u20132020 normals)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web Department of Meteorology (records up to 2007)<ref name = records>",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 30.7,
+"low": 23.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 31.6,
 "low": 24.6,
@@ -1104,6 +1635,15 @@
 "precip_days": 17.2,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 29.4,
+"low": 25.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 16.6,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -1115,6 +1655,15 @@
 "location": "Trincomalee (1991\u20132020)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]] (humidity, 1961\u20131990)<ref name=\"WMONormals\">{{cite web [[Deutscher Wetterdienst]] (sun, 1975\u20131983),<ref name = DWD>",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 30.1,
+"low": 24.3,
+"sun": 268.4,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 72.0
+},
 "Mar": {
 "high": 31.7,
 "low": 24.8,
@@ -1141,6 +1690,15 @@
 "precip_days": 4.2,
 "dew": null,
 "humidity": 64.0
+},
+"Jun": {
+"high": 35.4,
+"low": 26.3,
+"sun": 231.0,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": 58.0
 }
 },
 "n_boxes": 1,
@@ -1152,6 +1710,15 @@
 "location": "Pottuvil (1991\u20132020)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web ",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 30.6,
+"low": 22.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.7,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 32.0,
 "low": 23.4,
@@ -1178,6 +1745,15 @@
 "precip_days": 3.6,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 35.0,
+"low": 25.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.2,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -1189,6 +1765,15 @@
 "location": "Anuradhapura (1991\u20132020)",
 "source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web ",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 32.2,
+"low": 22.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.3,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 34.8,
 "low": 23.5,
@@ -1215,6 +1800,15 @@
 "precip_days": 5.9,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 33.2,
+"low": 25.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.5,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -1226,6 +1820,15 @@
 "location": "Panaji (1991\u20132020, extremes 1901\u20132012)",
 "source": "[[India Meteorological Department]] (sun, 1971\u20132000)<ref name=IMDnormals> Tokyo Climate Center (mean temperatures 1991\u20132020)<ref name=TCC>",
 "raindays_unit": "",
+"Feb": {
+"high": 32.4,
+"low": 20.6,
+"sun": 291.0,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": 59.0
+},
 "Mar": {
 "high": 32.6,
 "low": 23.3,
@@ -1252,6 +1855,15 @@
 "precip_days": 3.6,
 "dew": null,
 "humidity": 69.0
+},
+"Jun": {
+"high": 30.9,
+"low": 24.9,
+"sun": 132.0,
+"d_sun": null,
+"precip_days": 21.2,
+"dew": null,
+"humidity": 83.0
 }
 },
 "n_boxes": 1,
@@ -1263,6 +1875,15 @@
 "location": "Thiruvananthapuram City (1991\u20132020, extremes 1901\u20132020)",
 "source": "[[India Meteorological Department]] (sun 1971\u20132000)<ref name=IMDnormals> Tokyo Climate Center (mean temperatures 1991\u20132020)<ref name=TCC1>",
 "raindays_unit": "",
+"Feb": {
+"high": 32.8,
+"low": 22.9,
+"sun": 248.6,
+"d_sun": null,
+"precip_days": 1.4,
+"dew": 22.0,
+"humidity": 63.0
+},
 "Mar": {
 "high": 33.5,
 "low": 24.3,
@@ -1289,6 +1910,15 @@
 "precip_days": 9.1,
 "dew": 24.0,
 "humidity": 75.0
+},
+"Jun": {
+"high": 30.4,
+"low": 23.8,
+"sun": 129.0,
+"d_sun": null,
+"precip_days": 16.0,
+"dew": 24.0,
+"humidity": 80.0
 }
 },
 "n_boxes": 2,
@@ -1300,6 +1930,15 @@
 "location": "Jaipur (Jaipur International Airport) 1991\u20132020, extremes 1952\u2013present",
 "source": "[[India Meteorological Department]] Tokyo Climate Center (mean temperatures 1991\u20132020)",
 "raindays_unit": "",
+"Feb": {
+"high": 26.1,
+"low": 12.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.9,
+"dew": 7.0,
+"humidity": 31.0
+},
 "Mar": {
 "high": 32.0,
 "low": 17.4,
@@ -1326,6 +1965,15 @@
 "precip_days": 1.3,
 "dew": 12.0,
 "humidity": 19.0
+},
+"Jun": {
+"high": 39.7,
+"low": 27.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.2,
+"dew": 19.0,
+"humidity": 35.0
 }
 },
 "n_boxes": 1,
@@ -1337,6 +1985,15 @@
 "location": "Udaipur Airport (1991\u20132020, extremes 1965\u20132012)",
 "source": "[[India Meteorological Department]]<ref>{{cite web ",
 "raindays_unit": "",
+"Feb": {
+"high": 27.9,
+"low": 10.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": null,
+"humidity": 28.0
+},
 "Mar": {
 "high": 33.6,
 "low": 15.6,
@@ -1363,6 +2020,15 @@
 "precip_days": 1.0,
 "dew": null,
 "humidity": 23.0
+},
+"Jun": {
+"high": 37.5,
+"low": 26.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 42.0
 }
 },
 "n_boxes": 2,
@@ -1374,6 +2040,15 @@
 "location": "Agra (1991\u20132020, extremes 1901\u20132002)",
 "source": "[[India Meteorological Department]]<ref name=IMDnormals> NOAA (1971\u20131990),<ref name= NOAA>",
 "raindays_unit": "",
+"Feb": {
+"high": 26.2,
+"low": 10.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": 11.0,
+"humidity": 52.0
+},
 "Mar": {
 "high": 32.1,
 "low": 14.2,
@@ -1400,6 +2075,15 @@
 "precip_days": 1.8,
 "dew": 17.0,
 "humidity": 39.0
+},
+"Jun": {
+"high": 41.1,
+"low": 25.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.2,
+"dew": 21.0,
+"humidity": 45.0
 }
 },
 "n_boxes": 1,
@@ -1411,6 +2095,15 @@
 "location": "Port Blair (1991\u20132020, extremes 1901\u2013present)",
 "source": "[[India Meteorological Department]] (1971\u20132000)<ref> NOAA (extremes",
 "raindays_unit": "",
+"Feb": {
+"high": 30.6,
+"low": 22.7,
+"sun": 265.6,
+"d_sun": null,
+"precip_days": 0.9,
+"dew": null,
+"humidity": 71.0
+},
 "Mar": {
 "high": 31.7,
 "low": 23.4,
@@ -1437,6 +2130,15 @@
 "precip_days": 15.9,
 "dew": null,
 "humidity": 83.0
+},
+"Jun": {
+"high": 30.0,
+"low": 24.6,
+"sun": 90.0,
+"d_sun": null,
+"precip_days": 18.7,
+"dew": null,
+"humidity": 86.0
 }
 },
 "n_boxes": 1,
@@ -1448,6 +2150,15 @@
 "location": "Kathmandu (Tribhuvan International Airport), elevation {{convert|1337|m|ft|abbr=on}} (1991\u20132020 normals, extremes 1968\u2013present)",
 "source": "[[World Meteorological Organization]]<ref name=WMO>{{cite web Department of Hydrology and Meteorology,<ref name = DHM>{{cite web",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 22.1,
+"low": 5.3,
+"sun": 209.0,
+"d_sun": null,
+"precip_days": 2.6,
+"dew": null,
+"humidity": 71.0
+},
 "Mar": {
 "high": 26.0,
 "low": 8.8,
@@ -1474,6 +2185,15 @@
 "precip_days": 11.9,
 "dew": null,
 "humidity": 57.0
+},
+"Jun": {
+"high": 29.5,
+"low": 19.3,
+"sun": 175.0,
+"d_sun": null,
+"precip_days": 16.9,
+"dew": null,
+"humidity": 73.0
 }
 },
 "n_boxes": 1,
@@ -1485,6 +2205,15 @@
 "location": "Paro, elevation {{convert|2406|m|ft|abbr=on}}, (1996\u20132017 normals)",
 "source": "National Center for Hydrology and Meteorology<ref>{{cite web World Meteorological Organization (rainy days 1996\u20132018)<ref>",
 "raindays_unit": "",
+"Feb": {
+"high": 15.0,
+"low": 1.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.1,
+"dew": null,
+"humidity": 67.7
+},
 "Mar": {
 "high": 17.9,
 "low": 4.3,
@@ -1511,6 +2240,15 @@
 "precip_days": 9.7,
 "dew": null,
 "humidity": 67.6
+},
+"Jun": {
+"high": 24.6,
+"low": 14.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 12.5,
+"dew": null,
+"humidity": 70.6
 }
 },
 "n_boxes": 1,
@@ -1522,6 +2260,15 @@
 "location": "Phuket (Mueang Phuket district) (1981\u20132010)",
 "source": "Thai Meteorological Department<ref name=TMD1>{{cite web Office of Water Management and Hydrology, Royal Irrigation Department (sun and humidity)<ref name=RID>{{cite web",
 "raindays_unit": "",
+"Feb": {
+"high": 33.6,
+"low": 24.9,
+"sun": 214.7,
+"d_sun": null,
+"precip_days": 3.1,
+"dew": null,
+"humidity": 69.0
+},
 "Mar": {
 "high": 34.0,
 "low": 25.4,
@@ -1548,6 +2295,15 @@
 "precip_days": 18.8,
 "dew": null,
 "humidity": 79.0
+},
+"Jun": {
+"high": 32.4,
+"low": 25.5,
+"sun": 150.0,
+"d_sun": null,
+"precip_days": 18.2,
+"dew": null,
+"humidity": 79.0
 }
 },
 "n_boxes": 2,
@@ -1559,6 +2315,15 @@
 "location": "Krabi (1981\u20132010, extremes 1994\u20132002, 2007\u2013present)",
 "source": "Thai Meteorological Department<ref name=TMD1>{{cite web Office of Water Management and Hydrology, Royal Irrigation Department (sun and humidity)<ref name=RID>{{cite web",
 "raindays_unit": "",
+"Feb": {
+"high": 34.2,
+"low": 22.0,
+"sun": 214.7,
+"d_sun": null,
+"precip_days": 4.5,
+"dew": null,
+"humidity": 73.0
+},
 "Mar": {
 "high": 34.3,
 "low": 23.0,
@@ -1585,6 +2350,15 @@
 "precip_days": 15.9,
 "dew": null,
 "humidity": 85.0
+},
+"Jun": {
+"high": 31.9,
+"low": 23.3,
+"sun": 150.0,
+"d_sun": null,
+"precip_days": 15.8,
+"dew": null,
+"humidity": 86.0
 }
 },
 "n_boxes": 1,
@@ -1596,6 +2370,15 @@
 "location": "Ko Samui (1991\u20132020, extremes 1968-present)",
 "source": "[[World Meteorological Organization]],<ref name=WMOCLINO>{{cite web Office of Water Management and Hydrology, Royal Irrigation Department (sun 1981\u20132010)<ref name=RID>{{cite web",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 29.4,
+"low": 24.9,
+"sun": 214.7,
+"d_sun": null,
+"precip_days": 4.3,
+"dew": 23.8,
+"humidity": 81.2
+},
 "Mar": {
 "high": 30.4,
 "low": 25.4,
@@ -1622,6 +2405,15 @@
 "precip_days": 11.0,
 "dew": 25.1,
 "humidity": 79.7
+},
+"Jun": {
+"high": 32.7,
+"low": 25.3,
+"sun": 150.0,
+"d_sun": null,
+"precip_days": 10.3,
+"dew": 24.4,
+"humidity": 78.1
 }
 },
 "n_boxes": 1,
@@ -1633,6 +2425,15 @@
 "location": "Bangkok Metropolis (1991\u20132020, extremes 1951\u2013present)",
 "source": "[[NOAA]],<ref name= WMOCLINO>{{cite web Meteo Climat (record)<ref name = meteoclimat>",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 33.7,
+"low": 24.8,
+"sun": 215.8,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": 70.5
+},
 "Mar": {
 "high": 34.7,
 "low": 26.4,
@@ -1659,6 +2460,15 @@
 "precip_days": 12.4,
 "dew": null,
 "humidity": 74.4
+},
+"Jun": {
+"high": 34.1,
+"low": 26.4,
+"sun": 158.4,
+"d_sun": null,
+"precip_days": 13.4,
+"dew": null,
+"humidity": 75.2
 }
 },
 "n_boxes": 1,
@@ -1670,6 +2480,15 @@
 "location": "Chiang Mai (1991\u20132020, extremes 1951\u2013present)",
 "source": "[[World Meteorological Organization]]<ref name=WMOCLINO>{{cite web Office of Water Management and Hydrology, Royal Irrigation Department (daily suns 1981\u20132010)<ref name=RID>{{cite web",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 32.9,
+"low": 16.8,
+"sun": 252.3,
+"d_sun": null,
+"precip_days": 0.7,
+"dew": 14.4,
+"humidity": 58.2
+},
 "Mar": {
 "high": 35.4,
 "low": 20.1,
@@ -1696,6 +2515,15 @@
 "precip_days": 12.0,
 "dew": 22.2,
 "humidity": 70.9
+},
+"Jun": {
+"high": 33.2,
+"low": 24.5,
+"sun": 145.7,
+"d_sun": null,
+"precip_days": 11.6,
+"dew": 23.1,
+"humidity": 76.3
 }
 },
 "n_boxes": 1,
@@ -1707,6 +2535,15 @@
 "location": "Hua Hin (1991\u20132020, extremes 1954-present)",
 "source": " ",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 31.1,
+"low": 23.6,
+"sun": 225.4,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": 21.8,
+"humidity": 73.0
+},
 "Mar": {
 "high": 32.3,
 "low": 24.9,
@@ -1733,6 +2570,15 @@
 "precip_days": 8.5,
 "dew": 24.2,
 "humidity": 74.0
+},
+"Jun": {
+"high": 33.4,
+"low": 26.1,
+"sun": 141.7,
+"d_sun": null,
+"precip_days": 9.2,
+"dew": 23.7,
+"humidity": 73.6
 }
 },
 "n_boxes": 1,
@@ -1750,6 +2596,15 @@
 "location": "Da Nang",
 "source": "Vietnam Institute for Building Science and Technology The Yearbook of Indochina",
 "raindays_unit": "",
+"Feb": {
+"high": 26.2,
+"low": 20.2,
+"sun": 146.0,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": 83.9
+},
 "Mar": {
 "high": 28.3,
 "low": 21.8,
@@ -1776,6 +2631,15 @@
 "precip_days": 9.2,
 "dew": null,
 "humidity": 79.3
+},
+"Jun": {
+"high": 34.5,
+"low": 26.0,
+"sun": 242.3,
+"d_sun": null,
+"precip_days": 8.1,
+"dew": null,
+"humidity": 76.4
 }
 },
 "n_boxes": 1,
@@ -1793,6 +2657,15 @@
 "location": "Ph\u00fa Qu\u1ed1c",
 "source": "Vietnam Institute for Building Science and Technology<ref name=IBST>{{cite web ",
 "raindays_unit": "",
+"Feb": {
+"high": 31.1,
+"low": 23.7,
+"sun": 232.4,
+"d_sun": null,
+"precip_days": 3.7,
+"dew": null,
+"humidity": 77.4
+},
 "Mar": {
 "high": 32.1,
 "low": 24.9,
@@ -1819,6 +2692,15 @@
 "precip_days": 19.0,
 "dew": null,
 "humidity": 83.2
+},
+"Jun": {
+"high": 30.4,
+"low": 25.6,
+"sun": 148.0,
+"d_sun": null,
+"precip_days": 21.0,
+"dew": null,
+"humidity": 85.2
 }
 },
 "n_boxes": 1,
@@ -1830,6 +2712,15 @@
 "location": "H\u1ea1 Long",
 "source": "Vietnam Institute for Building Science and Technology<ref name=IBST>{{cite web ",
 "raindays_unit": "",
+"Feb": {
+"high": 19.3,
+"low": 14.8,
+"sun": 48.0,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": null,
+"humidity": 84.6
+},
 "Mar": {
 "high": 21.8,
 "low": 17.5,
@@ -1856,6 +2747,15 @@
 "precip_days": 11.4,
 "dew": null,
 "humidity": 83.0
+},
+"Jun": {
+"high": 31.3,
+"low": 25.8,
+"sun": 173.0,
+"d_sun": null,
+"precip_days": 15.6,
+"dew": null,
+"humidity": 83.6
 }
 },
 "n_boxes": 1,
@@ -1867,6 +2767,15 @@
 "location": "Ho Chi Minh City (Tan Son Nhat International Airport)",
 "source": "Vietnam Institute for Building Science and Technology [[World Meteorological Organization]] (rainfall)",
 "raindays_unit": "",
+"Feb": {
+"high": 32.7,
+"low": 23.1,
+"sun": 246.0,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": 21.5,
+"humidity": 70.0
+},
 "Mar": {
 "high": 33.6,
 "low": 24.9,
@@ -1893,6 +2802,15 @@
 "precip_days": 13.0,
 "dew": 25.5,
 "humidity": 79.0
+},
+"Jun": {
+"high": 33.5,
+"low": 25.5,
+"sun": 171.0,
+"d_sun": null,
+"precip_days": 16.0,
+"dew": 25.4,
+"humidity": 82.0
 }
 },
 "n_boxes": 1,
@@ -1904,6 +2822,15 @@
 "location": "",
 "source": " The Yearbook of Indochina (1932\u20131933)",
 "raindays_unit": "",
+"Feb": {
+"high": 33.5,
+"low": 22.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.7,
+"dew": null,
+"humidity": 59.0
+},
 "Mar": {
 "high": 34.9,
 "low": 24.1,
@@ -1930,6 +2857,15 @@
 "precip_days": 17.0,
 "dew": null,
 "humidity": 66.0
+},
+"Jun": {
+"high": 33.6,
+"low": 25.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 18.0,
+"dew": null,
+"humidity": 70.0
 }
 },
 "n_boxes": 1,
@@ -1941,6 +2877,15 @@
 "location": "",
 "source": "[[Malaysian Meteorological Department]]<ref name=\"met.gov.my\"> ",
 "raindays_unit": "",
+"Feb": {
+"high": 33.2,
+"low": 24.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 71.0
+},
 "Mar": {
 "high": 33.0,
 "low": 24.7,
@@ -1967,6 +2912,15 @@
 "precip_days": 18.0,
 "dew": null,
 "humidity": 83.0
+},
+"Jun": {
+"high": 31.5,
+"low": 24.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 17.0,
+"dew": null,
+"humidity": 84.0
 }
 },
 "n_boxes": 1,
@@ -1978,6 +2932,15 @@
 "location": "George Town (Penang International Airport) (1991\u20132020 normals, extremes 1934\u2013present)",
 "source": "[[World Meteorological Organization]]<ref name=WMOCLINO> Ogimet<ref name=ogimet>",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 32.4,
+"low": 24.7,
+"sun": 204.0,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 78.0
+},
 "Mar": {
 "high": 32.6,
 "low": 25.0,
@@ -2004,6 +2967,15 @@
 "precip_days": 13.0,
 "dew": null,
 "humidity": 85.0
+},
+"Jun": {
+"high": 32.0,
+"low": 25.2,
+"sun": 171.0,
+"d_sun": null,
+"precip_days": 9.9,
+"dew": null,
+"humidity": 84.0
 }
 },
 "n_boxes": 1,
@@ -2015,6 +2987,15 @@
 "location": "Kota Kinabalu (1991\u20132020 normals, extremes 1946\u20132020)",
 "source": "[[World Meteorological Organization]]<ref name=WMOCLINO> NOAA (sun, 1961\u20131990),<ref name=\"NOAA\">",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 31.4,
+"low": 23.6,
+"sun": 194.8,
+"d_sun": null,
+"precip_days": 6.6,
+"dew": null,
+"humidity": 82.0
+},
 "Mar": {
 "high": 32.1,
 "low": 23.9,
@@ -2041,6 +3022,15 @@
 "precip_days": 12.2,
 "dew": null,
 "humidity": 81.0
+},
+"Jun": {
+"high": 32.6,
+"low": 24.4,
+"sun": 197.6,
+"d_sun": null,
+"precip_days": 12.8,
+"dew": null,
+"humidity": 80.0
 }
 },
 "n_boxes": 1,
@@ -2052,6 +3042,15 @@
 "location": "Singapore (1991\u20132020 normals, extremes 1929\u20131941 and 1948\u2013present)",
 "source": "National Environment Agency<ref> [[NOAA]] (sun only, 1991\u20132020)<ref>",
 "raindays_unit": "0.2 mm",
+"Feb": {
+"high": 31.5,
+"low": 24.6,
+"sun": 198.6,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": 23.2,
+"humidity": 81.2
+},
 "Mar": {
 "high": 32.2,
 "low": 24.9,
@@ -2078,6 +3077,15 @@
 "precip_days": 15.0,
 "dew": 24.5,
 "humidity": 82.3
+},
+"Jun": {
+"high": 31.9,
+"low": 25.7,
+"sun": 175.4,
+"d_sun": null,
+"precip_days": 13.0,
+"dew": 24.2,
+"humidity": 80.9
 }
 },
 "n_boxes": 1,
@@ -2089,6 +3097,15 @@
 "location": "Denpasar (Ngurah Rai International Airport) (1991\u20132020 normals, extremes 1999\u20132023)",
 "source": "Starlings Roost Weather<ref name=\"auto23\">{{cite web [[Food and Agriculture Organization|FAO]] (humidity 1961\u20131990)<ref name=\"FAO\">{{cite web",
 "raindays_unit": "",
+"Feb": {
+"high": 30.9,
+"low": 25.0,
+"sun": 190.4,
+"d_sun": null,
+"precip_days": 16.5,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 31.0,
 "low": 25.0,
@@ -2115,6 +3132,15 @@
 "precip_days": 6.5,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 29.8,
+"low": 24.6,
+"sun": 239.8,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2126,6 +3152,15 @@
 "location": "Hong Kong (Hong Kong Observatory), normals 1991\u20132020,{{efn|Mean monthly maxima and minima (i.e., the expected highest and lowest temperature readings at any point during the year or given month) calculated based on data in Hong Kong from 1991 to 2020.}} extremes 1884\u20131939 and 1947\u2013present",
 "source": "[[Hong Kong Observatory]] ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 19.4,
+"low": 15.3,
+"sun": 101.7,
+"d_sun": null,
+"precip_days": 7.97,
+"dew": 13.2,
+"humidity": 79.0
+},
 "Mar": {
 "high": 21.9,
 "low": 17.6,
@@ -2152,6 +3187,15 @@
 "precip_days": 15.37,
 "dew": 23.0,
 "humidity": 83.0
+},
+"Jun": {
+"high": 30.7,
+"low": 26.5,
+"sun": 144.3,
+"d_sun": null,
+"precip_days": 19.33,
+"dew": 24.9,
+"humidity": 82.0
 }
 },
 "n_boxes": 1,
@@ -2163,6 +3207,15 @@
 "location": "Taipei (1991&ndash;2020 normals, extremes 1897&ndash;present)",
 "source": "Central Weather Bureau<ref> ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 20.3,
+"low": 14.4,
+"sun": 77.3,
+"d_sun": null,
+"precip_days": 12.9,
+"dew": null,
+"humidity": 78.0
+},
 "Mar": {
 "high": 22.7,
 "low": 16.0,
@@ -2189,6 +3242,15 @@
 "precip_days": 14.8,
 "dew": null,
 "humidity": 74.9
+},
+"Jun": {
+"high": 32.7,
+"low": 25.1,
+"sun": 119.1,
+"d_sun": null,
+"precip_days": 15.6,
+"dew": null,
+"humidity": 75.1
 }
 },
 "n_boxes": 1,
@@ -2200,6 +3262,15 @@
 "location": "Naha (1991\u20132020 normals, extremes 1890\u2013present)",
 "source": "Japan Meteorological Agency<ref>{{cite web ",
 "raindays_unit": "0.5 mm",
+"Feb": {
+"high": 20.2,
+"low": 15.1,
+"sun": 93.1,
+"d_sun": null,
+"precip_days": 11.3,
+"dew": null,
+"humidity": 69.0
+},
 "Mar": {
 "high": 21.9,
 "low": 16.7,
@@ -2226,6 +3297,15 @@
 "precip_days": 13.1,
 "dew": null,
 "humidity": 78.0
+},
+"Jun": {
+"high": 29.8,
+"low": 25.2,
+"sun": 159.5,
+"d_sun": null,
+"precip_days": 12.4,
+"dew": null,
+"humidity": 83.0
 }
 },
 "n_boxes": 1,
@@ -2237,6 +3317,15 @@
 "location": "Kitanomaru Park, Chiyoda, Tokyo (1991\u20132020 normals, extremes 1875\u2013present)<ref name=\"JMA station info\">The JMA {{Nihongo|Tokyo, Tokyo|\u6771\u4eac\u90fd \u6771\u4eac}} station is at 35\u00b041.4{{prime}}N 139\u00b045.6{{prime}}E, JMA: {{cite web |url=http://www.data.jma.go.jp/obd/stats/etrn/select/prefecture.php?prec_no=44&block_no=47662&year=&month=&day=&view= |script-title=ja:\u6c17\u8c61\u7d71\u8a08\u60c5\u5831 \u904e\u53bb\u306e\u6c17\u8c61\u30c7\u30fc\u30bf\u691c\u7d22>\u90fd\u9053\u5e9c\u770c\u306e\u9078\u629e>\u5730\u70b9\u306e\u9078\u629e |publisher=Japan Meteorological Agency |access-date=November 15, 2018 |archive-url=https://web.archive.org/web/20181001125240/http://www.data.jma.go.jp/obd/stats/etrn/select/prefecture.php?prec_no=44&block_no=47662&year=&month=&day=&view= |archive-date=October 1, 2018 |url-status=live }}</ref><ref>{{cite web|url= https://www.ogimet.com/cgi-bin/gsynres?ind=47662&ano=2023&mes=11&day=8&hora=0&min=0&ndays=30|title= 47662: Tokyo (Japan)|author= <!--Not stated-->|date= November 7, 2023|website= ogimet.com|publisher= OGIMET|access-date= November 7, 2023|quote= |archive-date= November 8, 2023|archive-url= https://web.archive.org/web/20231108004916/https://www.ogimet.com/cgi-bin/gsynres?ind=47662&ano=2023&mes=11&day=8&hora=0&min=0&ndays=30|url-status= live}}</ref>",
 "source": "Japan Meteorological Agency Time and Date (dewpoints, 1985\u20132015)<ref>{{cite web",
 "raindays_unit": "0.5 mm",
+"Feb": {
+"high": 10.9,
+"low": 2.1,
+"sun": 170.4,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": -4.0,
+"humidity": 52.0
+},
 "Mar": {
 "high": 14.2,
 "low": 5.0,
@@ -2263,6 +3352,15 @@
 "precip_days": 11.1,
 "dew": 13.0,
 "humidity": 68.0
+},
+"Jun": {
+"high": 26.1,
+"low": 18.5,
+"sun": 124.2,
+"d_sun": null,
+"precip_days": 12.8,
+"dew": 18.0,
+"humidity": 75.0
 }
 },
 "n_boxes": 3,
@@ -2274,6 +3372,15 @@
 "location": "Ildo 1-dong, Jeju City (1991\u20132020 normals, extremes 1923\u2013present)",
 "source": " ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 9.9,
+"low": 4.0,
+"sun": 110.0,
+"d_sun": null,
+"precip_days": 10.2,
+"dew": null,
+"humidity": 63.3
+},
 "Mar": {
 "high": 13.3,
 "low": 6.6,
@@ -2300,6 +3407,15 @@
 "precip_days": 9.8,
 "dew": null,
 "humidity": 68.4
+},
+"Jun": {
+"high": 24.9,
+"low": 19.1,
+"sun": 159.7,
+"d_sun": null,
+"precip_days": 11.7,
+"dew": null,
+"humidity": 77.9
 }
 },
 "n_boxes": 3,
@@ -2311,6 +3427,15 @@
 "location": "Sanya, elevation {{convert|6|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1951\u2013present)",
 "source": "China Meteorological Administration (precipitation and sun 1981\u20132008)<ref name=\"cma new\">{{cite web Weather China (precipitation days 1971\u20132000)<ref name = WC>{{cite web",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 27.3,
+"low": 20.6,
+"sun": 151.8,
+"d_sun": null,
+"precip_days": 3.6,
+"dew": null,
+"humidity": 80.0
+},
 "Mar": {
 "high": 29.1,
 "low": 22.8,
@@ -2337,6 +3462,15 @@
 "precip_days": 10.0,
 "dew": null,
 "humidity": 83.0
+},
+"Jun": {
+"high": 32.5,
+"low": 26.5,
+"sun": 215.8,
+"d_sun": null,
+"precip_days": 14.0,
+"dew": null,
+"humidity": 84.0
 }
 },
 "n_boxes": 2,
@@ -2348,6 +3482,15 @@
 "location": "San Jos\u00e9 del Cabo (1991-2020)",
 "source": "Servicio Meteorol\u00f3gico National<ref name=SMN1>{{cite web ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 28.3,
+"low": 11.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.7,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 29.6,
 "low": 12.8,
@@ -2374,6 +3517,15 @@
 "precip_days": 0.1,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 34.2,
+"low": 20.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2385,6 +3537,15 @@
 "location": "Puerto Vallarta, Jalisco, Mexico",
 "source": "World Meteorological Organization. Weatherbase<ref>{{cite web",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 26.7,
+"low": 16.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.7,
+"dew": null,
+"humidity": 65.0
+},
 "Mar": {
 "high": 27.2,
 "low": 17.2,
@@ -2411,6 +3572,15 @@
 "precip_days": 1.0,
 "dew": null,
 "humidity": 68.0
+},
+"Jun": {
+"high": 31.7,
+"low": 25.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.8,
+"dew": null,
+"humidity": 69.0
 }
 },
 "n_boxes": 1,
@@ -2422,6 +3592,15 @@
 "location": "Ixtapa-Zihuatanejo (1951\u20132010)",
 "source": "Servicio Meteorologico Nacional<ref name = SMN >{{cite web ",
 "raindays_unit": "0.1&nbsp;mm",
+"Feb": {
+"high": 31.6,
+"low": 18.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 31.5,
 "low": 19.7,
@@ -2448,6 +3627,15 @@
 "precip_days": 1.4,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 32.6,
+"low": 23.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.9,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2459,6 +3647,15 @@
 "location": "Canc\u00fan (Airport/Observatorio) 1991\u20132020 normals, extremes 1951\u2013present",
 "source": "Servicio Meteorol\u00f3gico Nacional (1951\u20132010)<ref name=SMN> Weather.Directory<ref name=\"Weather.Directory\">",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 29.3,
+"low": 19.6,
+"sun": 223.2,
+"d_sun": null,
+"precip_days": 4.4,
+"dew": null,
+"humidity": 77.0
+},
 "Mar": {
 "high": 30.6,
 "low": 20.8,
@@ -2485,6 +3682,15 @@
 "precip_days": 5.9,
 "dew": null,
 "humidity": 76.0
+},
+"Jun": {
+"high": 33.6,
+"low": 24.6,
+"sun": 222.0,
+"d_sun": null,
+"precip_days": 10.3,
+"dew": null,
+"humidity": 79.0
 }
 },
 "n_boxes": 1,
@@ -2496,6 +3702,15 @@
 "location": "Playa del Carmen (1951\u20132010)",
 "source": "Servicio Meteorol\u00f3gico Nacional ",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 28.5,
+"low": 18.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.4,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 29.6,
 "low": 19.0,
@@ -2522,6 +3737,15 @@
 "precip_days": 6.5,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 32.0,
+"low": 23.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.6,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2533,6 +3757,15 @@
 "location": "M\u00e9rida (Centro/Observatorio) 1991\u20132020 normals, extremes 1951\u2013present",
 "source": "Servicio Meteorologico Nacional (humidity 1981\u20132000) [[Servicio Meteorol\u00f3gico Nacional (Mexico)|Servicio Meteorol\u00f3gico Nacional]] (Extremes and Humidity data)</ref> -->",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 32.1,
+"low": 17.5,
+"sun": 203.8,
+"d_sun": null,
+"precip_days": 3.1,
+"dew": null,
+"humidity": 70.0
+},
 "Mar": {
 "high": 34.5,
 "low": 19.1,
@@ -2559,6 +3792,15 @@
 "precip_days": 5.2,
 "dew": null,
 "humidity": 66.0
+},
+"Jun": {
+"high": 35.1,
+"low": 22.8,
+"sun": 228.0,
+"d_sun": null,
+"precip_days": 11.5,
+"dew": null,
+"humidity": 73.0
 }
 },
 "n_boxes": 1,
@@ -2570,6 +3812,15 @@
 "location": "Phoenix Sky Harbor International Airport|Phoenix Int'l, Arizona (1991\u20132020 normals,{{efn|Mean monthly maxima and minima (i.e. the highest and lowest temperature readings during an entire month or year) calculated based on data at said location from 1991 to 2020.}} extremes 1895\u2013present){{efn|Official records for Phoenix kept at downtown August 1895 to September 1953, and at Sky Harbor Int'l since October 1953. For more information see [http://threadex.rcc-acis.org ThreadEx].}}",
 "source": "NOAA (dew points, relative humidity, and sun 1961\u20131990)<ref name=\"Phoenix Weatherbox NOAA\">{{cite web UV Index Today (1995 to 2022)<ref name = \"UVIT\">",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 21.6,
+"low": 9.4,
+"sun": 257.2,
+"d_sun": null,
+"precip_days": 4.1,
+"dew": 0.1,
+"humidity": 44.4
+},
 "Mar": {
 "high": 25.6,
 "low": 12.5,
@@ -2596,6 +3847,15 @@
 "precip_days": 1.0,
 "dew": 1.3,
 "humidity": 21.9
+},
+"Jun": {
+"high": 40.1,
+"low": 25.9,
+"sun": 407.8,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": 3.9,
+"humidity": 19.4
 }
 },
 "n_boxes": 1,
@@ -2607,6 +3867,15 @@
 "location": "Palm Springs, California (1991\u20132020 normals, extremes 1922\u2013present)",
 "source": " ",
 "raindays_unit": "",
+"Feb": {
+"high": 23.2,
+"low": 9.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.1,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 27.0,
 "low": 12.4,
@@ -2633,6 +3902,15 @@
 "precip_days": 0.5,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 39.8,
+"low": 22.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2644,6 +3922,15 @@
 "location": "Harry Reid International Airport (Paradise, Nevada), 1991\u20132020 normals,{{efn|Mean monthly maxima and minima (i.e. the highest and lowest temperature readings during an entire month or year) calculated based on data at said location from 1991 to 2020.}} extremes 1937\u2013present",
 "source": " ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 17.2,
+"low": 6.7,
+"sun": 246.7,
+"d_sun": null,
+"precip_days": 4.1,
+"dew": -4.6,
+"humidity": 39.6
+},
 "Mar": {
 "high": 21.7,
 "low": 10.3,
@@ -2670,6 +3957,15 @@
 "precip_days": 1.1,
 "dew": -2.1,
 "humidity": 21.3
+},
+"Jun": {
+"high": 37.4,
+"low": 24.3,
+"sun": 401.7,
+"d_sun": null,
+"precip_days": 0.4,
+"dew": -0.6,
+"humidity": 16.5
 }
 },
 "n_boxes": 1,
@@ -2681,6 +3977,15 @@
 "location": "San Diego International Airport|San Diego Int'l Airport (1991\u20132020 normals,{{efn|Mean monthly maxima and minima (i.e. the highest and lowest temperature readings during an entire month or year) calculated based on data at said location from 1991 to 2020.}} extremes 1874\u2013present){{efn|Official precipitation records for San Diego were kept at the Weather Bureau Office in downtown from October 1850 to December 1859 at the Mission San Diego and from November 1871 to June 1939 and a variety of buildings at downtown, and at San Diego Int'l (Lindbergh Field) since July 1939.<ref>Conner, Glen. [http://mrcc.sws.uiuc.edu/FORTS/histories/CA_San_Diego_Conner.pdf History of weather observations San Diego, California 1849\u20131948]. Climate Database Modernization Program, NOAA's National Climatic Data Center. pp. 7\u20138.</ref> Temperature records, however, only date from October 1874. For more information on data coverage, see [http://threadex.rcc-acis.org/ ThreadEx]}}",
 "source": "[[NOAA]] (sun, relative humidity, and dew point 1961\u20131990)<ref>{{cite web ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 19.0,
+"low": 11.0,
+"sun": 227.4,
+"d_sun": null,
+"precip_days": 7.1,
+"dew": 7.4,
+"humidity": 65.7
+},
 "Mar": {
 "high": 19.4,
 "low": 12.5,
@@ -2707,6 +4012,15 @@
 "precip_days": 2.2,
 "dew": 11.7,
 "humidity": 70.6
+},
+"Jun": {
+"high": 22.1,
+"low": 17.0,
+"sun": 242.4,
+"d_sun": null,
+"precip_days": 0.7,
+"dew": 13.9,
+"humidity": 74.0
 }
 },
 "n_boxes": 1,
@@ -2718,6 +4032,15 @@
 "location": "",
 "source": "NOAA<ref name = NOAA> National Weather Service<ref name = NOWData>",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 11.2,
+"low": -2.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.2,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 18.1,
 "low": 2.0,
@@ -2744,6 +4067,15 @@
 "precip_days": 4.8,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 34.4,
+"low": 14.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.5,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2755,6 +4087,15 @@
 "location": "Miami Beach, 1991\u22122020 normals",
 "source": "NOAA (extremes 1927\u2212present) ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 23.8,
+"low": 17.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 24.7,
 "low": 18.4,
@@ -2781,6 +4122,15 @@
 "precip_days": 8.9,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 30.0,
+"low": 24.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 14.5,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2792,6 +4142,15 @@
 "location": "Key West International Airport|Key West Int'l, Florida (1991\u20132020 normals,{{efn|Mean monthly maxima and minima (i.e. the highest and lowest temperature readings during an entire month or year) calculated based on data at said location from 1991 to 2020.}} extremes 1872\u2212present){{efn|Official records for Key West were kept at the Weather Bureau in downtown from January 1871 to February 1958, and at Key West Int'l since March 1958. For more information, see [http://threadex.rcc-acis.org ThreadEx].}}",
 "source": "NOAA (relative humidity, dew point and sun 1961\u22121990)<ref name = NOAA> ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 25.2,
+"low": 19.5,
+"sun": 245.4,
+"d_sun": null,
+"precip_days": 4.9,
+"dew": 16.2,
+"humidity": 74.3
+},
 "Mar": {
 "high": 26.4,
 "low": 20.7,
@@ -2818,6 +4177,15 @@
 "precip_days": 7.5,
 "dew": 21.1,
 "humidity": 71.8
+},
+"Jun": {
+"high": 31.5,
+"low": 26.3,
+"sun": 314.0,
+"d_sun": null,
+"precip_days": 11.2,
+"dew": 23.1,
+"humidity": 74.0
 }
 },
 "n_boxes": 1,
@@ -2829,6 +4197,15 @@
 "location": "Naples, Florida (Naples Airport (Florida)|Naples Airport), 1991\u20132020 normals, extremes 1942\u2013present",
 "source": "NOAA<ref>{{cite web ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 25.1,
+"low": 14.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.2,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 26.5,
 "low": 16.1,
@@ -2855,6 +4232,15 @@
 "precip_days": 7.9,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 32.1,
+"low": 23.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 14.7,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2866,6 +4252,15 @@
 "location": "Orlando (Orlando International Airport), Florida (1991\u20132020 normals, extremes 1892\u2013present)",
 "source": "NOAA<ref>{{cite web ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 23.8,
+"low": 11.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 26.1,
 "low": 13.2,
@@ -2892,6 +4287,15 @@
 "precip_days": 8.4,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 32.7,
+"low": 22.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 16.2,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -2903,6 +4307,15 @@
 "location": "Montego Bay (1991-2020)",
 "source": "[[NOAA]]}}",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 30.0,
+"low": 22.1,
+"sun": 239.6,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 76.0
+},
 "Mar": {
 "high": 30.5,
 "low": 22.5,
@@ -2929,6 +4342,15 @@
 "precip_days": 12.0,
 "dew": null,
 "humidity": 76.0
+},
+"Jun": {
+"high": 33.0,
+"low": 24.6,
+"sun": 246.2,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": null,
+"humidity": 78.0
 }
 },
 "n_boxes": 1,
@@ -2940,6 +4362,15 @@
 "location": "",
 "source": "Bahamas Department of Meteorology Weather.Directory<ref name=\"Weather.Directory\">",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 26.6,
+"low": 18.5,
+"sun": 224.0,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 74.5
+},
 "Mar": {
 "high": 27.2,
 "low": 19.1,
@@ -2966,6 +4397,15 @@
 "precip_days": 10.0,
 "dew": null,
 "humidity": 78.4
+},
+"Jun": {
+"high": 31.8,
+"low": 24.2,
+"sun": 240.0,
+"d_sun": null,
+"precip_days": 15.0,
+"dew": null,
+"humidity": 81.0
 }
 },
 "n_boxes": 2,
@@ -2977,6 +4417,15 @@
 "location": "Luang Prabang, elevation {{convert|305|m|ft|abbr=on}}, (1991\u20132020)",
 "source": "[[World Meteorological Organization]] [[NOAA]] (humidity, 1961\u20131990),<ref>{{cite web",
 "raindays_unit": "1.0 mm",
+"Feb": {
+"high": 31.7,
+"low": 15.3,
+"sun": 193.6,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": 77.0
+},
 "Mar": {
 "high": 34.1,
 "low": 18.3,
@@ -3003,6 +4452,15 @@
 "precip_days": 14.0,
 "dew": null,
 "humidity": 81.0
+},
+"Jun": {
+"high": 33.5,
+"low": 24.1,
+"sun": 131.7,
+"d_sun": null,
+"precip_days": 15.0,
+"dew": null,
+"humidity": 85.0
 }
 },
 "n_boxes": 1,
@@ -3014,6 +4472,15 @@
 "location": "Mataram",
 "source": " ",
 "raindays_unit": "",
+"Feb": {
+"high": 30.6,
+"low": 23.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 30.7,
 "low": 22.4,
@@ -3040,6 +4507,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 30.3,
+"low": 20.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -3051,6 +4527,15 @@
 "location": "Labuan Bajo",
 "source": "Climate-Data.org<ref>{{cite web ",
 "raindays_unit": "",
+"Feb": {
+"high": 29.8,
+"low": 20.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 30.5,
 "low": 20.9,
@@ -3077,6 +4562,15 @@
 "precip_days": null,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 30.4,
+"low": 19.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 1,
@@ -3094,6 +4588,15 @@
 "location": "Tagbilaran City (1981\u20132010)",
 "source": "[[Philippine Atmospheric, Geophysical and Astronomical Services Administration|PAGASA]]<ref name=PAGASAnormals> ",
 "raindays_unit": "0.1 mm <!--If entering the average number of days, then the unit requirement should be used, because this varies between countries. Eg. 0.2 cm, 0.2 mm.-->",
+"Feb": {
+"high": 31.6,
+"low": 22.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": null,
+"humidity": 81.0
+},
 "Mar": {
 "high": 32.4,
 "low": 22.8,
@@ -3120,6 +4623,15 @@
 "precip_days": 10.0,
 "dew": null,
 "humidity": 79.0
+},
+"Jun": {
+"high": 32.9,
+"low": 24.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 15.0,
+"dew": null,
+"humidity": 81.0
 }
 },
 "n_boxes": 1,
@@ -3131,6 +4643,15 @@
 "location": "Ishigaki (1991\u20132020 normals, extremes 1896\u2013present)",
 "source": "Japan Meteorological Agency<ref>{{cite web ",
 "raindays_unit": "0.5 mm",
+"Feb": {
+"high": 22.0,
+"low": 17.2,
+"sun": 91.3,
+"d_sun": null,
+"precip_days": 11.7,
+"dew": null,
+"humidity": 73.0
+},
 "Mar": {
 "high": 23.7,
 "low": 18.6,
@@ -3157,6 +4678,15 @@
 "precip_days": 11.1,
 "dew": null,
 "humidity": 79.0
+},
+"Jun": {
+"high": 30.9,
+"low": 26.6,
+"sun": 212.9,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 81.0
 }
 },
 "n_boxes": 1,
@@ -3168,6 +4698,15 @@
 "location": "La Paz (1991\u20132020, extremes 1940\u2013present)",
 "source": "[[Servicio Meteorol\u00f3gico Nacional (Mexico)|Servicio Meteorologico Nacional]]<ref name=SMN1>{{cite web [[World Meteorological Organization]] (relative humidity and sun 1981\u20132010)<ref name=WMO>",
 "raindays_unit": "0.1 mm",
+"Feb": {
+"high": 26.5,
+"low": 12.8,
+"sun": 230.9,
+"d_sun": null,
+"precip_days": 1.6,
+"dew": null,
+"humidity": 64.1
+},
 "Mar": {
 "high": 29.3,
 "low": 13.7,
@@ -3194,6 +4733,15 @@
 "precip_days": 0.6,
 "dew": null,
 "humidity": 60.0
+},
+"Jun": {
+"high": 37.4,
+"low": 19.9,
+"sun": 308.2,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": null,
+"humidity": 63.2
 }
 },
 "n_boxes": 1,
@@ -3205,6 +4753,15 @@
 "location": "",
 "source": "NOAA (relative humidity and sun 1961\u20131990)<ref name=\"NOAA\"> UV Index Today (1995 to 2022)<ref name = \"UVIT\">",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 26.9,
+"low": 19.5,
+"sun": 212.7,
+"d_sun": null,
+"precip_days": 7.6,
+"dew": null,
+"humidity": 70.8
+},
 "Mar": {
 "high": 27.3,
 "low": 20.1,
@@ -3231,6 +4788,15 @@
 "precip_days": 6.0,
 "dew": null,
 "humidity": 66.1
+},
+"Jun": {
+"high": 30.5,
+"low": 23.2,
+"sun": 286.1,
+"d_sun": null,
+"precip_days": 6.3,
+"dew": null,
+"humidity": 64.4
 }
 },
 "n_boxes": 1,
@@ -3242,6 +4808,15 @@
 "location": "Kahului Airport, Hawaii (1991\u22122020 normals,<ref>Mean monthly maxima and minima (i.e. the expected highest and lowest temperature readings at any point during the year or given month) calculated based on data at said location from 1991 to 2020.</ref> extremes 1905\u2212present)",
 "source": "[[NOAA]] (relative humidity and sun 1961\u22121990)<ref name= NOAA> ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 27.9,
+"low": 17.7,
+"sun": 210.1,
+"d_sun": null,
+"precip_days": 9.1,
+"dew": null,
+"humidity": 74.7
+},
 "Mar": {
 "high": 28.3,
 "low": 18.4,
@@ -3268,6 +4843,15 @@
 "precip_days": 6.1,
 "dew": null,
 "humidity": 71.3
+},
+"Jun": {
+"high": 31.3,
+"low": 21.3,
+"sun": 290.1,
+"d_sun": null,
+"precip_days": 4.8,
+"dew": null,
+"humidity": 69.6
 }
 },
 "n_boxes": 1,
@@ -3279,6 +4863,15 @@
 "location": "Kona International Airport (1991\u20132020 normals, extremes 1998\u2013present)",
 "source": " ",
 "raindays_unit": "0.01 in",
+"Feb": {
+"high": 27.5,
+"low": 20.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.2,
+"dew": null,
+"humidity": null
+},
 "Mar": {
 "high": 27.9,
 "low": 20.9,
@@ -3305,6 +4898,15 @@
 "precip_days": 5.6,
 "dew": null,
 "humidity": null
+},
+"Jun": {
+"high": 29.6,
+"low": 23.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.2,
+"dew": null,
+"humidity": null
 }
 },
 "n_boxes": 2,
@@ -3316,6 +4918,15 @@
 "location": "Perth Metro",
 "source": " ",
 "raindays_unit": "1 mm",
+"Feb": {
+"high": 31.7,
+"low": 18.4,
+"sun": 319.0,
+"d_sun": null,
+"precip_days": 1.2,
+"dew": 12.7,
+"humidity": null
+},
 "Mar": {
 "high": 29.7,
 "low": 16.9,
@@ -3341,6 +4952,15 @@
 "d_sun": null,
 "precip_days": 8.7,
 "dew": 9.7,
+"humidity": null
+},
+"Jun": {
+"high": 19.5,
+"low": 8.7,
+"sun": 177.0,
+"d_sun": null,
+"precip_days": 11.8,
+"dew": 8.7,
 "humidity": null
 }
 },

@@ -25,19 +25,37 @@ WIKI = json.load(open("wiki_station.json")) if os.path.exists("wiki_station.json
 PERS = ["P1", "P2", "P3"]; PLAB = {"P1": "Easter 21 Mar–4 Apr", "P2": "Late April 17–30 Apr", "P3": "Late May 18–31 May"}
 CHECKED = "2026-12-21"
 def r1(x): return None if x is None else round(x, 1)
+import datetime as _dt
+_MON = ["Feb", "Mar", "Apr", "May", "Jun"]
+_ML = {"Feb": 28, "Mar": 31, "Apr": 30, "May": 31, "Jun": 30}
+_MNUM = {"Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "Jun": 6}
+_PDAYS = {"P1": ("2027-03-21", "2027-04-04"), "P2": ("2027-04-17", "2027-04-30"), "P3": ("2027-05-18", "2027-05-31")}
+def _centre(m):  # mid-point of the month, in days since 1 Jan 2027
+    return (_dt.date(2027, _MNUM[m], 1) - _dt.date(2027, 1, 1)).days + _ML[m] / 2
+def _interp(vals, t):
+    """vals: month -> value (may be None). Linear interpolation between mid-month points at time t."""
+    for a, b in zip(_MON, _MON[1:]):
+        ca, cb = _centre(a), _centre(b)
+        if ca <= t <= cb:
+            if vals.get(a) is None or vals.get(b) is None: return None
+            return vals[a] + (vals[b] - vals[a]) * (t - ca) / (cb - ca)
+    return None
 def station(cid, p):
+    """Station normals for the period's own days: each monthly normal sits at mid-month, daily values are
+    interpolated linearly between neighbouring months, then averaged over the period's calendar days."""
     s = WIKI.get(cid)
     if not s or not s.get("box"): return None
-    b = s["box"]; ML = {"Mar": 31, "Apr": 30, "May": 31}
-    w = {"P1": {"Mar": 11 / 15, "Apr": 4 / 15}, "P2": {"Apr": 1}, "P3": {"May": 1}}[p]
-    def comb(fn):
-        vals = [(fn(m), k) for m, k in w.items()]
-        if any(v is None for v, k in vals): return None
-        return sum(v * k for v, k in vals)
-    hi = comb(lambda m: b[m]["high"])
-    sun = comb(lambda m: (b[m]["d_sun"] if b[m]["d_sun"] is not None else (b[m]["sun"] / ML[m] if b[m]["sun"] is not None else None)))
-    wet = comb(lambda m: (100 * b[m]["precip_days"] / ML[m] if b[m]["precip_days"] is not None else None))
-    lo = comb(lambda m: b[m]["low"])
+    b = s["box"]
+    d0, d1 = (_dt.date.fromisoformat(x) for x in _PDAYS[p])
+    ts = [(d0 - _dt.date(2027, 1, 1)).days + i + 0.5 for i in range((d1 - d0).days + 1)]
+    def per(fn):
+        vals = {m: (fn(m) if b.get(m) else None) for m in _MON}
+        xs = [_interp(vals, t) for t in ts]
+        return None if any(x is None for x in xs) else sum(xs) / len(xs)
+    hi = per(lambda m: b[m]["high"])
+    lo = per(lambda m: b[m]["low"])
+    sun = per(lambda m: (b[m]["d_sun"] if b[m]["d_sun"] is not None else (b[m]["sun"] / _ML[m] if b[m]["sun"] is not None else None)))
+    wet = per(lambda m: (100 * b[m]["precip_days"] / _ML[m] if b[m]["precip_days"] is not None else None))
     return dict(name=b["location"], page=s["title"], tmax=hi, tmin=lo, sun=sun, wet=wet, unit=b.get("raindays_unit") or "unspecified")
 rows = []; summary = {}
 for c in C:

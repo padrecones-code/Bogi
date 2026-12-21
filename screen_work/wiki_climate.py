@@ -57,7 +57,7 @@ def parse_box(b):
         return None
     res = dict(location=re.sub(r'\[\[|\]\]', '', loc), source=re.sub(r'<ref.*?(</ref>|/>)', '', kv.get('source 1', '') + ' ' + kv.get('source 2', ''), flags=re.S)[:300],
                raindays_unit=kv.get('unit precipitation days', '') or kv.get('unit rain days', ''))
-    for mon in ('Mar', 'Apr', 'May'):
+    for mon in ('Feb', 'Mar', 'Apr', 'May', 'Jun'):
         hi = g(mon, 'high C')
         if hi is None and g(mon, 'high F') is not None: hi = round((g(mon, 'high F') - 32) * 5 / 9, 1)
         lo = g(mon, 'low C')

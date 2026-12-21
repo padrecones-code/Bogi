@@ -26,7 +26,7 @@ Research only: no bookings, no prices, no ranking. Prepared 21 December 2026.
 
 **Caveats specific to this scenario**
 
-1. **ERA5 is unreliable for Hawaii.** Honolulu fails on ERA5 because the high is 23.8–24.9 °C. The station figures are 27.6–29.3 °C, under which Honolulu passes in P2 and P3. Kona's ERA5 cell gives 78–93% wet days, against 14–18% at Kona airport; on station figures, Kona passes in all three periods. In both cases the ERA5 cell probably takes in sea or the wetter upslope terrain. Treat the Honolulu and Kona fails as unreliable; see "Where station data would change the climate verdict".
+1. **ERA5 is unreliable for Hawaii.** Honolulu fails on ERA5 because the high is 23.8–24.9 °C. The station figures are 27.7–29.6 °C, under which Honolulu passes in P2 and P3. Kona's ERA5 cell gives 78–93% wet days, against 15–18% at Kona airport; on station figures, Kona passes in all three periods. In both cases the ERA5 cell probably takes in sea or the wetter upslope terrain. Treat the Honolulu and Kona fails as unreliable; see "Where station data would change the climate verdict".
 2. **Most of the new London journeys are constructed connections or have long layovers.** Examples: London–Mexico City–La Paz 18.6 h; London–Vancouver–Maui 17.5 h; Lombok 21.2 h via Singapore and Bali.
 3. **Two places were not searched again at the higher limit.** London searches were widened through hubs only for candidates within 3 h of the old 16 h limit. El Nido (23.1 h) and Fiji (25.4 h) were not searched again, so faster routes may exist. Both are humid tropical places; their neighbours in this screen fail on dew point, but this was not checked for them.
 4. **All the main screen's caveats still apply.** These are: Smartraveller read from search summaries; December 2026 schedules; ERA5 against station disagreements; modelled air quality; and Middle East volatility.
@@ -44,31 +44,31 @@ Listed by region, not ranked. (B) = borderline on that value. Travel times are d
 
 | Destination | Result | High °C | Dew pt °C | Heat index °C | Sun h/day | Wet days % | Sea °C | Wind km/h | London h | Melbourne h | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Dubai (Marina/JBR beach) (United Arab Emirates) | PASS | 31.5 | 11.0 | 30.4 | 10.8 | 7.3 | 24.4 | 14.5 | 7.3 | 14.6 | station vs ERA5: sun 9.1 h vs ERA5 10.8 h; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 102, 13% of days peak >150 |
-| Abu Dhabi (Saadiyat Island) (United Arab Emirates) | PASS | 29.4 | 12.8 | 28.8 | 10.9 | 5.3 | 24.4 | 16.2 | 7.4 | 14.6 | station vs ERA5: high 31.1 vs ERA5 29.4; sun 9.0 h vs ERA5 10.9 h; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 91, 7% of days peak >150 |
-| Ras Al Khaimah (Al Marjan beaches) (United Arab Emirates) | PASS | 29.5 | 13.4 | 29.1 | 10.8 | 6.7 | 24.4 | 13.6 | 7.8 | 15.0 | station vs ERA5: high 31.8 vs ERA5 29.5; sun 8.4 h vs ERA5 10.8 h; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 98, 10% of days peak >150 |
-| Fujairah east coast (Al Aqah) (United Arab Emirates) | PASS | 28.1 | 14.8 | 28.1 | 10.8 | 7.7 | 24.7 | 10.2 | 8.5 | 15.8 | station vs ERA5: high 30.0 vs ERA5 28.1; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 83, 10% of days peak >150 |
-| Doha (Qatar) | PASS | 28.6 | 10.7 | 27.8 | 11.0 | 7.7 | 23.3 | 18.2 | 6.8 | 14.5 | station vs ERA5: sun 8.2 h vs ERA5 11.0 h; sea below 24°C; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 103, 28% of days peak >150 |
-| Muscat coast (Oman) | BORDERLINE | 32.5 (B) | 12.7 | 31.8 | 11.2 | 6.0 | 25.8 | 9.6 | 6.5 | 16.3 | climate borderline: high; station vs ERA5: high 30.8 vs ERA5 32.5; sun 9.2 h vs ERA5 11.2 h; season: Tail of light winter-rain period (Dec–Apr); not a monsoon; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 88, 17% of days peak >150; malaria: LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)' |
+| Dubai (Marina/JBR beach) (United Arab Emirates) | PASS | 31.5 | 11.0 | 30.4 | 10.8 | 7.3 | 24.4 | 14.5 | 7.3 | 14.6 | haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 102, 13% of days peak >150 |
+| Abu Dhabi (Saadiyat Island) (United Arab Emirates) | PASS | 29.4 | 12.8 | 28.8 | 10.9 | 5.3 | 24.4 | 16.2 | 7.4 | 14.6 | station vs ERA5: high 31.8 vs ERA5 29.4; sun 9.1 h vs ERA5 10.9 h; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 91, 7% of days peak >150 |
+| Ras Al Khaimah (Al Marjan beaches) (United Arab Emirates) | PASS | 29.5 | 13.4 | 29.1 | 10.8 | 6.7 | 24.4 | 13.6 | 7.8 | 15.0 | station vs ERA5: high 32.5 vs ERA5 29.5; sun 8.6 h vs ERA5 10.8 h; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 98, 10% of days peak >150 |
+| Fujairah east coast (Al Aqah) (United Arab Emirates) | PASS | 28.1 | 14.8 | 28.1 | 10.8 | 7.7 | 24.7 | 10.2 | 8.5 | 15.8 | station vs ERA5: high 30.7 vs ERA5 28.1; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 83, 10% of days peak >150 |
+| Doha (Qatar) | PASS | 28.6 | 10.7 | 27.8 | 11.0 | 7.7 | 23.3 | 18.2 | 6.8 | 14.5 | station vs ERA5: sun 8.4 h vs ERA5 11.0 h; sea below 24°C; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 103, 28% of days peak >150 |
+| Muscat coast (Oman) | BORDERLINE | 32.5 (B) | 12.7 | 31.8 | 11.2 | 6.0 | 25.8 | 9.6 | 6.5 | 16.3 | climate borderline: high; station vs ERA5: sun 9.3 h vs ERA5 11.2 h; season: Tail of light winter-rain period (Dec–Apr); not a monsoon; haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 88, 17% of days peak >150; malaria: LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)' |
 | Musandam (Khasab) (Oman) | PASS | 31.1 | 12.1 | 30.3 | 10.8 | 9.7 | 24.1 | 5.6 | 9.8 | 17.0 | haze/dust: Spring dust storms (Feb–Mar season tail); AQI: mean 82, 15% of days peak >150; malaria: LOW: CDC Oman: 'Rare sporadic transmission after importation only'; prophylaxis 'None (insect bite precautions and mosquito avoidance only)' |
 | Aqaba (Red Sea coast) (Jordan) | BORDERLINE | 27.7 | 4.4 | 26.3 | 11.4 | 2.7 | 21.6 | 9.1 | 8.8 | 21.9 (B) | Melbourne travel borderline; sea below 24°C; haze/dust: Spring khamsin/dust storms possible |
-| Dead Sea (Jordan, Sweimeh resorts) | BORDERLINE | 25.3 (B) | 11.7 | 24.8 | 11.1 | 12.7 | n/a (inland) | n/a (inland) | 5.9 | 19.0 | climate borderline: high; haze/dust: Spring khamsin/dust storms possible |
-| Hurghada / El Gouna (Egypt) | BORDERLINE | 25.3 (B) | 9.2 | 24.7 | 11.6 | 0.3 | 22.2 | 18.7 | 5.5 | 21.2 (B) | climate borderline: high; Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 9.0 h vs ERA5 11.6 h; sea below 24°C; haze/dust: Khamsin dust-storm season (Mar–May); AQI: mean 69, 3% of days peak >150 |
+| Dead Sea (Jordan, Sweimeh resorts) | BORDERLINE | 25.3 (B) | 11.7 | 24.8 | 11.1 | 12.7 | n/a (inland) | n/a (inland) | 5.9 | 19.0 | climate borderline: high; station vs ERA5: high 26.8 vs ERA5 25.3; haze/dust: Spring khamsin/dust storms possible |
+| Hurghada / El Gouna (Egypt) | BORDERLINE | 25.3 (B) | 9.2 | 24.7 | 11.6 | 0.3 | 22.2 | 18.7 | 5.5 | 21.2 (B) | climate borderline: high; Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 9.1 h vs ERA5 11.6 h; sea below 24°C; haze/dust: Khamsin dust-storm season (Mar–May); AQI: mean 69, 3% of days peak >150 |
 | Luxor (Egypt) | BORDERLINE | 30.7 | 3.3 | 28.9 | 11.6 | 0.0 | n/a (inland) | n/a (inland) | 5.4 | 21.4 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 10.0 h vs ERA5 11.6 h; haze/dust: Khamsin dust-storm season (Mar–May); AQI: mean 128, 38% of days peak >150 |
 | Aswan (Egypt) | BORDERLINE | 32.2 (B) | 2.5 | 30.2 | 11.6 | 0.0 | n/a (inland) | n/a (inland) | 8.4 | 22.0 (B) | climate borderline: high; London routing is a constructed connection; Melbourne travel borderline; Melbourne routing is a constructed connection; haze/dust: Khamsin dust-storm season (Mar–May); AQI: mean 150, 47% of days peak >150 |
-| Cairo / Giza (Egypt) | PASS | 26.2 | 5.4 | 25.1 | 11.3 | 1.3 | n/a (inland) | n/a (inland) | 5.5 | 20.4 | Melbourne routing is a constructed connection; station vs ERA5: sun 9.0 h vs ERA5 11.3 h; low 13.3°C overnight; haze/dust: Khamsin dust-storm season (Mar–May); AQI: mean 84, 5% of days peak >150 |
-| Kruger (Sabi Sand) (South Africa) | BORDERLINE | 30.2 | 16.4 | 30.4 | 9.5 | 25.3 (B) | n/a (inland) | n/a (inland) | 15.7 | 22.1 (B) | climate borderline: wet days; Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: high 32.3 vs ERA5 30.2; wet days 2% vs ERA5 25%; season: End of summer rainy season (SANParks: rains Oct–Mar/Apr); malaria: HIGH: CDC South Africa lists 'Mpumalanga Province: Ehlanzeni District' and 'Kruger National Park' (Sabi Sand lies in Ehlanzeni, adjoining Kruger); chemoprophylaxis recommended |
-| La Paz (Baja California Sur) (Mexico) | PASS | 29.3 | 7.2 | 27.9 | 11.6 | 0.0 | 22.1 | 8.3 | 18.6 | 20.1 | London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: sun 9.1 h vs ERA5 11.6 h; sea below 24°C |
+| Cairo / Giza (Egypt) | PASS | 26.2 | 5.4 | 25.1 | 11.3 | 1.3 | n/a (inland) | n/a (inland) | 5.5 | 20.4 | Melbourne routing is a constructed connection; station vs ERA5: sun 9.1 h vs ERA5 11.3 h; low 13.3°C overnight; haze/dust: Khamsin dust-storm season (Mar–May); AQI: mean 84, 5% of days peak >150 |
+| Kruger (Sabi Sand) (South Africa) | BORDERLINE | 30.2 | 16.4 | 30.4 | 9.5 | 25.3 (B) | n/a (inland) | n/a (inland) | 15.7 | 22.1 (B) | climate borderline: wet days; Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: high 32.1 vs ERA5 30.2; wet days 2% vs ERA5 25%; season: End of summer rainy season (SANParks: rains Oct–Mar/Apr); malaria: HIGH: CDC South Africa lists 'Mpumalanga Province: Ehlanzeni District' and 'Kruger National Park' (Sabi Sand lies in Ehlanzeni, adjoining Kruger); chemoprophylaxis recommended |
+| La Paz (Baja California Sur) (Mexico) | PASS | 29.3 | 7.2 | 27.9 | 11.6 | 0.0 | 22.1 | 8.3 | 18.6 | 20.1 | London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: sun 9.2 h vs ERA5 11.6 h; sea below 24°C |
 | Puerto Vallarta (Mexico) | PASS | 31.1 | 17.0 | 31.7 | 11.6 | 0.7 | 24.7 | 5.3 | 15.6 | 20.8 | London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: high 27.4 vs ERA5 31.1 |
 | Ixtapa / Zihuatanejo (Mexico) | BORDERLINE | 31.4 | 19.1 | 33.0 | 11.6 | 0.0 | 27.1 | 5.6 | 15.8 | 21.0 (B) | London routing is a constructed connection; Melbourne travel borderline; Melbourne routing is a constructed connection |
-| Cancún (Mexico) | BORDERLINE | 28.2 | 20.6 (B) | 30.5 | 11.4 | 15.0 | 26.9 | 17.1 | 11.5 | 20.9 | climate borderline: dew point; Melbourne routing is a constructed connection; station vs ERA5: high 31.0 vs ERA5 28.2; sun 8.3 h vs ERA5 11.4 h; haze/dust: Occasional smoke from Yucatán Peninsula fires in burning season (Mar–May) |
+| Cancún (Mexico) | BORDERLINE | 28.2 | 20.6 (B) | 30.5 | 11.4 | 15.0 | 26.9 | 17.1 | 11.5 | 20.9 | climate borderline: dew point; Melbourne routing is a constructed connection; station vs ERA5: high 31.2 vs ERA5 28.2; sun 8.4 h vs ERA5 11.4 h; haze/dust: Occasional smoke from Yucatán Peninsula fires in burning season (Mar–May) |
 | Phoenix / Scottsdale (USA) | PASS | 26.9 | -4.1 | 25.2 | 11.4 | 5.0 | n/a (inland) | n/a (inland) | 11.3 | 17.0 | low 12.4°C overnight |
-| Palm Springs (USA) | BORDERLINE | 25.9 (B) | 1.2 | 24.5 | 11.5 | 8.3 | n/a (inland) | n/a (inland) | 13.2 | 18.2 | climate borderline: high; station vs ERA5: high 27.9 vs ERA5 25.9; low 12.7°C overnight |
+| Palm Springs (USA) | BORDERLINE | 25.9 (B) | 1.2 | 24.5 | 11.5 | 8.3 | n/a (inland) | n/a (inland) | 13.2 | 18.2 | climate borderline: high; station vs ERA5: high 28.3 vs ERA5 25.9; low 12.7°C overnight |
 | Miami Beach (USA) | BORDERLINE | 25.6 (B) | 16.9 | 26.2 | 11.2 | 22.0 | 25.1 | 15.8 | 10.4 | 21.1 (B) | climate borderline: high; Melbourne travel borderline; Melbourne routing is a constructed connection |
 | Florida Gulf coast (Naples) (USA) | PASS | 26.0 | 16.0 | 26.5 | 11.2 | 15.7 | 23.9 | 13.6 | 12.4 | 21.0 | Melbourne routing is a constructed connection; sea below 24°C |
 | Orlando (USA) | PASS | 26.9 | 12.3 | 26.6 | 10.4 | 21.0 | n/a (inland) | n/a (inland) | 10.1 | 20.5 | Melbourne routing is a constructed connection |
-| Hawaii – Maui (Wailea) (USA) | BORDERLINE | 25.8 (B) | 16.3 | 26.0 | 11.1 | 21.7 | 25.0 | 9.8 | 17.5 | 14.5 | climate borderline: high; Melbourne routing is a constructed connection; station vs ERA5: high 28.5 vs ERA5 25.8; sun 7.8 h vs ERA5 11.1 h; wet days 32% vs ERA5 22%; season: Late in winter wet season (Oct–Apr) |
-| Perth (Australia) | PASS | 26.3 | 12.3 | 25.9 | 10.5 | 10.0 | 22.9 | 18.2 | 17.1 | 4.3 | station vs ERA5: high 28.7 vs ERA5 26.3; sea below 24°C; cyclones: 1 storm(s) within 300 km in these weeks 1981–2025 (NED 1989 (45 kt)); haze/dust: Autumn prescribed-burning season: DBCA burns can bring smoke over the metro area |
+| Hawaii – Maui (Wailea) (USA) | BORDERLINE | 25.8 (B) | 16.3 | 26.0 | 11.1 | 21.7 | 25.0 | 9.8 | 17.5 | 14.5 | climate borderline: high; Melbourne routing is a constructed connection; station vs ERA5: high 28.7 vs ERA5 25.8; sun 7.8 h vs ERA5 11.1 h; season: Late in winter wet season (Oct–Apr) |
+| Perth (Australia) | PASS | 26.3 | 12.3 | 25.9 | 10.5 | 10.0 | 22.9 | 18.2 | 17.1 | 4.3 | station vs ERA5: high 28.2 vs ERA5 26.3; sea below 24°C; cyclones: 1 storm(s) within 300 km in these weeks 1981–2025 (NED 1989 (45 kt)); haze/dust: Autumn prescribed-burning season: DBCA burns can bring smoke over the metro area |
 
 25 destinations pass or are borderline in P1.
 
@@ -79,22 +79,22 @@ Listed by region, not ranked. (B) = borderline on that value. Travel times are d
 
 | Destination | Result | High °C | Dew pt °C | Heat index °C | Sun h/day | Wet days % | Sea °C | Wind km/h | London h | Melbourne h | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Fujairah east coast (Al Aqah) (United Arab Emirates) | PASS | 31.9 | 15.6 | 32.0 | 12.0 | 1.4 | 26.8 | 9.7 | 8.5 | 15.8 | station vs ERA5: high 33.9 vs ERA5 31.9; AQI: mean 92, 23% of days peak >150 |
+| Fujairah east coast (Al Aqah) (United Arab Emirates) | PASS | 31.9 | 15.6 | 32.0 | 12.0 | 1.4 | 26.8 | 9.7 | 8.5 | 15.8 | station vs ERA5: high 35.1 vs ERA5 31.9; AQI: mean 92, 23% of days peak >150 |
 | Aqaba (Red Sea coast) (Jordan) | BORDERLINE | 32.5 (B) | 5.7 | 30.6 | 12.3 | 0.4 | 22.7 | 9.4 | 8.8 | 21.9 (B) | climate borderline: high; Melbourne travel borderline; sea below 24°C; haze/dust: Spring dust-storm peak (April) |
 | Dead Sea (Jordan, Sweimeh resorts) | PASS | 30.2 | 12.8 | 29.6 | 12.2 | 5.4 | n/a (inland) | n/a (inland) | 5.9 | 19.0 | haze/dust: Spring dust-storm peak (April) |
-| Hurghada / El Gouna (Egypt) | BORDERLINE | 28.5 | 11.8 | 27.9 | 12.2 | 0.0 | 23.6 | 18.0 | 5.5 | 21.2 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 9.5 h vs ERA5 12.2 h; sea below 24°C; haze/dust: Khamsin season (April typical peak) |
-| Cairo / Giza (Egypt) | PASS | 30.4 | 7.2 | 28.9 | 12.0 | 0.4 | n/a (inland) | n/a (inland) | 5.5 | 20.4 | Melbourne routing is a constructed connection; station vs ERA5: high 28.1 vs ERA5 30.4; sun 9.7 h vs ERA5 12.0 h; haze/dust: Khamsin season (April typical peak) |
-| Kruger (Sabi Sand) (South Africa) | BORDERLINE | 28.3 | 13.9 | 27.9 | 9.4 | 13.6 | n/a (inland) | n/a (inland) | 15.7 | 22.1 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: high 30.8 vs ERA5 28.3; wet days 1% vs ERA5 14%; malaria: HIGH: CDC South Africa lists 'Mpumalanga Province: Ehlanzeni District' and 'Kruger National Park' (Sabi Sand lies in Ehlanzeni, adjoining Kruger); chemoprophylaxis recommended |
-| La Paz (Baja California Sur) (Mexico) | PASS | 31.5 | 7.9 | 29.9 | 12.1 | 0.0 | 23.4 | 8.4 | 18.6 | 20.1 | London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: sun 9.8 h vs ERA5 12.1 h; sea below 24°C |
-| Puerto Vallarta (Mexico) | BORDERLINE | 32.2 (B) | 18.2 | 33.4 | 12.0 | 0.0 | 25.7 | 5.5 | 15.6 | 20.8 | climate borderline: high; London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: high 27.8 vs ERA5 32.2 |
+| Hurghada / El Gouna (Egypt) | BORDERLINE | 28.5 | 11.8 | 27.9 | 12.2 | 0.0 | 23.6 | 18.0 | 5.5 | 21.2 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 9.7 h vs ERA5 12.2 h; sea below 24°C; haze/dust: Khamsin season (April typical peak) |
+| Cairo / Giza (Egypt) | PASS | 30.4 | 7.2 | 28.9 | 12.0 | 0.4 | n/a (inland) | n/a (inland) | 5.5 | 20.4 | Melbourne routing is a constructed connection; station vs ERA5: sun 9.9 h vs ERA5 12.0 h; haze/dust: Khamsin season (April typical peak) |
+| Kruger (Sabi Sand) (South Africa) | BORDERLINE | 28.3 | 13.9 | 27.9 | 9.4 | 13.6 | n/a (inland) | n/a (inland) | 15.7 | 22.1 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: high 30.2 vs ERA5 28.3; wet days 1% vs ERA5 14%; malaria: HIGH: CDC South Africa lists 'Mpumalanga Province: Ehlanzeni District' and 'Kruger National Park' (Sabi Sand lies in Ehlanzeni, adjoining Kruger); chemoprophylaxis recommended |
+| La Paz (Baja California Sur) (Mexico) | PASS | 31.5 | 7.9 | 29.9 | 12.1 | 0.0 | 23.4 | 8.4 | 18.6 | 20.1 | London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: sun 9.9 h vs ERA5 12.1 h; sea below 24°C |
+| Puerto Vallarta (Mexico) | BORDERLINE | 32.2 (B) | 18.2 | 33.4 | 12.0 | 0.0 | 25.7 | 5.5 | 15.6 | 20.8 | climate borderline: high; London routing is a constructed connection; Melbourne routing is a constructed connection; station vs ERA5: high 28.2 vs ERA5 32.2 |
 | Ixtapa / Zihuatanejo (Mexico) | BORDERLINE | 31.8 | 19.7 | 33.8 | 12.0 | 0.0 | 28.0 | 5.6 | 15.8 | 21.0 (B) | London routing is a constructed connection; Melbourne travel borderline; Melbourne routing is a constructed connection |
-| Phoenix / Scottsdale (USA) | PASS | 31.3 | -4.0 | 28.9 | 12.4 | 2.5 | n/a (inland) | n/a (inland) | 11.3 | 17.0 | station vs ERA5: high 29.7 vs ERA5 31.3 |
-| Palm Springs (USA) | PASS | 29.9 | 2.2 | 28.0 | 12.5 | 4.3 | n/a (inland) | n/a (inland) | 13.2 | 18.2 | AQI: mean 71, 16% of days peak >150 |
-| Las Vegas (USA) | PASS | 27.9 | -4.3 | 26.0 | 12.5 | 4.6 | n/a (inland) | n/a (inland) | 11.5 | 18.2 | station vs ERA5: high 25.8 vs ERA5 27.9 |
+| Phoenix / Scottsdale (USA) | PASS | 31.3 | -4.0 | 28.9 | 12.4 | 2.5 | n/a (inland) | n/a (inland) | 11.3 | 17.0 |  |
+| Palm Springs (USA) | PASS | 29.9 | 2.2 | 28.0 | 12.5 | 4.3 | n/a (inland) | n/a (inland) | 13.2 | 18.2 | station vs ERA5: high 31.6 vs ERA5 29.9; AQI: mean 71, 16% of days peak >150 |
+| Las Vegas (USA) | PASS | 27.9 | -4.3 | 26.0 | 12.5 | 4.6 | n/a (inland) | n/a (inland) | 11.5 | 18.2 |  |
 | Miami Beach (USA) | BORDERLINE | 26.9 | 18.3 | 27.9 | 11.8 | 27.9 (B) | 26.3 | 15.3 | 10.4 | 21.1 (B) | climate borderline: wet days; Melbourne travel borderline; Melbourne routing is a constructed connection |
 | Florida Gulf coast (Naples) (USA) | PASS | 27.9 | 17.4 | 28.8 | 11.7 | 22.9 | 25.9 | 13.2 | 12.4 | 21.0 | Melbourne routing is a constructed connection |
 | Orlando (USA) | PASS | 28.6 | 14.4 | 28.6 | 11.3 | 18.9 | n/a (inland) | n/a (inland) | 10.1 | 20.5 | Melbourne routing is a constructed connection |
-| Hawaii – Maui (Wailea) (USA) | PASS | 26.4 | 16.6 | 26.7 | 11.7 | 15.4 | 25.6 | 9.6 | 17.5 | 14.5 | Melbourne routing is a constructed connection; station vs ERA5: high 29.2 vs ERA5 26.4; sun 7.9 h vs ERA5 11.7 h; wet days 29% vs ERA5 15%; season: End of wet season |
+| Hawaii – Maui (Wailea) (USA) | PASS | 26.4 | 16.6 | 26.7 | 11.7 | 15.4 | 25.6 | 9.6 | 17.5 | 14.5 | Melbourne routing is a constructed connection; station vs ERA5: high 29.5 vs ERA5 26.4; sun 8.1 h vs ERA5 11.7 h; wet days 26% vs ERA5 15%; season: End of wet season |
 
 16 destinations pass or are borderline in P2.
 
@@ -105,18 +105,18 @@ Listed by region, not ranked. (B) = borderline on that value. Travel times are d
 
 | Destination | Result | High °C | Dew pt °C | Heat index °C | Sun h/day | Wet days % | Sea °C | Wind km/h | London h | Melbourne h | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Petra / Wadi Musa (Jordan) | PASS | 28.4 | 4.1 | 27.0 | 12.9 | 2.9 | n/a (inland) | n/a (inland) | 7.8 | 20.9 | station vs ERA5: high 25.1 vs ERA5 28.4; haze/dust: Khamsin dust episodes still possible (JMD warnings in May 2026) |
-| Hurghada / El Gouna (Egypt) | BORDERLINE | 31.6 | 14.0 | 31.1 | 12.8 | 0.4 | 25.1 | 20.0 | 5.5 | 21.2 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 10.2 h vs ERA5 12.8 h; wind ≥20 km/h; haze/dust: Khamsin season (Mar–Jun) |
-| Ayia Napa / Protaras (Cyprus) | BORDERLINE | 27.0 | 15.3 | 27.1 | 13.3 | 4.6 | 22.0 | 9.0 | 5.4 | 21.0 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 10.9 h vs ERA5 13.3 h; sea below 24°C; haze/dust: Saharan dust episodes (spring peak) |
-| Athens Riviera (Greece) | BORDERLINE | 28.1 | 11.0 | 27.4 | 12.8 | 18.6 | 20.0 | 8.6 | 3.5 | 21.1 (B) | Melbourne travel borderline; station vs ERA5: high 24.4 vs ERA5 28.1; sun 9.4 h vs ERA5 12.8 h; sea below 24°C; haze/dust: Saharan dust episodes (spring peak) |
-| Antalya (Turkey) | BORDERLINE | 29.3 | 13.1 | 28.7 | 13.1 | 15.7 | 22.8 | 6.9 | 4.5 | 22.9 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: high 26.4 vs ERA5 29.3; sun 9.4 h vs ERA5 13.1 h; sea below 24°C; haze/dust: Saharan dust episodes (spring peak) |
+| Petra / Wadi Musa (Jordan) | PASS | 28.4 | 4.1 | 27.0 | 12.9 | 2.9 | n/a (inland) | n/a (inland) | 7.8 | 20.9 | station vs ERA5: high 26.1 vs ERA5 28.4; haze/dust: Khamsin dust episodes still possible (JMD warnings in May 2026) |
+| Hurghada / El Gouna (Egypt) | BORDERLINE | 31.6 | 14.0 | 31.1 | 12.8 | 0.4 | 25.1 | 20.0 | 5.5 | 21.2 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 10.6 h vs ERA5 12.8 h; wind ≥20 km/h; haze/dust: Khamsin season (Mar–Jun) |
+| Ayia Napa / Protaras (Cyprus) | BORDERLINE | 27.0 | 15.3 | 27.1 | 13.3 | 4.6 | 22.0 | 9.0 | 5.4 | 21.0 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 11.4 h vs ERA5 13.3 h; sea below 24°C; haze/dust: Saharan dust episodes (spring peak) |
+| Athens Riviera (Greece) | BORDERLINE | 28.1 | 11.0 | 27.4 | 12.8 | 18.6 | 20.0 | 8.6 | 3.5 | 21.1 (B) | Melbourne travel borderline; station vs ERA5: high 25.7 vs ERA5 28.1; sun 9.9 h vs ERA5 12.8 h; sea below 24°C; haze/dust: Saharan dust episodes (spring peak) |
+| Antalya (Turkey) | BORDERLINE | 29.3 | 13.1 | 28.7 | 13.1 | 15.7 | 22.8 | 6.9 | 4.5 | 22.9 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: sun 9.8 h vs ERA5 13.1 h; sea below 24°C; haze/dust: Saharan dust episodes (spring peak) |
 | Kruger (Sabi Sand) (South Africa) | BORDERLINE | 27.2 | 9.3 | 26.3 | 9.5 | 3.6 | n/a (inland) | n/a (inland) | 15.7 | 22.1 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; low 14.0°C overnight; AQI: mean 48, 2% of days peak >150; malaria: HIGH: CDC South Africa lists 'Mpumalanga Province: Ehlanzeni District' and 'Kruger National Park' (Sabi Sand lies in Ehlanzeni, adjoining Kruger); chemoprophylaxis recommended |
-| Durban / Umhlanga (South Africa) | BORDERLINE | 25.3 (B) | 15.2 | 25.2 | 9.2 | 15.0 | 23.2 | 11.1 | 13.4 | 19.4 | climate borderline: high; Melbourne routing is a constructed connection; station vs ERA5: sun 7.2 h vs ERA5 9.2 h; sea below 24°C; AQI: mean 74, 2% of days peak >150 |
-| Los Cabos (Mexico) | BORDERLINE | 25.1 (B) | 14.4 | 25.1 | 12.5 | 1.1 | 24.0 | 17.1 | 15.5 | 18.4 | climate borderline: high; Melbourne routing is a constructed connection; station vs ERA5: high 32.7 vs ERA5 25.1; sea below 24°C |
-| Palm Springs (USA) | BORDERLINE | 32.7 (B) | 5.8 | 30.8 | 13.3 | 3.9 | n/a (inland) | n/a (inland) | 13.2 | 18.2 | climate borderline: high; station vs ERA5: high 34.8 vs ERA5 32.7; AQI: mean 72, 7% of days peak >150 |
+| Durban / Umhlanga (South Africa) | BORDERLINE | 25.3 (B) | 15.2 | 25.2 | 9.2 | 15.0 | 23.2 | 11.1 | 13.4 | 19.4 | climate borderline: high; Melbourne routing is a constructed connection; station vs ERA5: sun 7.3 h vs ERA5 9.2 h; sea below 24°C; AQI: mean 74, 2% of days peak >150 |
+| Los Cabos (Mexico) | BORDERLINE | 25.1 (B) | 14.4 | 25.1 | 12.5 | 1.1 | 24.0 | 17.1 | 15.5 | 18.4 | climate borderline: high; Melbourne routing is a constructed connection; station vs ERA5: high 33.1 vs ERA5 25.1; sea below 24°C |
+| Palm Springs (USA) | BORDERLINE | 32.7 (B) | 5.8 | 30.8 | 13.3 | 3.9 | n/a (inland) | n/a (inland) | 13.2 | 18.2 | climate borderline: high; station vs ERA5: high 36.2 vs ERA5 32.7; AQI: mean 72, 7% of days peak >150 |
 | Las Vegas (USA) | PASS | 31.7 | -1.4 | 29.3 | 13.4 | 3.2 | n/a (inland) | n/a (inland) | 11.5 | 18.2 |  |
-| Moab (Arches/Canyonlands) (USA) | BORDERLINE | 28.3 | -3.1 | 26.4 | 13.3 | 10.0 | n/a (inland) | n/a (inland) | 14.6 | 21.8 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; low 14.1°C overnight |
-| Hawaii – Maui (Wailea) (USA) | PASS | 27.4 | 16.9 | 28.0 | 12.4 | 12.9 | 26.2 | 8.6 | 17.5 | 14.5 | Melbourne routing is a constructed connection; station vs ERA5: high 30.3 vs ERA5 27.4; sun 8.9 h vs ERA5 12.4 h |
+| Moab (Arches/Canyonlands) (USA) | BORDERLINE | 28.3 | -3.1 | 26.4 | 13.3 | 10.0 | n/a (inland) | n/a (inland) | 14.6 | 21.8 (B) | Melbourne travel borderline; Melbourne routing is a constructed connection; station vs ERA5: high 29.9 vs ERA5 28.3; low 14.1°C overnight |
+| Hawaii – Maui (Wailea) (USA) | PASS | 27.4 | 16.9 | 28.0 | 12.4 | 12.9 | 26.2 | 8.6 | 17.5 | 14.5 | Melbourne routing is a constructed connection; station vs ERA5: high 30.6 vs ERA5 27.4; sun 9.1 h vs ERA5 12.4 h |
 
 12 destinations pass or are borderline in P3.
 
@@ -337,43 +337,42 @@ The climate verdicts above use ERA5, the primary source. This section re-runs th
 
 | Destination | Period | ERA5 climate | With station normals | High °C | Sun h/day | Wet days % (station threshold) | Heat index °C | Station |
 |---|---|---|---|---|---|---|---|---|
-| Salalah | P2 | FAIL | PASS | 33.1 → 31.8 | 11.9 → 10.3 | 2 → 1 (1.0 mm) | 36.0 → 33.9 | Salalah (Salalah International Airport) (1991–2020 normals, extremes 1960–1990, 1999–2023) |
-| Cairo / Giza | P3 | FAIL | BORDERLINE | 34.0 → 32.2 | 13.0 → 10.5 | 0 → 2 (1.0 mm) | 32.5 → 30.6 | Cairo (Cairo International Airport), 1991–2020 normals |
-| Cape Town | P1 | FAIL | BORDERLINE | 24.5 → 25.4 | 10.7 → 9.0 | 14 → 10 (0.1 mm) | 24.2 → 25.2 | Cape Town (Cape Town International Airport) (1991–2020 normals) |
-| Durban / Umhlanga | P2 | FAIL | BORDERLINE | 25.9 → 26.1 | 9.0 → 6.9 | 28 → 19 (1.0 mm) | 26.7 → 26.4 | Durban (Durban International Airport) (1991–2020 normals, extremes 1961–1990) |
-| Mauritius north-west (Grand Baie / Flic en Flac) | P3 | FAIL | PASS | 25.1 → 29.3 | 10.2 → 8.0 | 44 → 19 (1.0 mm) | 25.6 → 30.8 | Port Louis |
-| Mauritius east (Belle Mare) | P3 | FAIL | PASS | 25.3 → 29.3 | 10.2 → 8.0 | 44 → 19 (1.0 mm) | 25.9 → 31.0 | Port Louis |
-| Kathmandu | P1 | FAIL | PASS | 24.6 → 26.7 | 11.2 → 7.6 | 34 → 15 (1.0 mm) | 24.1 → 26.4 | Kathmandu (Tribhuvan International Airport), elevation 1337 m (1991–2020 normals, extremes 1968–present) |
-| Kathmandu | P2 | FAIL | PASS | 26.7 → 28.6 | 11.6 → 7.7 | 46 → 22 (1.0 mm) | 26.2 → 28.1 | Kathmandu (Tribhuvan International Airport), elevation 1337 m (1991–2020 normals, extremes 1968–present) |
-| Koh Samui (Gulf coast) | P1 | FAIL | BORDERLINE | 25.1 → 30.8 | 10.7 → 7.4 | 39 → 16 (1.0 mm) | 25.6 → 33.1 | Ko Samui (1991–2020, extremes 1968-present) |
-| Los Cabos | P1 | FAIL | PASS | 23.6 → 29.9 | 11.6 → no data | 0 → 0 (0.1 mm) | 23.3 → 28.9 | San José del Cabo (1991-2020) |
-| Los Cabos | P2 | FAIL | PASS | 24.2 → 30.6 | 12.1 → no data | 0 → 0 (0.1 mm) | 24.0 → 29.7 | San José del Cabo (1991-2020) |
-| Florida Keys (Key West) | P1 | FAIL | PASS | 24.3 → 26.9 | 11.4 → 10.2 | 12 → 15 (0.01 in) | 24.8 → 28.1 | Key West Int'l, Florida (1991–2020 normals, extremes 1872−present) |
-| Florida Keys (Key West) | P2 | FAIL | BORDERLINE | 25.5 → 28.1 | 12.0 → 10.8 | 17 → 15 (0.01 in) | 26.4 → 29.9 | Key West Int'l, Florida (1991–2020 normals, extremes 1872−present) |
-| Orlando | P3 | FAIL | BORDERLINE | 31.0 → 31.3 | 11.6 → no data | 40 → 27 (0.01 in) | 32.2 → 32.2 | Orlando (Orlando International Airport), Florida (1991–2020 normals, extremes 1892–present) |
-| Hawaii – Honolulu (Waikiki) | P1 | FAIL | BORDERLINE | 23.8 → 27.6 | 11.1 → 8.4 | 14 → 27 (0.01 in) | 24.0 → 28.6 | Wikipedia article 'Honolulu' (table names no station) |
-| Hawaii – Honolulu (Waikiki) | P2 | FAIL | PASS | 24.1 → 28.4 | 11.9 → 8.4 | 15 → 25 (0.01 in) | 24.4 → 29.6 | Wikipedia article 'Honolulu' (table names no station) |
-| Hawaii – Honolulu (Waikiki) | P3 | FAIL | PASS | 24.9 → 29.3 | 12.4 → 9.1 | 8 → 19 (0.01 in) | 25.3 → 30.8 | Wikipedia article 'Honolulu' (table names no station) |
-| Hawaii – Big Island (Kona) | P1 | FAIL | PASS | 22.6 → 28.0 | 11.2 → no data | 78 → 15 (0.01 in) | 22.9 → 28.9 | Kona International Airport (1991–2020 normals, extremes 1998–present) |
-| Hawaii – Big Island (Kona) | P2 | FAIL | PASS | 22.7 → 28.4 | 11.7 → no data | 87 → 14 (0.01 in) | 23.1 → 29.6 | Kona International Airport (1991–2020 normals, extremes 1998–present) |
-| Hawaii – Big Island (Kona) | P3 | FAIL | PASS | 23.3 → 28.8 | 12.2 → no data | 93 → 18 (0.01 in) | 23.7 → 30.4 | Kona International Airport (1991–2020 normals, extremes 1998–present) |
-| Nassau | P1 | FAIL | PASS | 23.9 → 27.6 | 11.3 → 8.4 | 19 → 20 (1.0 mm) | 24.2 → 28.7 | Wikipedia article 'Nassau, Bahamas' (table names no station) |
-| Nassau | P2 | FAIL | PASS | 24.9 → 28.7 | 11.8 → 9.4 | 24 → 23 (1.0 mm) | 25.6 → 30.3 | Wikipedia article 'Nassau, Bahamas' (table names no station) |
-| Perth | P2 | FAIL | PASS | 22.9 → 26.0 | 9.7 → 8.3 | 16 → 16 (1 mm) | 22.5 → 25.7 | Perth Metro |
+| Cairo / Giza | P3 | FAIL | BORDERLINE | 34.0 → 32.9 | 13.0 → 10.9 | 0 → 2 (1.0 mm) | 32.5 → 31.3 | Cairo (Cairo International Airport), 1991–2020 normals |
+| Paphos | P3 | FAIL | BORDERLINE | 23.2 → 25.8 | 13.3 → 11.3 | 7 → no data (unspecified) | 23.2 → 25.8 | Paphos (Paphos International Airport) (1991–2020) |
+| Cape Town | P1 | FAIL | BORDERLINE | 24.5 → 25.1 | 10.7 → 8.8 | 14 → 11 (0.1 mm) | 24.2 → 24.9 | Cape Town (Cape Town International Airport) (1991–2020 normals) |
+| Durban / Umhlanga | P2 | FAIL | BORDERLINE | 25.9 → 25.8 | 9.0 → 7.0 | 28 → 18 (1.0 mm) | 26.7 → 26.1 | Durban (Durban International Airport) (1991–2020 normals, extremes 1961–1990) |
+| Mauritius north-west (Grand Baie / Flic en Flac) | P3 | FAIL | PASS | 25.1 → 28.8 | 10.2 → 7.7 | 44 → 18 (1.0 mm) | 25.6 → 30.3 | Port Louis |
+| Mauritius east (Belle Mare) | P3 | FAIL | PASS | 25.3 → 28.8 | 10.2 → 7.7 | 44 → 18 (1.0 mm) | 25.9 → 30.4 | Port Louis |
+| Kathmandu | P1 | FAIL | PASS | 24.6 → 27.0 | 11.2 → 7.6 | 34 → 16 (1.0 mm) | 24.1 → 26.8 | Kathmandu (Tribhuvan International Airport), elevation 1337 m (1991–2020 normals, extremes 1968–present) |
+| Kathmandu | P2 | FAIL | BORDERLINE | 26.7 → 28.8 | 11.6 → 7.7 | 46 → 26 (1.0 mm) | 26.2 → 28.2 | Kathmandu (Tribhuvan International Airport), elevation 1337 m (1991–2020 normals, extremes 1968–present) |
+| Koh Samui (Gulf coast) | P1 | FAIL | BORDERLINE | 25.1 → 31.0 | 10.7 → 7.3 | 39 → 17 (1.0 mm) | 25.6 → 33.3 | Ko Samui (1991–2020, extremes 1968-present) |
+| Los Cabos | P1 | FAIL | PASS | 23.6 → 30.0 | 11.6 → no data | 0 → 0 (0.1 mm) | 23.3 → 29.0 | San José del Cabo (1991-2020) |
+| Los Cabos | P2 | FAIL | PASS | 24.2 → 31.2 | 12.1 → no data | 0 → 0 (0.1 mm) | 24.0 → 30.2 | San José del Cabo (1991-2020) |
+| Florida Keys (Key West) | P1 | FAIL | PASS | 24.3 → 27.1 | 11.4 → 10.3 | 12 → 15 (0.01 in) | 24.8 → 28.4 | Key West Int'l, Florida (1991–2020 normals, extremes 1872−present) |
+| Florida Keys (Key West) | P2 | FAIL | BORDERLINE | 25.5 → 28.6 | 12.0 → 10.9 | 17 → 17 (0.01 in) | 26.4 → 30.4 | Key West Int'l, Florida (1991–2020 normals, extremes 1872−present) |
+| Hawaii – Honolulu (Waikiki) | P1 | FAIL | BORDERLINE | 23.8 → 27.7 | 11.1 → 8.4 | 14 → 27 (0.01 in) | 24.0 → 28.7 | Wikipedia article 'Honolulu' (table names no station) |
+| Hawaii – Honolulu (Waikiki) | P2 | FAIL | PASS | 24.1 → 28.6 | 11.9 → 8.6 | 15 → 24 (0.01 in) | 24.4 → 29.8 | Wikipedia article 'Honolulu' (table names no station) |
+| Hawaii – Honolulu (Waikiki) | P3 | FAIL | PASS | 24.9 → 29.6 | 12.4 → 9.2 | 8 → 20 (0.01 in) | 25.3 → 31.2 | Wikipedia article 'Honolulu' (table names no station) |
+| Hawaii – Big Island (Kona) | P1 | FAIL | PASS | 22.6 → 28.1 | 11.2 → no data | 78 → 15 (0.01 in) | 22.9 → 29.0 | Kona International Airport (1991–2020 normals, extremes 1998–present) |
+| Hawaii – Big Island (Kona) | P2 | FAIL | PASS | 22.7 → 28.5 | 11.7 → no data | 87 → 15 (0.01 in) | 23.1 → 29.7 | Kona International Airport (1991–2020 normals, extremes 1998–present) |
+| Hawaii – Big Island (Kona) | P3 | FAIL | PASS | 23.3 → 29.0 | 12.2 → no data | 93 → 18 (0.01 in) | 23.7 → 30.6 | Kona International Airport (1991–2020 normals, extremes 1998–present) |
+| Nassau | P1 | FAIL | PASS | 23.9 → 27.8 | 11.3 → 8.6 | 19 → 21 (1.0 mm) | 24.2 → 28.9 | Wikipedia article 'Nassau, Bahamas' (table names no station) |
+| Nassau | P2 | FAIL | BORDERLINE | 24.9 → 29.1 | 11.8 → 9.3 | 24 → 26 (1.0 mm) | 25.6 → 30.7 | Wikipedia article 'Nassau, Bahamas' (table names no station) |
+| Perth | P2 | FAIL | BORDERLINE | 22.9 → 25.1 | 9.7 → 7.9 | 16 → 19 (1 mm) | 22.5 → 24.8 | Perth Metro |
 
-23 candidate-periods.
+22 candidate-periods.
 
 **On the shortlist on ERA5, but fails with station normals.** These need a second look before you commit.
 
 | Destination | Period | ERA5 climate | With station normals | High °C | Sun h/day | Wet days % (station threshold) | Heat index °C | Station |
 |---|---|---|---|---|---|---|---|---|
-| Fujairah east coast (Al Aqah) | P2 | PASS | FAIL | 31.9 → 33.9 | 12.0 → no data | 1 → 6 (1 mm) | 32.0 → 33.8 | Fujairah International Airport (1991–2020) |
-| Cairo / Giza | P1 | PASS | FAIL | 26.2 → 24.9 | 11.3 → 9.0 | 1 → 4 (1.0 mm) | 25.1 → 24.2 | Cairo (Cairo International Airport), 1991–2020 normals |
-| Athens Riviera | P3 | PASS | FAIL | 28.1 → 24.4 | 12.8 → 9.4 | 19 → 21 (unspecified) | 27.4 → 24.0 | Wikipedia article 'Elliniko' (table names no station) |
-| Durban / Umhlanga | P3 | BORDERLINE | FAIL | 25.3 → 24.9 | 9.2 → 7.2 | 15 → 13 (1.0 mm) | 25.2 → 24.9 | Durban (Durban International Airport) (1991–2020 normals, extremes 1961–1990) |
-| Ixtapa / Zihuatanejo | P2 | PASS | FAIL | 31.8 → 32.3 | 12.0 → no data | 0 → 0 (0.1 mm) | 33.8 → 34.3 | Ixtapa-Zihuatanejo (1951–2010) |
-| Palm Springs | P3 | BORDERLINE | FAIL | 32.7 → 34.8 | 13.3 → no data | 4 → 2 (unspecified) | 30.8 → 32.5 | Palm Springs, California (1991–2020 normals, extremes 1922–present) |
-| Hawaii – Maui (Wailea) | P1 | BORDERLINE | FAIL | 25.8 → 28.5 | 11.1 → 7.8 | 22 → 32 (0.01 in) | 26.0 → 28.8 | Kahului Airport, Hawaii (1991−2020 normals, extremes 1905−present) |
+| Fujairah east coast (Al Aqah) | P2 | PASS | FAIL | 31.9 → 35.1 | 12.0 → no data | 1 → 6 (1 mm) | 32.0 → 35.1 | Fujairah International Airport (1991–2020) |
+| Durban / Umhlanga | P3 | BORDERLINE | FAIL | 25.3 → 24.5 | 9.2 → 7.3 | 15 → 12 (1.0 mm) | 25.2 → 24.5 | Durban (Durban International Airport) (1991–2020 normals, extremes 1961–1990) |
+| Los Cabos | P3 | BORDERLINE | FAIL | 25.1 → 33.1 | 12.5 → no data | 1 → 0 (0.1 mm) | 25.1 → 32.5 | San José del Cabo (1991-2020) |
+| Ixtapa / Zihuatanejo | P2 | PASS | FAIL | 31.8 → 32.5 | 12.0 → no data | 0 → 1 (0.1 mm) | 33.8 → 34.5 | Ixtapa-Zihuatanejo (1951–2010) |
+| Palm Springs | P3 | BORDERLINE | FAIL | 32.7 → 36.2 | 13.3 → no data | 4 → 1 (unspecified) | 30.8 → 33.8 | Palm Springs, California (1991–2020 normals, extremes 1922–present) |
+| Las Vegas | P3 | PASS | FAIL | 31.7 → 33.1 | 13.4 → 12.8 | 3 → 3 (0.01 in) | 29.3 → 30.4 | Harry Reid International Airport (Paradise, Nevada), 1991–2020 normals, extremes 1937–present |
+| Hawaii – Maui (Wailea) | P1 | BORDERLINE | FAIL | 25.8 → 28.7 | 11.1 → 7.8 | 22 → 31 (0.01 in) | 26.0 → 29.0 | Kahului Airport, Hawaii (1991−2020 normals, extremes 1905−present) |
 
 7 candidate-periods.
 
@@ -381,17 +380,17 @@ The climate verdicts above use ERA5, the primary source. This section re-runs th
 
 | Destination | Period | ERA5 climate | With station normals | High °C | Sun h/day | Wet days % (station threshold) | Heat index °C | Station |
 |---|---|---|---|---|---|---|---|---|
-| Muscat coast | P1 | BORDERLINE | PASS | 32.5 → 30.8 | 11.2 → 9.2 | 6 → no data (unspecified) | 31.8 → 29.8 | Muscat (Muscat International Airport) (1991–2020 normals, extremes 1961–1990) |
-| Aqaba (Red Sea coast) | P2 | BORDERLINE | PASS | 32.5 → 31.7 | 12.3 → no data | 0 → no data (unspecified) | 30.6 → 29.7 | Aqaba (1991–2020 normals, extremes 1950–present) |
-| Petra / Wadi Musa | P3 | PASS | BORDERLINE | 28.4 → 25.1 | 12.9 → no data | 3 → no data (unspecified) | 27.0 → 24.3 | Wikipedia article 'Wadi Musa' (table names no station) |
-| Dead Sea (Jordan, Sweimeh resorts) | P1 | BORDERLINE | PASS | 25.3 → 26.2 | 11.1 → no data | 13 → 7 (unspecified) | 24.8 → 25.9 | Wikipedia article 'Dead Sea' (table names no station) |
-| Aswan | P1 | BORDERLINE | PASS | 32.2 → 31.7 | 11.6 → 10.4 | 0 → 0 (1 mm) | 30.2 → 29.5 | Aswan (1991–2020, extremes 1918–present) |
-| La Paz (Baja California Sur) | P2 | PASS | BORDERLINE | 31.5 → 32.2 | 12.1 → 9.8 | 0 → 1 (0.1 mm) | 29.9 → 30.3 | La Paz (1991–2020, extremes 1940–present) |
-| Puerto Vallarta | P2 | BORDERLINE | PASS | 32.2 → 27.8 | 12.0 → no data | 0 → 1 (0.1 mm) | 33.4 → 28.8 | Puerto Vallarta, Jalisco, Mexico |
-| Palm Springs | P1 | BORDERLINE | PASS | 25.9 → 27.9 | 11.5 → no data | 8 → 6 (unspecified) | 24.5 → 26.6 | Palm Springs, California (1991–2020 normals, extremes 1922–present) |
-| Las Vegas | P2 | PASS | BORDERLINE | 27.9 → 25.8 | 12.5 → 11.5 | 5 → 5 (0.01 in) | 26.0 → 24.8 | Harry Reid International Airport (Paradise, Nevada), 1991–2020 normals, extremes 1937–present |
-| Miami Beach | P2 | BORDERLINE | PASS | 26.9 → 26.4 | 11.8 → no data | 28 → 20 (0.01 in) | 27.9 → 26.7 | Miami Beach, 1991−2020 normals |
-| Hawaii – Maui (Wailea) | P2 | PASS | BORDERLINE | 26.4 → 29.2 | 11.7 → 7.9 | 15 → 29 (0.01 in) | 26.7 → 29.5 | Kahului Airport, Hawaii (1991−2020 normals, extremes 1905−present) |
+| Ras Al Khaimah (Al Marjan beaches) | P1 | PASS | BORDERLINE | 29.5 → 32.5 | 10.8 → 8.6 | 7 → 10 (1 mm) | 29.1 → 31.6 | Ras Al Khaimah International Airport (1991–2020) |
+| Muscat coast | P1 | BORDERLINE | PASS | 32.5 → 31.4 | 11.2 → 9.3 | 6 → no data (unspecified) | 31.8 → 30.4 | Muscat (Muscat International Airport) (1991–2020 normals, extremes 1961–1990) |
+| Musandam (Khasab) | P1 | PASS | BORDERLINE | 31.1 → 32.2 | 10.8 → no data | 10 → no data (unspecified) | 30.3 → 31.0 | (Khasab Airport) (1991–2020 normals and extremes 2005–2022) |
+| Dead Sea (Jordan, Sweimeh resorts) | P1 | BORDERLINE | PASS | 25.3 → 26.8 | 11.1 → no data | 13 → 7 (unspecified) | 24.8 → 26.7 | Wikipedia article 'Dead Sea' (table names no station) |
+| Cairo / Giza | P1 | PASS | BORDERLINE | 26.2 → 25.5 | 11.3 → 9.1 | 1 → 4 (1.0 mm) | 25.1 → 24.8 | Cairo (Cairo International Airport), 1991–2020 normals |
+| Athens Riviera | P3 | PASS | BORDERLINE | 28.1 → 25.7 | 12.8 → 9.9 | 19 → 18 (unspecified) | 27.4 → 25.4 | Wikipedia article 'Elliniko' (table names no station) |
+| La Paz (Baja California Sur) | P2 | PASS | BORDERLINE | 31.5 → 33.0 | 12.1 → 9.9 | 0 → 1 (0.1 mm) | 29.9 → 31.0 | La Paz (1991–2020, extremes 1940–present) |
+| Puerto Vallarta | P2 | BORDERLINE | PASS | 32.2 → 28.2 | 12.0 → no data | 0 → 1 (0.1 mm) | 33.4 → 29.1 | Puerto Vallarta, Jalisco, Mexico |
+| Palm Springs | P1 | BORDERLINE | PASS | 25.9 → 28.3 | 11.5 → no data | 8 → 5 (unspecified) | 24.5 → 26.9 | Palm Springs, California (1991–2020 normals, extremes 1922–present) |
+| Miami Beach | P2 | BORDERLINE | PASS | 26.9 → 26.9 | 11.8 → no data | 28 → 22 (0.01 in) | 27.9 → 27.9 | Miami Beach, 1991−2020 normals |
+| Hawaii – Maui (Wailea) | P2 | PASS | BORDERLINE | 26.4 → 29.5 | 11.7 → 8.1 | 15 → 26 (0.01 in) | 26.7 → 29.8 | Kahului Airport, Hawaii (1991−2020 normals, extremes 1905−present) |
 
 11 candidate-periods.
 
@@ -468,7 +467,8 @@ The AQI is a CAMS model estimate. At Salalah and Aswan it is driven mostly by du
   - Overnight low: daily minimum temperature.
 - **Air quality rule.** A period fails if the mean hourly CAMS US AQI over that period's days in 2023–2026 is above 150. Using the median of the yearly means instead gives the same result for Salalah P1 (yearly means 57, 303, 236 and 160) and Aswan P3 (66, 120, 232 and 209). Aswan P3 fails on heat anyway.
 - **Station check.**
-  - Monthly normals were weighted to each period: P1 = 11/15 March + 4/15 April; P2 = April; P3 = May.
+  - Monthly normals were turned into daily values. Each month's normal sits at the middle of the month, and the days between are interpolated linearly between neighbouring months (February to June were read). The daily values were then averaged over the period's own calendar days. Late May therefore leans towards June, and Easter towards a mix of late March and early April.
+  - This interpolation does not exactly preserve each month's average, but the error is small next to the other differences between station and ERA5.
   - Sunshine per day = monthly hours ÷ days in the month.
   - Rain days % = days ÷ days in the month. The rain-day threshold differs between stations (≥ 0.1, 0.2, 0.25, 0.5 or 1 mm, or ≥ 0.01 in; some tables do not state one) and is recorded per row.
   - A disagreement counts as material if the high differs by ≥ 1.5 °C, sunshine by ≥ 1.5 h, or rain days by ≥ 10 percentage points.

@@ -31,3 +31,6 @@ W.update({
 "srilanka_hills":"Nuwara Eliya","dalat":"Da Lat","lijiang":"Lijiang","dali":"Dali City","shanghai":"Shanghai","seoul":"Seoul","kyoto":"Kyoto","istanbul":"Istanbul",
 "rome":"Rome","sicily":"Syracuse, Sicily","barcelona":"Barcelona","tbilisi":"Tbilisi","yerevan":"Yerevan","baku":"Baku","almaty":"Almaty"})
 W.update({"kakheti":"Telavi","nafplio":"Nafplio"})
+W.update({"abruzzo":"Sulmona","abruzzo_coast":"Pescara","puglia":"Brindisi","amalfi":"Naples","tuscany":"Siena","sardinia":"Cagliari","split":"Split, Croatia","dubrovnik":"Dubrovnik","montenegro":"Herceg Novi",
+"albania":"Sarandë","kefalonia":"Argostoli","mani":"Kalamata","seville":"Seville","ronda":"Grazalema","granada":"Granada","valencia":"Valencia","mallorca":"Palma de Mallorca","algarve":"Faro, Portugal","alentejo":"Évora",
+"provence":"Avignon","tunis":"Tunis","setouchi":"Takamatsu, Kagawa","kyushu":"Kumamoto","takayama":"Takayama, Gifu"})

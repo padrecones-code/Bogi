@@ -3468,5 +3468,419 @@
    "n_years": 0,
    "storms": []
   }
+ },
+ "abruzzo": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "abruzzo_coast": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "puglia": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "amalfi": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "tuscany": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sardinia": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "split": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "dubrovnik": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "montenegro": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "albania": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kefalonia": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "mani": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "seville": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "ronda": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "granada": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "valencia": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "mallorca": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "algarve": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "alentejo": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "provence": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "tunis": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "setouchi": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "LINFA 2003 (50 kt)",
+    "SONGDA 2011 (50 kt)"
+   ]
+  }
+ },
+ "kyushu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "LINFA 2003 (53 kt)",
+    "SONGDA 2011 (60 kt)"
+   ]
+  }
+ },
+ "takayama": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
  }
 }

@@ -74,4 +74,7 @@ C3 = [
 ("alentejo","Alentejo (Evora)","Portugal","North-west Africa & Atlantic",38.57,-7.91,False,["LIS"],"road"),
 ("provence","Provence (Avignon)","France","North-west Africa & Atlantic",43.95,4.81,False,["MRS","NCE"],"road"),
 ("tunis","Tunis, Carthage and Sidi Bou Said","Tunisia","North-west Africa & Atlantic",36.87,10.34,True,["TUN"],"road"),
+("setouchi","Seto Inland Sea (Takamatsu / Naoshima)","Japan","East Asia",34.34,134.05,True,["TAK","OKJ"],"road"),
+("kyushu","Kyushu hot-spring towns (Kurokawa / Aso)","Japan","East Asia",33.08,131.14,False,["KMJ","OIT","FUK"],"road"),
+("takayama","Japanese Alps (Takayama)","Japan","East Asia",36.14,137.25,False,["TOY","NGO"],"road"),
 ]

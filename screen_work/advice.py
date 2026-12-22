@@ -9,7 +9,8 @@ SLUG = {"United Arab Emirates":"united-arab-emirates","Qatar":"qatar","Oman":"om
 "Taiwan":"taiwan","Japan":"japan","South Korea":"south-korea","China":"china","Mexico":"mexico","USA":"usa","Barbados":"barbados",
 "Antigua and Barbuda":"antigua-and-barbuda","St Lucia":"st-lucia","Jamaica":"jamaica","Bahamas":"bahamas","Dominican Republic":"dominican-republic",
 "Aruba (Netherlands)":"aruba","Cuba":"cuba","Turks and Caicos":"turks-and-caicos-islands","Costa Rica":"costa-rica","Australia":"australia","Fiji":"fiji",
-"Uzbekistan":"uzbekistan","Georgia":"georgia","Armenia":"armenia","Azerbaijan":"azerbaijan","Kazakhstan":"kazakhstan","Italy":"italy","Spain":"spain"}
+"Uzbekistan":"uzbekistan","Georgia":"georgia","Armenia":"armenia","Azerbaijan":"azerbaijan","Kazakhstan":"kazakhstan","Italy":"italy","Spain":"spain",
+"Croatia":"croatia","Montenegro":"montenegro","Albania":"albania","France":"france"}
 SR_COUNTRY = {"Turkey":"Turkey (Türkiye)","Portugal":"Portugal (Madeira)","Cape Verde":"Cape Verde (Cabo Verde)","France (Réunion)":"France (Réunion)",
 "Zimbabwe / Zambia":"Zimbabwe","Spain (Canary Islands)":"Spain (Canary Islands)"}
 # FCDO area-specific verdicts, read from the 'warnings-and-insurance' part of each country's GOV.UK advice (content API, fetched 21 Dec 2026).

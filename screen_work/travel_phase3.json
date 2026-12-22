@@ -1,0 +1,12578 @@
+{
+"published": {
+"abruzzo|LON": [
+{
+"dep_utc": "2026-12-22T18:35:00+00:00",
+"arr_utc": "2026-12-22T21:00:00+00:00",
+"orig": "STN",
+"dest": "PSR",
+"dep_local": "Tue 18:35",
+"arr_local": "Tue 22:00",
+"minutes": 145,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR984"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 11:01:27.504000+00:00",
+"arr_airport": "PSR"
+},
+{
+"dep_utc": "2026-12-21T16:35:00+00:00",
+"arr_utc": "2026-12-21T19:05:00+00:00",
+"orig": "LGW",
+"dest": "FCO",
+"dep_local": "Mon 16:35",
+"arr_local": "Mon 20:05",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8329"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-21 00:49:56.363000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-21T18:20:00+00:00",
+"arr_utc": "2026-12-21T20:55:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Mon 18:20",
+"arr_local": "Mon 21:55",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW562"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 31,
+"fetched": "2026-12-21 00:50:37.705000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T09:10:00+00:00",
+"arr_utc": "2026-12-23T11:45:00+00:00",
+"orig": "LTN",
+"dest": "FCO",
+"dep_local": "Wed 09:10",
+"arr_local": "Wed 12:45",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"WMT6002"
+],
+"airlines": [
+"Wizz Air Malta"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 10:12:46.117000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T06:35:00+00:00",
+"arr_utc": "2026-12-23T12:45:00+00:00",
+"orig": "STN",
+"dest": "FCO",
+"dep_local": "Wed 06:35",
+"arr_local": "Wed 13:45",
+"minutes": 370,
+"via": [
+"VIE"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"RYR730",
+"LDA7191"
+],
+"airlines": [
+"Lauda Europe",
+"Ryanair"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 10:13:26.531000+00:00",
+"arr_airport": "FCO"
+}
+],
+"abruzzo|MEL": [
+{
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-21 00:51:59.534000+00:00",
+"arr_airport": "FCO"
+}
+],
+"abruzzo_coast|LON": [
+{
+"dep_utc": "2026-12-22T18:35:00+00:00",
+"arr_utc": "2026-12-22T21:00:00+00:00",
+"orig": "STN",
+"dest": "PSR",
+"dep_local": "Tue 18:35",
+"arr_local": "Tue 22:00",
+"minutes": 145,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR984"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 11:01:27.504000+00:00",
+"arr_airport": "PSR"
+},
+{
+"dep_utc": "2026-12-21T16:35:00+00:00",
+"arr_utc": "2026-12-21T19:05:00+00:00",
+"orig": "LGW",
+"dest": "FCO",
+"dep_local": "Mon 16:35",
+"arr_local": "Mon 20:05",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8329"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-21 00:49:56.363000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-21T18:20:00+00:00",
+"arr_utc": "2026-12-21T20:55:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Mon 18:20",
+"arr_local": "Mon 21:55",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW562"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 31,
+"fetched": "2026-12-21 00:50:37.705000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T09:10:00+00:00",
+"arr_utc": "2026-12-23T11:45:00+00:00",
+"orig": "LTN",
+"dest": "FCO",
+"dep_local": "Wed 09:10",
+"arr_local": "Wed 12:45",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"WMT6002"
+],
+"airlines": [
+"Wizz Air Malta"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 10:12:46.117000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T06:35:00+00:00",
+"arr_utc": "2026-12-23T12:45:00+00:00",
+"orig": "STN",
+"dest": "FCO",
+"dep_local": "Wed 06:35",
+"arr_local": "Wed 13:45",
+"minutes": 370,
+"via": [
+"VIE"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"RYR730",
+"LDA7191"
+],
+"airlines": [
+"Lauda Europe",
+"Ryanair"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 10:13:26.531000+00:00",
+"arr_airport": "FCO"
+}
+],
+"abruzzo_coast|MEL": [
+{
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-21 00:51:59.534000+00:00",
+"arr_airport": "FCO"
+}
+],
+"puglia|LON": [
+{
+"dep_utc": "2026-12-19T13:25:00+00:00",
+"arr_utc": "2026-12-19T16:15:00+00:00",
+"orig": "LGW",
+"dest": "BRI",
+"dep_local": "Sat 13:25",
+"arr_local": "Sat 17:15",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8281"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 4,
+"fetched": "2026-12-22 10:57:13.857000+00:00",
+"arr_airport": "BRI"
+},
+{
+"dep_utc": "2026-12-22T16:30:00+00:00",
+"arr_utc": "2026-12-22T19:20:00+00:00",
+"orig": "STN",
+"dest": "BRI",
+"dep_local": "Tue 16:30",
+"arr_local": "Tue 20:20",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR1905"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 10:57:12.358000+00:00",
+"arr_airport": "BRI"
+},
+{
+"dep_utc": "2026-12-22T15:45:00+00:00",
+"arr_utc": "2026-12-22T18:35:00+00:00",
+"orig": "STN",
+"dest": "BDS",
+"dep_local": "Tue 15:45",
+"arr_local": "Tue 19:35",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR2475"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 3,
+"fetched": "2026-12-22 10:56:55.256000+00:00",
+"arr_airport": "BDS"
+},
+{
+"dep_utc": "2026-12-22T09:00:00+00:00",
+"arr_utc": "2026-12-22T13:15:00+00:00",
+"orig": "LHR",
+"dest": "BRI",
+"dep_local": "Tue 09:00",
+"arr_local": "Tue 14:15",
+"minutes": 255,
+"via": [
+"ZRH"
+],
+"layovers": [
+"55 minutes"
+],
+"flights": [
+"SWR317",
+"EDW394"
+],
+"airlines": [
+"Edelweiss Air AG",
+"Swiss"
+],
+"stops": 1,
+"n_itins": 4,
+"fetched": "2026-12-22 10:57:07.469000+00:00",
+"arr_airport": "BRI"
+},
+{
+"dep_utc": "2026-12-22T08:40:00+00:00",
+"arr_utc": "2026-12-22T13:55:00+00:00",
+"orig": "LGW",
+"dest": "BDS",
+"dep_local": "Tue 08:40",
+"arr_local": "Tue 14:55",
+"minutes": 315,
+"via": [
+"ZRH"
+],
+"layovers": [
+"1 hour 30 minutes"
+],
+"flights": [
+"OAW431",
+"SWR1722"
+],
+"airlines": [
+"Helvetic",
+"Swiss"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 10:56:50.578000+00:00",
+"arr_airport": "BDS"
+}
+],
+"puglia|MEL": [],
+"amalfi|LON": [
+{
+"dep_utc": "2026-12-21T16:35:00+00:00",
+"arr_utc": "2026-12-21T19:05:00+00:00",
+"orig": "LGW",
+"dest": "FCO",
+"dep_local": "Mon 16:35",
+"arr_local": "Mon 20:05",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8329"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-21 00:49:56.363000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-21T18:20:00+00:00",
+"arr_utc": "2026-12-21T20:55:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Mon 18:20",
+"arr_local": "Mon 21:55",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW562"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 31,
+"fetched": "2026-12-21 00:50:37.705000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-22T19:00:00+00:00",
+"arr_utc": "2026-12-22T21:35:00+00:00",
+"orig": "LGW",
+"dest": "NAP",
+"dep_local": "Tue 19:00",
+"arr_local": "Tue 22:35",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8287"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 12,
+"fetched": "2026-12-22 11:00:09.728000+00:00",
+"arr_airport": "NAP"
+},
+{
+"dep_utc": "2026-12-23T09:10:00+00:00",
+"arr_utc": "2026-12-23T11:45:00+00:00",
+"orig": "LTN",
+"dest": "FCO",
+"dep_local": "Wed 09:10",
+"arr_local": "Wed 12:45",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"WMT6002"
+],
+"airlines": [
+"Wizz Air Malta"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 10:12:46.117000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T10:15:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "STN",
+"dest": "NAP",
+"dep_local": "Wed 10:15",
+"arr_local": "Wed 13:55",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR1474"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 7,
+"fetched": "2026-12-22 11:00:09.909000+00:00",
+"arr_airport": "NAP"
+},
+{
+"dep_utc": "2026-12-21T09:15:00+00:00",
+"arr_utc": "2026-12-21T11:55:00+00:00",
+"orig": "LTN",
+"dest": "NAP",
+"dep_local": "Mon 09:15",
+"arr_local": "Mon 12:55",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5455"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 4,
+"fetched": "2026-12-22 11:00:16.709000+00:00",
+"arr_airport": "NAP"
+},
+{
+"dep_utc": "2026-12-22T08:00:00+00:00",
+"arr_utc": "2026-12-22T10:50:00+00:00",
+"orig": "LHR",
+"dest": "NAP",
+"dep_local": "Tue 08:00",
+"arr_local": "Tue 11:50",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW534"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 12,
+"fetched": "2026-12-22 11:00:11.458000+00:00",
+"arr_airport": "NAP"
+},
+{
+"dep_utc": "2026-12-23T06:35:00+00:00",
+"arr_utc": "2026-12-23T12:45:00+00:00",
+"orig": "STN",
+"dest": "FCO",
+"dep_local": "Wed 06:35",
+"arr_local": "Wed 13:45",
+"minutes": 370,
+"via": [
+"VIE"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"RYR730",
+"LDA7191"
+],
+"airlines": [
+"Lauda Europe",
+"Ryanair"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 10:13:26.531000+00:00",
+"arr_airport": "FCO"
+}
+],
+"amalfi|MEL": [
+{
+"dep_utc": "2026-12-22T11:30:00+00:00",
+"arr_utc": "2026-12-23T10:15:00+00:00",
+"orig": "MEL",
+"dest": "NAP",
+"dep_local": "Tue 22:30",
+"arr_local": "Wed 11:15",
+"minutes": 1365,
+"via": [
+"DXB"
+],
+"layovers": [
+"2 hours 10 minutes"
+],
+"flights": [
+"UAE407",
+"FDB1681"
+],
+"airlines": [
+"Emirates",
+"FlyDubai"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 11:00:16.436000+00:00",
+"arr_airport": "NAP"
+},
+{
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-21 00:51:59.534000+00:00",
+"arr_airport": "FCO"
+}
+],
+"tuscany|LON": [
+{
+"dep_utc": "2026-12-23T08:45:00+00:00",
+"arr_utc": "2026-12-23T10:50:00+00:00",
+"orig": "STN",
+"dest": "PSA",
+"dep_local": "Wed 08:45",
+"arr_local": "Wed 11:50",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR588"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 11:01:08.665000+00:00",
+"arr_airport": "PSA"
+},
+{
+"dep_utc": "2026-12-22T19:55:00+00:00",
+"arr_utc": "2026-12-22T22:05:00+00:00",
+"orig": "LGW",
+"dest": "FLR",
+"dep_local": "Tue 19:55",
+"arr_local": "Tue 23:05",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG6033"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0,
+"n_itins": 9,
+"fetched": "2026-12-22 10:58:46.209000+00:00",
+"arr_airport": "FLR"
+},
+{
+"dep_utc": "2026-12-21T15:20:00+00:00",
+"arr_utc": "2026-12-21T17:30:00+00:00",
+"orig": "LGW",
+"dest": "PSA",
+"dep_local": "Mon 15:20",
+"arr_local": "Mon 18:30",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8317"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 11:01:10.014000+00:00",
+"arr_airport": "PSA"
+},
+{
+"dep_utc": "2026-12-23T07:55:00+00:00",
+"arr_utc": "2026-12-23T10:10:00+00:00",
+"orig": "LHR",
+"dest": "FLR",
+"dep_local": "Wed 07:55",
+"arr_local": "Wed 11:10",
+"minutes": 135,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW520"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 16,
+"fetched": "2026-12-22 10:58:46.524000+00:00",
+"arr_airport": "FLR"
+},
+{
+"dep_utc": "2026-12-21T16:35:00+00:00",
+"arr_utc": "2026-12-21T19:05:00+00:00",
+"orig": "LGW",
+"dest": "FCO",
+"dep_local": "Mon 16:35",
+"arr_local": "Mon 20:05",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8329"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-21 00:49:56.363000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-21T18:20:00+00:00",
+"arr_utc": "2026-12-21T20:55:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Mon 18:20",
+"arr_local": "Mon 21:55",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW562"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 31,
+"fetched": "2026-12-21 00:50:37.705000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T09:10:00+00:00",
+"arr_utc": "2026-12-23T11:45:00+00:00",
+"orig": "LTN",
+"dest": "FCO",
+"dep_local": "Wed 09:10",
+"arr_local": "Wed 12:45",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"WMT6002"
+],
+"airlines": [
+"Wizz Air Malta"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 10:12:46.117000+00:00",
+"arr_airport": "FCO"
+},
+{
+"dep_utc": "2026-12-23T06:35:00+00:00",
+"arr_utc": "2026-12-23T12:45:00+00:00",
+"orig": "STN",
+"dest": "FCO",
+"dep_local": "Wed 06:35",
+"arr_local": "Wed 13:45",
+"minutes": 370,
+"via": [
+"VIE"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"RYR730",
+"LDA7191"
+],
+"airlines": [
+"Lauda Europe",
+"Ryanair"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 10:13:26.531000+00:00",
+"arr_airport": "FCO"
+}
+],
+"tuscany|MEL": [
+{
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-21 00:51:59.534000+00:00",
+"arr_airport": "FCO"
+}
+],
+"sardinia|LON": [
+{
+"dep_utc": "2026-12-22T16:55:00+00:00",
+"arr_utc": "2026-12-22T19:35:00+00:00",
+"orig": "STN",
+"dest": "CAG",
+"dep_local": "Tue 16:55",
+"arr_local": "Tue 20:35",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR2687"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 10:57:29.804000+00:00",
+"arr_airport": "CAG"
+},
+{
+"dep_utc": "2026-12-23T07:30:00+00:00",
+"arr_utc": "2026-12-23T11:35:00+00:00",
+"orig": "LHR",
+"dest": "CAG",
+"dep_local": "Wed 07:30",
+"arr_local": "Wed 12:35",
+"minutes": 245,
+"via": [
+"BCN"
+],
+"layovers": [
+"25 minutes"
+],
+"flights": [
+"BAW474",
+"VLG6114"
+],
+"airlines": [
+"British Airways",
+"Vueling Airlines"
+],
+"stops": 1,
+"n_itins": 2,
+"fetched": "2026-12-22 10:57:29.668000+00:00",
+"arr_airport": "CAG"
+}
+],
+"sardinia|MEL": [],
+"split|LON": [
+{
+"dep_utc": "2026-12-19T16:50:00+00:00",
+"arr_utc": "2026-12-19T19:20:00+00:00",
+"orig": "LHR",
+"dest": "SPU",
+"dep_local": "Sat 16:50",
+"arr_local": "Sat 20:20",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN491"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 11:01:50.534000+00:00",
+"arr_airport": "SPU"
+}
+],
+"split|MEL": [],
+"dubrovnik|LON": [
+{
+"dep_utc": "2026-12-20T15:00:00+00:00",
+"arr_utc": "2026-12-20T17:40:00+00:00",
+"orig": "STN",
+"dest": "DBV",
+"dep_local": "Sun 15:00",
+"arr_local": "Sun 18:40",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5967"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 2,
+"fetched": "2026-12-22 10:57:46.662000+00:00",
+"arr_airport": "DBV"
+},
+{
+"dep_utc": "2026-12-22T15:30:00+00:00",
+"arr_utc": "2026-12-22T20:15:00+00:00",
+"orig": "LHR",
+"dest": "DBV",
+"dep_local": "Tue 15:30",
+"arr_local": "Tue 21:15",
+"minutes": 285,
+"via": [
+"FRA"
+],
+"layovers": [
+"1 hour 20 minutes"
+],
+"flights": [
+"LHX909",
+"CTN419"
+],
+"airlines": [
+"City Airlines",
+"Croatia Airlines"
+],
+"stops": 1,
+"n_itins": 4,
+"fetched": "2026-12-22 10:57:46.388000+00:00",
+"arr_airport": "DBV"
+}
+],
+"dubrovnik|MEL": [],
+"montenegro|LON": [
+{
+"dep_utc": "2026-12-20T15:00:00+00:00",
+"arr_utc": "2026-12-20T17:40:00+00:00",
+"orig": "STN",
+"dest": "DBV",
+"dep_local": "Sun 15:00",
+"arr_local": "Sun 18:40",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5967"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 2,
+"fetched": "2026-12-22 10:57:46.662000+00:00",
+"arr_airport": "DBV"
+},
+{
+"dep_utc": "2026-12-22T13:35:00+00:00",
+"arr_utc": "2026-12-22T16:20:00+00:00",
+"orig": "STN",
+"dest": "TGD",
+"dep_local": "Tue 13:35",
+"arr_local": "Tue 17:20",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"RUK1367"
+],
+"airlines": [
+"Ryanair UK"
+],
+"stops": 0,
+"n_itins": 3,
+"fetched": "2026-12-22 11:02:31.455000+00:00",
+"arr_airport": "TGD"
+},
+{
+"dep_utc": "2026-12-23T06:55:00+00:00",
+"arr_utc": "2026-12-23T09:50:00+00:00",
+"orig": "LGW",
+"dest": "TGD",
+"dep_local": "Wed 06:55",
+"arr_local": "Wed 10:50",
+"minutes": 175,
+"via": [],
+"layovers": [],
+"flights": [
+"WUK5799"
+],
+"airlines": [
+"Wizz Air UK"
+],
+"stops": 0,
+"n_itins": 3,
+"fetched": "2026-12-22 11:02:32.108000+00:00",
+"arr_airport": "TGD"
+},
+{
+"dep_utc": "2026-12-22T15:30:00+00:00",
+"arr_utc": "2026-12-22T20:15:00+00:00",
+"orig": "LHR",
+"dest": "DBV",
+"dep_local": "Tue 15:30",
+"arr_local": "Tue 21:15",
+"minutes": 285,
+"via": [
+"FRA"
+],
+"layovers": [
+"1 hour 20 minutes"
+],
+"flights": [
+"LHX909",
+"CTN419"
+],
+"airlines": [
+"City Airlines",
+"Croatia Airlines"
+],
+"stops": 1,
+"n_itins": 4,
+"fetched": "2026-12-22 10:57:46.388000+00:00",
+"arr_airport": "DBV"
+}
+],
+"montenegro|MEL": [],
+"albania|LON": [
+{
+"dep_utc": "2026-12-24T03:07:00+00:00",
+"arr_utc": "2026-12-24T05:31:00+00:00",
+"orig": "STN",
+"dest": "TIA",
+"dep_local": "Thu 03:07",
+"arr_local": "Thu 06:31",
+"minutes": 144,
+"via": [],
+"layovers": [],
+"flights": [
+"M-ABTE"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0,
+"n_itins": 12,
+"fetched": "2026-12-22 11:02:49.091000+00:00",
+"arr_airport": "TIA"
+},
+{
+"dep_utc": "2026-12-20T07:20:00+00:00",
+"arr_utc": "2026-12-20T10:20:00+00:00",
+"orig": "LHR",
+"dest": "TIA",
+"dep_local": "Sun 07:20",
+"arr_local": "Sun 11:20",
+"minutes": 180,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW380"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 5,
+"fetched": "2026-12-22 11:02:49.406000+00:00",
+"arr_airport": "TIA"
+},
+{
+"dep_utc": "2026-12-22T05:00:00+00:00",
+"arr_utc": "2026-12-22T08:00:00+00:00",
+"orig": "LGW",
+"dest": "TIA",
+"dep_local": "Tue 05:00",
+"arr_local": "Tue 09:00",
+"minutes": 180,
+"via": [],
+"layovers": [],
+"flights": [
+"WUK5703"
+],
+"airlines": [
+"Wizz Air UK"
+],
+"stops": 0,
+"n_itins": 5,
+"fetched": "2026-12-22 11:02:49.141000+00:00",
+"arr_airport": "TIA"
+},
+{
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T17:30:00+00:00",
+"orig": "LTN",
+"dest": "TIA",
+"dep_local": "Sun 14:30",
+"arr_local": "Sun 18:30",
+"minutes": 180,
+"via": [],
+"layovers": [],
+"flights": [
+"WUK5006"
+],
+"airlines": [
+"Wizz Air UK"
+],
+"stops": 0,
+"n_itins": 12,
+"fetched": "2026-12-22 11:02:49.609000+00:00",
+"arr_airport": "TIA"
+}
+],
+"albania|MEL": [
+{
+"dep_utc": "2026-12-22T11:30:00+00:00",
+"arr_utc": "2026-12-23T10:25:00+00:00",
+"orig": "MEL",
+"dest": "TIA",
+"dep_local": "Tue 22:30",
+"arr_local": "Wed 11:25",
+"minutes": 1375,
+"via": [
+"DXB"
+],
+"layovers": [
+"2 hours 40 minutes"
+],
+"flights": [
+"UAE407",
+"FDB745"
+],
+"airlines": [
+"Emirates",
+"FlyDubai"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 11:02:48.885000+00:00",
+"arr_airport": "TIA"
+}
+],
+"kefalonia|LON": [],
+"kefalonia|MEL": [],
+"mani|LON": [
+{
+"dep_utc": "2026-12-19T04:44:00+00:00",
+"arr_utc": "2026-12-19T07:37:00+00:00",
+"orig": "LTN",
+"dest": "ATH",
+"dep_local": "Sat 04:44",
+"arr_local": "Sat 09:37",
+"minutes": 173,
+"via": [],
+"layovers": [],
+"flights": [
+"AMQ14C"
+],
+"airlines": [
+"AMC Aviation \"Lifeline\""
+],
+"stops": 0,
+"n_itins": 4,
+"fetched": "2026-12-21 00:27:03.243000+00:00",
+"arr_airport": "ATH"
+},
+{
+"dep_utc": "2026-12-17T02:33:00+00:00",
+"arr_utc": "2026-12-17T05:53:00+00:00",
+"orig": "LGW",
+"dest": "ATH",
+"dep_local": "Thu 02:33",
+"arr_local": "Thu 07:53",
+"minutes": 200,
+"via": [],
+"layovers": [],
+"flights": [
+"KLJ7356"
+],
+"airlines": [
+"KlasJet"
+],
+"stops": 0,
+"n_itins": 14,
+"fetched": "2026-12-21 00:20:46.986000+00:00",
+"arr_airport": "ATH"
+},
+{
+"dep_utc": "2026-12-20T18:25:00+00:00",
+"arr_utc": "2026-12-20T21:59:00+00:00",
+"orig": "STN",
+"dest": "ATH",
+"dep_local": "Sun 18:25",
+"arr_local": "Sun 23:59",
+"minutes": 214,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR15"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 7,
+"fetched": "2026-12-21 00:31:06.926000+00:00",
+"arr_airport": "ATH"
+},
+{
+"dep_utc": "2026-12-21T22:15:00+00:00",
+"arr_utc": "2026-12-22T01:50:00+00:00",
+"orig": "LHR",
+"dest": "ATH",
+"dep_local": "Mon 22:15",
+"arr_local": "Tue 03:50",
+"minutes": 215,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE609"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0,
+"n_itins": 29,
+"fetched": "2026-12-21 00:23:54.046000+00:00",
+"arr_airport": "ATH"
+}
+],
+"mani|MEL": [
+{
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1,
+"n_itins": 2,
+"fetched": "2026-12-21 00:28:00.137000+00:00",
+"arr_airport": "ATH"
+}
+],
+"seville|LON": [
+{
+"dep_utc": "2026-12-22T00:10:00+00:00",
+"arr_utc": "2026-12-22T02:09:00+00:00",
+"orig": "STN",
+"dest": "AGP",
+"dep_local": "Tue 00:10",
+"arr_local": "Tue 03:09",
+"minutes": 119,
+"via": [],
+"layovers": [],
+"flights": [
+"M-ACOR"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0,
+"n_itins": 16,
+"fetched": "2026-12-22 10:56:27.285000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-20T16:21:00+00:00",
+"arr_utc": "2026-12-20T18:23:00+00:00",
+"orig": "LTN",
+"dest": "AGP",
+"dep_local": "Sun 16:21",
+"arr_local": "Sun 19:23",
+"minutes": 122,
+"via": [],
+"layovers": [],
+"flights": [
+"AMQ14C"
+],
+"airlines": [
+"AMC Aviation \"Lifeline\""
+],
+"stops": 0,
+"n_itins": 13,
+"fetched": "2026-12-22 10:56:33.636000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-20T15:15:00+00:00",
+"arr_utc": "2026-12-20T17:55:00+00:00",
+"orig": "LHR",
+"dest": "SVQ",
+"dep_local": "Sun 15:15",
+"arr_local": "Sun 18:55",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG7504"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0,
+"n_itins": 20,
+"fetched": "2026-12-22 11:02:08.725000+00:00",
+"arr_airport": "SVQ"
+},
+{
+"dep_utc": "2026-12-23T09:00:00+00:00",
+"arr_utc": "2026-12-23T11:45:00+00:00",
+"orig": "LGW",
+"dest": "SVQ",
+"dep_local": "Wed 09:00",
+"arr_local": "Wed 12:45",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8005"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 13,
+"fetched": "2026-12-22 11:02:08.202000+00:00",
+"arr_airport": "SVQ"
+},
+{
+"dep_utc": "2026-12-22T19:40:00+00:00",
+"arr_utc": "2026-12-22T22:25:00+00:00",
+"orig": "LGW",
+"dest": "AGP",
+"dep_local": "Tue 19:40",
+"arr_local": "Tue 23:25",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG7681"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0,
+"n_itins": 24,
+"fetched": "2026-12-22 10:56:27.318000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-23T09:25:00+00:00",
+"arr_utc": "2026-12-23T12:10:00+00:00",
+"orig": "STN",
+"dest": "SVQ",
+"dep_local": "Wed 09:25",
+"arr_local": "Wed 13:10",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5374"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 7,
+"fetched": "2026-12-22 11:02:14.834000+00:00",
+"arr_airport": "SVQ"
+},
+{
+"dep_utc": "2026-12-22T08:50:00+00:00",
+"arr_utc": "2026-12-22T11:35:00+00:00",
+"orig": "LTN",
+"dest": "SVQ",
+"dep_local": "Tue 08:50",
+"arr_local": "Tue 12:35",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5620"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 11:02:14.134000+00:00",
+"arr_airport": "SVQ"
+},
+{
+"dep_utc": "2026-12-23T07:30:00+00:00",
+"arr_utc": "2026-12-23T10:25:00+00:00",
+"orig": "LHR",
+"dest": "AGP",
+"dep_local": "Wed 07:30",
+"arr_local": "Wed 11:25",
+"minutes": 175,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 23,
+"fetched": "2026-12-22 10:56:27.751000+00:00",
+"arr_airport": "AGP"
+}
+],
+"seville|MEL": [],
+"ronda|LON": [
+{
+"dep_utc": "2026-12-22T00:10:00+00:00",
+"arr_utc": "2026-12-22T02:09:00+00:00",
+"orig": "STN",
+"dest": "AGP",
+"dep_local": "Tue 00:10",
+"arr_local": "Tue 03:09",
+"minutes": 119,
+"via": [],
+"layovers": [],
+"flights": [
+"M-ACOR"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0,
+"n_itins": 16,
+"fetched": "2026-12-22 10:56:27.285000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-20T16:21:00+00:00",
+"arr_utc": "2026-12-20T18:23:00+00:00",
+"orig": "LTN",
+"dest": "AGP",
+"dep_local": "Sun 16:21",
+"arr_local": "Sun 19:23",
+"minutes": 122,
+"via": [],
+"layovers": [],
+"flights": [
+"AMQ14C"
+],
+"airlines": [
+"AMC Aviation \"Lifeline\""
+],
+"stops": 0,
+"n_itins": 13,
+"fetched": "2026-12-22 10:56:33.636000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-22T19:40:00+00:00",
+"arr_utc": "2026-12-22T22:25:00+00:00",
+"orig": "LGW",
+"dest": "AGP",
+"dep_local": "Tue 19:40",
+"arr_local": "Tue 23:25",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG7681"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0,
+"n_itins": 24,
+"fetched": "2026-12-22 10:56:27.318000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-23T07:30:00+00:00",
+"arr_utc": "2026-12-23T10:25:00+00:00",
+"orig": "LHR",
+"dest": "AGP",
+"dep_local": "Wed 07:30",
+"arr_local": "Wed 11:25",
+"minutes": 175,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 23,
+"fetched": "2026-12-22 10:56:27.751000+00:00",
+"arr_airport": "AGP"
+}
+],
+"ronda|MEL": [],
+"granada|LON": [
+{
+"dep_utc": "2026-12-22T00:10:00+00:00",
+"arr_utc": "2026-12-22T02:09:00+00:00",
+"orig": "STN",
+"dest": "AGP",
+"dep_local": "Tue 00:10",
+"arr_local": "Tue 03:09",
+"minutes": 119,
+"via": [],
+"layovers": [],
+"flights": [
+"M-ACOR"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0,
+"n_itins": 16,
+"fetched": "2026-12-22 10:56:27.285000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-20T16:21:00+00:00",
+"arr_utc": "2026-12-20T18:23:00+00:00",
+"orig": "LTN",
+"dest": "AGP",
+"dep_local": "Sun 16:21",
+"arr_local": "Sun 19:23",
+"minutes": 122,
+"via": [],
+"layovers": [],
+"flights": [
+"AMQ14C"
+],
+"airlines": [
+"AMC Aviation \"Lifeline\""
+],
+"stops": 0,
+"n_itins": 13,
+"fetched": "2026-12-22 10:56:33.636000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-22T19:40:00+00:00",
+"arr_utc": "2026-12-22T22:25:00+00:00",
+"orig": "LGW",
+"dest": "AGP",
+"dep_local": "Tue 19:40",
+"arr_local": "Tue 23:25",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG7681"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0,
+"n_itins": 24,
+"fetched": "2026-12-22 10:56:27.318000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-22T14:50:00+00:00",
+"arr_utc": "2026-12-22T17:35:00+00:00",
+"orig": "LTN",
+"dest": "GRX",
+"dep_local": "Tue 14:50",
+"arr_local": "Tue 18:35",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"WUK5359"
+],
+"airlines": [
+"Wizz Air UK"
+],
+"stops": 0,
+"n_itins": 3,
+"fetched": "2026-12-22 10:59:03.432000+00:00",
+"arr_airport": "GRX"
+},
+{
+"dep_utc": "2026-12-23T07:30:00+00:00",
+"arr_utc": "2026-12-23T10:25:00+00:00",
+"orig": "LHR",
+"dest": "AGP",
+"dep_local": "Wed 07:30",
+"arr_local": "Wed 11:25",
+"minutes": 175,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 23,
+"fetched": "2026-12-22 10:56:27.751000+00:00",
+"arr_airport": "AGP"
+},
+{
+"dep_utc": "2026-12-22T15:45:00+00:00",
+"arr_utc": "2026-12-22T20:10:00+00:00",
+"orig": "LHR",
+"dest": "GRX",
+"dep_local": "Tue 15:45",
+"arr_local": "Tue 21:10",
+"minutes": 265,
+"via": [
+"MAD"
+],
+"layovers": [
+"35 minutes"
+],
+"flights": [
+"IBE718",
+"ANE1025"
+],
+"airlines": [
+"Air Nostrum",
+"Iberia"
+],
+"stops": 1,
+"n_itins": 12,
+"fetched": "2026-12-22 10:59:02.685000+00:00",
+"arr_airport": "GRX"
+}
+],
+"granada|MEL": [],
+"valencia|LON": [
+{
+"dep_utc": "2026-12-22T00:41:00+00:00",
+"arr_utc": "2026-12-22T02:48:00+00:00",
+"orig": "LTN",
+"dest": "VLC",
+"dep_local": "Tue 00:41",
+"arr_local": "Tue 03:48",
+"minutes": 127,
+"via": [],
+"layovers": [],
+"flights": [
+"AMQ12N"
+],
+"airlines": [
+"AMC Aviation \"Lifeline\""
+],
+"stops": 0,
+"n_itins": 4,
+"fetched": "2026-12-22 11:03:43.559000+00:00",
+"arr_airport": "VLC"
+},
+{
+"dep_utc": "2026-12-23T06:00:00+00:00",
+"arr_utc": "2026-12-23T08:20:00+00:00",
+"orig": "LGW",
+"dest": "VLC",
+"dep_local": "Wed 06:00",
+"arr_local": "Wed 09:20",
+"minutes": 140,
+"via": [],
+"layovers": [],
+"flights": [
+"WUK5737"
+],
+"airlines": [
+"Wizz Air UK"
+],
+"stops": 0,
+"n_itins": 15,
+"fetched": "2026-12-22 11:03:43.955000+00:00",
+"arr_airport": "VLC"
+},
+{
+"dep_utc": "2026-12-22T20:40:00+00:00",
+"arr_utc": "2026-12-22T23:05:00+00:00",
+"orig": "STN",
+"dest": "VLC",
+"dep_local": "Tue 20:40",
+"arr_local": "Wed 00:05",
+"minutes": 145,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR1736"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 10,
+"fetched": "2026-12-22 11:03:43.930000+00:00",
+"arr_airport": "VLC"
+},
+{
+"dep_utc": "2026-12-22T15:15:00+00:00",
+"arr_utc": "2026-12-22T17:45:00+00:00",
+"orig": "LHR",
+"dest": "VLC",
+"dep_local": "Tue 15:15",
+"arr_local": "Tue 18:45",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW410"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 22,
+"fetched": "2026-12-22 11:03:43.406000+00:00",
+"arr_airport": "VLC"
+}
+],
+"valencia|MEL": [],
+"mallorca|LON": [
+{
+"dep_utc": "2026-12-22T13:05:00+00:00",
+"arr_utc": "2026-12-22T15:03:00+00:00",
+"orig": "LGW",
+"dest": "PMI",
+"dep_local": "Tue 13:05",
+"arr_local": "Tue 16:03",
+"minutes": 118,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY9003"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 13,
+"fetched": "2026-12-22 11:00:51.393000+00:00",
+"arr_airport": "PMI"
+},
+{
+"dep_utc": "2026-12-22T20:35:00+00:00",
+"arr_utc": "2026-12-22T22:59:00+00:00",
+"orig": "STN",
+"dest": "PMI",
+"dep_local": "Tue 20:35",
+"arr_local": "Tue 23:59",
+"minutes": 144,
+"via": [],
+"layovers": [],
+"flights": [
+"LDA29"
+],
+"airlines": [
+"Lauda Europe"
+],
+"stops": 0,
+"n_itins": 9,
+"fetched": "2026-12-22 11:00:51.658000+00:00",
+"arr_airport": "PMI"
+},
+{
+"dep_utc": "2026-12-23T07:15:00+00:00",
+"arr_utc": "2026-12-23T09:45:00+00:00",
+"orig": "LTN",
+"dest": "PMI",
+"dep_local": "Wed 07:15",
+"arr_local": "Wed 10:45",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY2321"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 3,
+"fetched": "2026-12-22 11:00:51.439000+00:00",
+"arr_airport": "PMI"
+},
+{
+"dep_utc": "2026-12-23T07:30:00+00:00",
+"arr_utc": "2026-12-23T11:10:00+00:00",
+"orig": "LHR",
+"dest": "PMI",
+"dep_local": "Wed 07:30",
+"arr_local": "Wed 12:10",
+"minutes": 220,
+"via": [
+"BCN"
+],
+"layovers": [
+"40 minutes"
+],
+"flights": [
+"BAW474",
+"VLG3922"
+],
+"airlines": [
+"British Airways",
+"Vueling Airlines"
+],
+"stops": 1,
+"n_itins": 46,
+"fetched": "2026-12-22 11:00:46.207000+00:00",
+"arr_airport": "PMI"
+}
+],
+"mallorca|MEL": [],
+"algarve|LON": [
+{
+"dep_utc": "2026-12-18T20:21:00+00:00",
+"arr_utc": "2026-12-18T22:34:00+00:00",
+"orig": "LGW",
+"dest": "LIS",
+"dep_local": "Fri 20:21",
+"arr_local": "Fri 22:34",
+"minutes": 133,
+"via": [],
+"layovers": [],
+"flights": [
+"MMZ654P"
+],
+"airlines": [
+"Euroatlantic Airways"
+],
+"stops": 0,
+"n_itins": 20,
+"fetched": "2026-12-21 00:50:07.496000+00:00",
+"arr_airport": "LIS"
+},
+{
+"dep_utc": "2026-12-19T12:52:00+00:00",
+"arr_utc": "2026-12-19T15:32:00+00:00",
+"orig": "STN",
+"dest": "FAO",
+"dep_local": "Sat 12:52",
+"arr_local": "Sat 15:32",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"AAN121"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0,
+"n_itins": 12,
+"fetched": "2026-12-22 10:58:23.425000+00:00",
+"arr_airport": "FAO"
+},
+{
+"dep_utc": "2026-12-20T12:25:00+00:00",
+"arr_utc": "2026-12-20T15:10:00+00:00",
+"orig": "LHR",
+"dest": "LIS",
+"dep_local": "Sun 12:25",
+"arr_local": "Sun 15:10",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"TAP1367"
+],
+"airlines": [
+"TAP Air Portugal"
+],
+"stops": 0,
+"n_itins": 36,
+"fetched": "2026-12-21 00:50:45.878000+00:00",
+"arr_airport": "LIS"
+},
+{
+"dep_utc": "2026-12-19T13:40:00+00:00",
+"arr_utc": "2026-12-19T16:30:00+00:00",
+"orig": "LHR",
+"dest": "FAO",
+"dep_local": "Sat 13:40",
+"arr_local": "Sat 16:30",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"TAP1359"
+],
+"airlines": [
+"TAP Air Portugal"
+],
+"stops": 0,
+"n_itins": 5,
+"fetched": "2026-12-22 10:58:18.685000+00:00",
+"arr_airport": "FAO"
+},
+{
+"dep_utc": "2026-12-18T11:40:00+00:00",
+"arr_utc": "2026-12-18T14:30:00+00:00",
+"orig": "LGW",
+"dest": "FAO",
+"dep_local": "Fri 11:40",
+"arr_local": "Fri 14:30",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8531"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 17,
+"fetched": "2026-12-22 10:58:18.498000+00:00",
+"arr_airport": "FAO"
+},
+{
+"dep_utc": "2026-12-23T06:50:00+00:00",
+"arr_utc": "2026-12-23T09:40:00+00:00",
+"orig": "STN",
+"dest": "LIS",
+"dep_local": "Wed 06:50",
+"arr_local": "Wed 09:40",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR715"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 11,
+"fetched": "2026-12-22 10:59:36.350000+00:00",
+"arr_airport": "LIS"
+},
+{
+"dep_utc": "2026-12-22T16:35:00+00:00",
+"arr_utc": "2026-12-22T19:25:00+00:00",
+"orig": "LTN",
+"dest": "FAO",
+"dep_local": "Tue 16:35",
+"arr_local": "Tue 19:25",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5767"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 10:58:23.330000+00:00",
+"arr_airport": "FAO"
+},
+{
+"dep_utc": "2026-12-22T15:35:00+00:00",
+"arr_utc": "2026-12-22T18:25:00+00:00",
+"orig": "LTN",
+"dest": "LIS",
+"dep_local": "Tue 15:35",
+"arr_local": "Tue 18:25",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY2461"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 10:59:36.433000+00:00",
+"arr_airport": "LIS"
+}
+],
+"algarve|MEL": [],
+"alentejo|LON": [
+{
+"dep_utc": "2026-12-18T20:21:00+00:00",
+"arr_utc": "2026-12-18T22:34:00+00:00",
+"orig": "LGW",
+"dest": "LIS",
+"dep_local": "Fri 20:21",
+"arr_local": "Fri 22:34",
+"minutes": 133,
+"via": [],
+"layovers": [],
+"flights": [
+"MMZ654P"
+],
+"airlines": [
+"Euroatlantic Airways"
+],
+"stops": 0,
+"n_itins": 20,
+"fetched": "2026-12-21 00:50:07.496000+00:00",
+"arr_airport": "LIS"
+},
+{
+"dep_utc": "2026-12-20T12:25:00+00:00",
+"arr_utc": "2026-12-20T15:10:00+00:00",
+"orig": "LHR",
+"dest": "LIS",
+"dep_local": "Sun 12:25",
+"arr_local": "Sun 15:10",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"TAP1367"
+],
+"airlines": [
+"TAP Air Portugal"
+],
+"stops": 0,
+"n_itins": 36,
+"fetched": "2026-12-21 00:50:45.878000+00:00",
+"arr_airport": "LIS"
+},
+{
+"dep_utc": "2026-12-23T06:50:00+00:00",
+"arr_utc": "2026-12-23T09:40:00+00:00",
+"orig": "STN",
+"dest": "LIS",
+"dep_local": "Wed 06:50",
+"arr_local": "Wed 09:40",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR715"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0,
+"n_itins": 11,
+"fetched": "2026-12-22 10:59:36.350000+00:00",
+"arr_airport": "LIS"
+},
+{
+"dep_utc": "2026-12-22T15:35:00+00:00",
+"arr_utc": "2026-12-22T18:25:00+00:00",
+"orig": "LTN",
+"dest": "LIS",
+"dep_local": "Tue 15:35",
+"arr_local": "Tue 18:25",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY2461"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 10:59:36.433000+00:00",
+"arr_airport": "LIS"
+}
+],
+"alentejo|MEL": [],
+"provence|LON": [
+{
+"dep_utc": "2026-12-20T12:44:00+00:00",
+"arr_utc": "2026-12-20T14:18:00+00:00",
+"orig": "STN",
+"dest": "MRS",
+"dep_local": "Sun 12:44",
+"arr_local": "Sun 15:18",
+"minutes": 94,
+"via": [],
+"layovers": [],
+"flights": [
+"CS-LTU"
+],
+"airlines": [
+"NetJets Europe \"Fraction\""
+],
+"stops": 0,
+"n_itins": 9,
+"fetched": "2026-12-22 10:59:52.472000+00:00",
+"arr_airport": "MRS"
+},
+{
+"dep_utc": "2026-12-20T11:10:00+00:00",
+"arr_utc": "2026-12-20T12:51:00+00:00",
+"orig": "LTN",
+"dest": "NCE",
+"dep_local": "Sun 11:10",
+"arr_local": "Sun 13:51",
+"minutes": 101,
+"via": [],
+"layovers": [],
+"flights": [
+"LUA372A"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0,
+"n_itins": 7,
+"fetched": "2026-12-22 11:00:33.901000+00:00",
+"arr_airport": "NCE"
+},
+{
+"dep_utc": "2026-12-22T15:00:00+00:00",
+"arr_utc": "2026-12-22T16:44:00+00:00",
+"orig": "LTN",
+"dest": "MRS",
+"dep_local": "Tue 15:00",
+"arr_local": "Tue 17:44",
+"minutes": 104,
+"via": [],
+"layovers": [],
+"flights": [
+"NJU696C"
+],
+"airlines": [
+"NetJets UK \"Artisan\""
+],
+"stops": 0,
+"n_itins": 1,
+"fetched": "2026-12-22 10:59:52.595000+00:00",
+"arr_airport": "MRS"
+},
+{
+"dep_utc": "2026-12-23T07:55:00+00:00",
+"arr_utc": "2026-12-23T09:50:00+00:00",
+"orig": "LHR",
+"dest": "MRS",
+"dep_local": "Wed 07:55",
+"arr_local": "Wed 10:50",
+"minutes": 115,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW364"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 16,
+"fetched": "2026-12-22 10:59:53.157000+00:00",
+"arr_airport": "MRS"
+},
+{
+"dep_utc": "2026-12-21T18:30:00+00:00",
+"arr_utc": "2026-12-21T20:25:00+00:00",
+"orig": "LGW",
+"dest": "MRS",
+"dep_local": "Mon 18:30",
+"arr_local": "Mon 21:25",
+"minutes": 115,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8443"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-22 10:59:52.545000+00:00",
+"arr_airport": "MRS"
+},
+{
+"dep_utc": "2026-12-22T17:40:00+00:00",
+"arr_utc": "2026-12-22T19:40:00+00:00",
+"orig": "LGW",
+"dest": "NCE",
+"dep_local": "Tue 17:40",
+"arr_local": "Tue 20:40",
+"minutes": 120,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8421"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0,
+"n_itins": 11,
+"fetched": "2026-12-22 11:00:28.503000+00:00",
+"arr_airport": "NCE"
+},
+{
+"dep_utc": "2026-12-23T07:55:00+00:00",
+"arr_utc": "2026-12-23T10:00:00+00:00",
+"orig": "LHR",
+"dest": "NCE",
+"dep_local": "Wed 07:55",
+"arr_local": "Wed 11:00",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW340"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0,
+"n_itins": 23,
+"fetched": "2026-12-22 11:00:28.007000+00:00",
+"arr_airport": "NCE"
+}
+],
+"provence|MEL": [],
+"tunis|LON": [
+{
+"dep_utc": "2026-12-21T10:40:00+00:00",
+"arr_utc": "2026-12-21T13:30:00+00:00",
+"orig": "LGW",
+"dest": "TUN",
+"dep_local": "Mon 10:40",
+"arr_local": "Mon 14:30",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"TAR793"
+],
+"airlines": [
+"Tunisair"
+],
+"stops": 0,
+"n_itins": 4,
+"fetched": "2026-12-21 00:50:19.742000+00:00",
+"arr_airport": "TUN"
+},
+{
+"dep_utc": "2026-12-20T16:50:00+00:00",
+"arr_utc": "2026-12-20T19:50:00+00:00",
+"orig": "LHR",
+"dest": "TUN",
+"dep_local": "Sun 16:50",
+"arr_local": "Sun 20:50",
+"minutes": 180,
+"via": [],
+"layovers": [],
+"flights": [
+"TAR791"
+],
+"airlines": [
+"Tunisair"
+],
+"stops": 0,
+"n_itins": 6,
+"fetched": "2026-12-21 00:51:00.219000+00:00",
+"arr_airport": "TUN"
+}
+],
+"tunis|MEL": [],
+"setouchi|LON": [],
+"setouchi|MEL": [],
+"kyushu|LON": [
+{
+"dep_utc": "2026-12-22T18:50:00+00:00",
+"arr_utc": "2026-12-23T09:50:00+00:00",
+"orig": "LHR",
+"dest": "FUK",
+"dep_local": "Tue 18:50",
+"arr_local": "Wed 18:50",
+"minutes": 900,
+"via": [
+"ICN"
+],
+"layovers": [
+"1 hour"
+],
+"flights": [
+"KAL908",
+"JNA461"
+],
+"airlines": [
+"Jin Air",
+"Korean Air"
+],
+"stops": 1,
+"n_itins": 16,
+"fetched": "2026-12-22 11:11:07.658000+00:00",
+"arr_airport": "FUK"
+}
+],
+"kyushu|MEL": [
+{
+"dep_utc": "2026-12-22T21:40:00+00:00",
+"arr_utc": "2026-12-23T11:00:00+00:00",
+"orig": "MEL",
+"dest": "FUK",
+"dep_local": "Wed 08:40",
+"arr_local": "Wed 20:00",
+"minutes": 800,
+"via": [
+"HKG"
+],
+"layovers": [
+"1 hour 5 minutes"
+],
+"flights": [
+"CPA134",
+"HKE694"
+],
+"airlines": [
+"Cathay Pacific",
+"Hong Kong Express Airways"
+],
+"stops": 1,
+"n_itins": 2,
+"fetched": "2026-12-22 11:11:07.943000+00:00",
+"arr_airport": "FUK"
+}
+],
+"takayama|LON": [
+{
+"dep_utc": "2026-12-22T09:10:00+00:00",
+"arr_utc": "2026-12-23T00:05:00+00:00",
+"orig": "LHR",
+"dest": "NGO",
+"dep_local": "Tue 09:10",
+"arr_local": "Wed 09:05",
+"minutes": 895,
+"via": [
+"HND"
+],
+"layovers": [
+"30 minutes"
+],
+"flights": [
+"BAW7",
+"JAL201"
+],
+"airlines": [
+"British Airways",
+"Japan Airlines"
+],
+"stops": 1,
+"n_itins": 6,
+"fetched": "2026-12-22 11:11:25.404000+00:00",
+"arr_airport": "NGO"
+}
+],
+"takayama|MEL": [
+{
+"dep_utc": "2026-12-22T22:20:00+00:00",
+"arr_utc": "2026-12-23T10:50:00+00:00",
+"orig": "MEL",
+"dest": "NGO",
+"dep_local": "Wed 09:20",
+"arr_local": "Wed 19:50",
+"minutes": 750,
+"via": [
+"NRT"
+],
+"layovers": [
+"55 minutes"
+],
+"flights": [
+"QFA79",
+"JAL3087"
+],
+"airlines": [
+"Japan Airlines",
+"Qantas"
+],
+"stops": 1,
+"n_itins": 1,
+"fetched": "2026-12-22 11:11:25.396000+00:00",
+"arr_airport": "NGO"
+}
+]
+},
+"chained": {
+"paphos|MEL": [
+{
+"minutes": 1210,
+"orig": "MEL",
+"dest": "LCA",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T03:35:00+00:00",
+"arr_utc": "2026-12-21T07:40:00+00:00",
+"orig": "DXB",
+"dest": "LCA",
+"dep_local": "Mon 07:35",
+"arr_local": "Mon 09:40",
+"minutes": 245,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE109"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-LCA",
+"flights": [
+"UAE407",
+"UAE109"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1325,
+"orig": "MEL",
+"dest": "PFO",
+"hub": "AUH",
+"wait": 150,
+"legA": {
+"dep_utc": "2026-12-21T07:05:00+00:00",
+"arr_utc": "2026-12-21T21:10:00+00:00",
+"orig": "MEL",
+"dest": "AUH",
+"dep_local": "Mon 18:05",
+"arr_local": "Tue 01:10",
+"minutes": 845,
+"via": [],
+"layovers": [],
+"flights": [
+"ETD461"
+],
+"airlines": [
+"Etihad Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T23:40:00+00:00",
+"arr_utc": "2026-12-21T05:10:00+00:00",
+"orig": "AUH",
+"dest": "PFO",
+"dep_local": "Mon 03:40",
+"arr_local": "Mon 07:10",
+"minutes": 330,
+"via": [
+"TLV"
+],
+"layovers": [
+"30 minutes"
+],
+"flights": [
+"ETD595",
+"ELY5137"
+],
+"airlines": [
+"El Al",
+"Etihad Airways"
+],
+"stops": 1
+},
+"route": "MEL-AUH-TLV-PFO",
+"flights": [
+"ETD461",
+"ETD595",
+"ELY5137"
+],
+"airlines": [
+"El Al",
+"Etihad Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1450,
+"orig": "MEL",
+"dest": "LCA",
+"hub": "ATH",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:10:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "ATH",
+"dest": "LCA",
+"dep_local": "Mon 13:10",
+"arr_local": "Mon 14:50",
+"minutes": 100,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE904"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-LCA",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE904"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1555,
+"orig": "MEL",
+"dest": "PFO",
+"hub": "ATH",
+"wait": 230,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-19T13:00:00+00:00",
+"arr_utc": "2026-12-19T14:35:00+00:00",
+"orig": "ATH",
+"dest": "PFO",
+"dep_local": "Sat 15:00",
+"arr_local": "Sat 16:35",
+"minutes": 95,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR325"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-PFO",
+"flights": [
+"VOZ7",
+"QTR203",
+"RYR325"
+],
+"airlines": [
+"Qatar Airways",
+"Ryanair",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"ayianapa|MEL": [
+{
+"minutes": 1210,
+"orig": "MEL",
+"dest": "LCA",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T03:35:00+00:00",
+"arr_utc": "2026-12-21T07:40:00+00:00",
+"orig": "DXB",
+"dest": "LCA",
+"dep_local": "Mon 07:35",
+"arr_local": "Mon 09:40",
+"minutes": 245,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE109"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-LCA",
+"flights": [
+"UAE407",
+"UAE109"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1450,
+"orig": "MEL",
+"dest": "LCA",
+"hub": "ATH",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:10:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "ATH",
+"dest": "LCA",
+"dep_local": "Mon 13:10",
+"arr_local": "Mon 14:50",
+"minutes": 100,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE904"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-LCA",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE904"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"rhodes|MEL": [
+{
+"minutes": 1400,
+"orig": "MEL",
+"dest": "RHO",
+"hub": "ATH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:00:00+00:00",
+"arr_utc": "2026-12-21T12:00:00+00:00",
+"orig": "ATH",
+"dest": "RHO",
+"dep_local": "Mon 13:00",
+"arr_local": "Mon 14:00",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE204"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-RHO",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE204"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1400,
+"orig": "MEL",
+"dest": "RHO",
+"hub": "ATH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:00:00+00:00",
+"arr_utc": "2026-12-21T12:00:00+00:00",
+"orig": "ATH",
+"dest": "RHO",
+"dep_local": "Mon 13:00",
+"arr_local": "Mon 14:00",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE204"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-RHO",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE204"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"heraklion|MEL": [
+{
+"minutes": 1420,
+"orig": "MEL",
+"dest": "HER",
+"hub": "ATH",
+"wait": 135,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:25:00+00:00",
+"arr_utc": "2026-12-21T12:20:00+00:00",
+"orig": "ATH",
+"dest": "HER",
+"dep_local": "Mon 13:25",
+"arr_local": "Mon 14:20",
+"minutes": 55,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE314"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-HER",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE314"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1420,
+"orig": "MEL",
+"dest": "HER",
+"hub": "ATH",
+"wait": 135,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:25:00+00:00",
+"arr_utc": "2026-12-21T12:20:00+00:00",
+"orig": "ATH",
+"dest": "HER",
+"dep_local": "Mon 13:25",
+"arr_local": "Mon 14:20",
+"minutes": 55,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE314"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-HER",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE314"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"chania|MEL": [
+{
+"minutes": 1400,
+"orig": "MEL",
+"dest": "CHQ",
+"hub": "ATH",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:10:00+00:00",
+"arr_utc": "2026-12-21T12:00:00+00:00",
+"orig": "ATH",
+"dest": "CHQ",
+"dep_local": "Mon 13:10",
+"arr_local": "Mon 14:00",
+"minutes": 50,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE334"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-CHQ",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE334"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1400,
+"orig": "MEL",
+"dest": "CHQ",
+"hub": "ATH",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:10:00+00:00",
+"arr_utc": "2026-12-21T12:00:00+00:00",
+"orig": "ATH",
+"dest": "CHQ",
+"dep_local": "Mon 13:10",
+"arr_local": "Mon 14:00",
+"minutes": 50,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE334"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-CHQ",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE334"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"kos|MEL": [
+{
+"minutes": 1465,
+"orig": "MEL",
+"dest": "KGS",
+"hub": "IST",
+"wait": 126,
+"legA": {
+"dep_utc": "2026-12-21T05:20:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 16:20",
+"arr_local": "Tue 05:50",
+"minutes": 1290,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 15 minutes"
+],
+"flights": [
+"SIA228",
+"THY55"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T04:56:00+00:00",
+"arr_utc": "2026-12-20T05:45:00+00:00",
+"orig": "IST",
+"dest": "KGS",
+"dep_local": "Sun 07:56",
+"arr_local": "Sun 07:45",
+"minutes": 49,
+"via": [],
+"layovers": [],
+"flights": [
+"NJE356C"
+],
+"airlines": [
+"NetJets Europe \"Fraction\""
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-KGS",
+"flights": [
+"SIA228",
+"THY55",
+"NJE356C"
+],
+"airlines": [
+"NetJets Europe \"Fraction\"",
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1505,
+"orig": "MEL",
+"dest": "KGS",
+"hub": "ATH",
+"wait": 215,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T12:45:00+00:00",
+"arr_utc": "2026-12-20T13:45:00+00:00",
+"orig": "ATH",
+"dest": "KGS",
+"dep_local": "Sun 14:45",
+"arr_local": "Sun 15:45",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"SEH222"
+],
+"airlines": [
+"Sky Express"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-KGS",
+"flights": [
+"VOZ7",
+"QTR203",
+"SEH222"
+],
+"airlines": [
+"Qatar Airways",
+"Sky Express",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"santorini|MEL": [
+{
+"minutes": 1465,
+"orig": "MEL",
+"dest": "JTR",
+"hub": "ATH",
+"wait": 180,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T12:10:00+00:00",
+"arr_utc": "2026-12-21T13:05:00+00:00",
+"orig": "ATH",
+"dest": "JTR",
+"dep_local": "Mon 14:10",
+"arr_local": "Mon 15:05",
+"minutes": 55,
+"via": [],
+"layovers": [],
+"flights": [
+"OAL366"
+],
+"airlines": [
+"Olympic Air"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-JTR",
+"flights": [
+"VOZ7",
+"QTR203",
+"OAL366"
+],
+"airlines": [
+"Olympic Air",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1465,
+"orig": "MEL",
+"dest": "JTR",
+"hub": "ATH",
+"wait": 180,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T12:10:00+00:00",
+"arr_utc": "2026-12-21T13:05:00+00:00",
+"orig": "ATH",
+"dest": "JTR",
+"dep_local": "Mon 14:10",
+"arr_local": "Mon 15:05",
+"minutes": 55,
+"via": [],
+"layovers": [],
+"flights": [
+"OAL366"
+],
+"airlines": [
+"Olympic Air"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-JTR",
+"flights": [
+"VOZ7",
+"QTR203",
+"OAL366"
+],
+"airlines": [
+"Olympic Air",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"mykonos|MEL": [
+{
+"minutes": 1490,
+"orig": "MEL",
+"dest": "JMK",
+"hub": "ATH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T08:25:00+00:00",
+"arr_utc": "2026-12-21T06:40:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 19:25",
+"arr_local": "Mon 08:40",
+"minutes": 1335,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 30 minutes"
+],
+"flights": [
+"SIA208",
+"TGW50"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-22T08:30:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "ATH",
+"dest": "JMK",
+"dep_local": "Tue 10:30",
+"arr_local": "Tue 11:15",
+"minutes": 45,
+"via": [],
+"layovers": [],
+"flights": [
+"SEH230"
+],
+"airlines": [
+"Sky Express"
+],
+"stops": 0
+},
+"route": "MEL-SIN-ATH-JMK",
+"flights": [
+"SIA208",
+"TGW50",
+"SEH230"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines",
+"Sky Express"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1490,
+"orig": "MEL",
+"dest": "JMK",
+"hub": "ATH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T08:25:00+00:00",
+"arr_utc": "2026-12-21T06:40:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 19:25",
+"arr_local": "Mon 08:40",
+"minutes": 1335,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 30 minutes"
+],
+"flights": [
+"SIA208",
+"TGW50"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-22T08:30:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "ATH",
+"dest": "JMK",
+"dep_local": "Tue 10:30",
+"arr_local": "Tue 11:15",
+"minutes": 45,
+"via": [],
+"layovers": [],
+"flights": [
+"SEH230"
+],
+"airlines": [
+"Sky Express"
+],
+"stops": 0
+},
+"route": "MEL-SIN-ATH-JMK",
+"flights": [
+"SIA208",
+"TGW50",
+"SEH230"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines",
+"Sky Express"
+],
+"fetched": "2026-12-22"
+}
+],
+"corfu|MEL": [
+{
+"minutes": 1415,
+"orig": "MEL",
+"dest": "CFU",
+"hub": "ATH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:00:00+00:00",
+"arr_utc": "2026-12-21T12:15:00+00:00",
+"orig": "ATH",
+"dest": "CFU",
+"dep_local": "Mon 13:00",
+"arr_local": "Mon 14:15",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"SEH272"
+],
+"airlines": [
+"Sky Express"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-CFU",
+"flights": [
+"VOZ7",
+"QTR203",
+"SEH272"
+],
+"airlines": [
+"Qatar Airways",
+"Sky Express",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1415,
+"orig": "MEL",
+"dest": "CFU",
+"hub": "ATH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:00:00+00:00",
+"arr_utc": "2026-12-21T12:15:00+00:00",
+"orig": "ATH",
+"dest": "CFU",
+"dep_local": "Mon 13:00",
+"arr_local": "Mon 14:15",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"SEH272"
+],
+"airlines": [
+"Sky Express"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-CFU",
+"flights": [
+"VOZ7",
+"QTR203",
+"SEH272"
+],
+"airlines": [
+"Qatar Airways",
+"Sky Express",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"athens|MEL": [
+{
+"minutes": 1335,
+"orig": "MEL",
+"dest": "ATH",
+"hub": "SIN",
+"wait": 150,
+"legA": {
+"dep_utc": "2026-12-21T08:25:00+00:00",
+"arr_utc": "2026-12-21T16:15:00+00:00",
+"orig": "MEL",
+"dest": "SIN",
+"dep_local": "Mon 19:25",
+"arr_local": "Tue 00:15",
+"minutes": 470,
+"via": [],
+"layovers": [],
+"flights": [
+"SIA208"
+],
+"airlines": [
+"Singapore Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T18:45:00+00:00",
+"arr_utc": "2026-12-21T06:40:00+00:00",
+"orig": "SIN",
+"dest": "ATH",
+"dep_local": "Mon 02:45",
+"arr_local": "Mon 08:40",
+"minutes": 715,
+"via": [],
+"layovers": [],
+"flights": [
+"TGW50"
+],
+"airlines": [
+"Scoot"
+],
+"stops": 0
+},
+"route": "MEL-SIN-ATH",
+"flights": [
+"SIA208",
+"TGW50"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1406,
+"orig": "MEL",
+"dest": "ATH",
+"hub": "IST",
+"wait": 120,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1240,
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Virgin Australia",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-22T11:20:00+00:00",
+"arr_utc": "2026-12-22T12:06:00+00:00",
+"orig": "IST",
+"dest": "ATH",
+"dep_local": "Tue 14:20",
+"arr_local": "Tue 14:06",
+"minutes": 46,
+"via": [],
+"layovers": [],
+"flights": [
+"AAN181"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-ATH",
+"flights": [
+"VOZ7",
+"QTR239",
+"AAN181"
+],
+"airlines": [
+"Qatar Airways",
+"Unknown Owner",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"antalya|MEL": [
+{
+"minutes": 1350,
+"orig": "MEL",
+"dest": "AYT",
+"hub": "DXB",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-21T05:00:00+00:00",
+"arr_utc": "2026-12-21T21:10:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 16:00",
+"arr_local": "Tue 01:10",
+"minutes": 970,
+"via": [
+"DPS"
+],
+"layovers": [
+"50 minutes"
+],
+"flights": [
+"JST33",
+"UAE369"
+],
+"airlines": [
+"Emirates",
+"Jetstar"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-19T22:45:00+00:00",
+"arr_utc": "2026-12-20T03:30:00+00:00",
+"orig": "DXB",
+"dest": "AYT",
+"dep_local": "Sun 02:45",
+"arr_local": "Sun 06:30",
+"minutes": 285,
+"via": [],
+"layovers": [],
+"flights": [
+"PGT5171"
+],
+"airlines": [
+"Pegasus Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DPS-DXB-AYT",
+"flights": [
+"JST33",
+"UAE369",
+"PGT5171"
+],
+"airlines": [
+"Emirates",
+"Jetstar",
+"Pegasus Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1410,
+"orig": "MEL",
+"dest": "AYT",
+"hub": "IST",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T11:35:00+00:00",
+"arr_utc": "2026-12-21T08:10:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Sun 22:35",
+"arr_local": "Mon 11:10",
+"minutes": 1235,
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hour 5 minutes"
+],
+"flights": [
+"TGW39",
+"THY23"
+],
+"airlines": [
+"Scoot",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T09:45:00+00:00",
+"arr_utc": "2026-12-21T11:05:00+00:00",
+"orig": "IST",
+"dest": "AYT",
+"dep_local": "Mon 12:45",
+"arr_local": "Mon 14:05",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2416"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-AYT",
+"flights": [
+"TGW39",
+"THY23",
+"THY2416"
+],
+"airlines": [
+"Scoot",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"kas|MEL": [
+{
+"minutes": 1485,
+"orig": "MEL",
+"dest": "DLM",
+"hub": "IST",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T05:20:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 16:20",
+"arr_local": "Tue 05:50",
+"minutes": 1290,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 15 minutes"
+],
+"flights": [
+"SIA228",
+"THY55"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T06:05:00+00:00",
+"orig": "IST",
+"dest": "DLM",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 09:05",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2552"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-DLM",
+"flights": [
+"SIA228",
+"THY55",
+"THY2552"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1570,
+"orig": "MEL",
+"dest": "DLM",
+"hub": "IST",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T03:55:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 14:55",
+"arr_local": "Tue 05:50",
+"minutes": 1375,
+"via": [
+"CGK"
+],
+"layovers": [
+"3 hours 15 minutes"
+],
+"flights": [
+"GIA717",
+"THY57"
+],
+"airlines": [
+"Garuda Indonesia",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T06:05:00+00:00",
+"orig": "IST",
+"dest": "DLM",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 09:05",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2552"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-CGK-IST-DLM",
+"flights": [
+"GIA717",
+"THY57",
+"THY2552"
+],
+"airlines": [
+"Garuda Indonesia",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"fethiye|MEL": [
+{
+"minutes": 1485,
+"orig": "MEL",
+"dest": "DLM",
+"hub": "IST",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T05:20:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 16:20",
+"arr_local": "Tue 05:50",
+"minutes": 1290,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 15 minutes"
+],
+"flights": [
+"SIA228",
+"THY55"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T06:05:00+00:00",
+"orig": "IST",
+"dest": "DLM",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 09:05",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2552"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-DLM",
+"flights": [
+"SIA228",
+"THY55",
+"THY2552"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1570,
+"orig": "MEL",
+"dest": "DLM",
+"hub": "IST",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T03:55:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 14:55",
+"arr_local": "Tue 05:50",
+"minutes": 1375,
+"via": [
+"CGK"
+],
+"layovers": [
+"3 hours 15 minutes"
+],
+"flights": [
+"GIA717",
+"THY57"
+],
+"airlines": [
+"Garuda Indonesia",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T06:05:00+00:00",
+"orig": "IST",
+"dest": "DLM",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 09:05",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2552"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-CGK-IST-DLM",
+"flights": [
+"GIA717",
+"THY57",
+"THY2552"
+],
+"airlines": [
+"Garuda Indonesia",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"bodrum|MEL": [
+{
+"minutes": 1475,
+"orig": "MEL",
+"dest": "BJV",
+"hub": "IST",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T05:20:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 16:20",
+"arr_local": "Tue 05:50",
+"minutes": 1290,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 15 minutes"
+],
+"flights": [
+"SIA228",
+"THY55"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T04:40:00+00:00",
+"arr_utc": "2026-12-21T05:55:00+00:00",
+"orig": "IST",
+"dest": "BJV",
+"dep_local": "Mon 07:40",
+"arr_local": "Mon 08:55",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2504"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-BJV",
+"flights": [
+"SIA228",
+"THY55",
+"THY2504"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1485,
+"orig": "MEL",
+"dest": "BJV",
+"hub": "IST",
+"wait": 165,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1240,
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Virgin Australia",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T12:05:00+00:00",
+"arr_utc": "2026-12-21T13:25:00+00:00",
+"orig": "IST",
+"dest": "BJV",
+"dep_local": "Mon 15:05",
+"arr_local": "Mon 16:25",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2522"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-BJV",
+"flights": [
+"VOZ7",
+"QTR239",
+"THY2522"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"cappadocia|MEL": [
+{
+"minutes": 1435,
+"orig": "MEL",
+"dest": "ASR",
+"hub": "IST",
+"wait": 90,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1260,
+"arr_utc": "2026-12-22T16:15:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"UAE409",
+"THY765"
+],
+"airlines": [
+"Emirates",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T17:45:00+00:00",
+"arr_utc": "2026-12-21T19:10:00+00:00",
+"orig": "IST",
+"dest": "ASR",
+"dep_local": "Mon 20:45",
+"arr_local": "Mon 22:10",
+"minutes": 85,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2020"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DXB-IST-ASR",
+"flights": [
+"UAE409",
+"THY765",
+"THY2020"
+],
+"airlines": [
+"Emirates",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1440,
+"orig": "MEL",
+"dest": "ASR",
+"hub": "IST",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:20:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 12:20",
+"minutes": 1240,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:10:00+00:00",
+"arr_utc": "2026-12-21T12:40:00+00:00",
+"orig": "IST",
+"dest": "ASR",
+"dep_local": "Mon 14:10",
+"arr_local": "Mon 15:40",
+"minutes": 90,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2014"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-ASR",
+"flights": [
+"VOZ7",
+"QTR239",
+"THY2014"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1450,
+"orig": "MEL",
+"dest": "NAV",
+"hub": "IST",
+"wait": 130,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:20:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 12:20",
+"minutes": 1240,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "IST",
+"dest": "NAV",
+"dep_local": "Mon 14:30",
+"arr_local": "Mon 15:50",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2006"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-NAV",
+"flights": [
+"VOZ7",
+"QTR239",
+"THY2006"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1450,
+"orig": "MEL",
+"dest": "NAV",
+"hub": "IST",
+"wait": 130,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1240,
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Virgin Australia",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "IST",
+"dest": "NAV",
+"dep_local": "Mon 14:30",
+"arr_local": "Mon 15:50",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"THY2006"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-NAV",
+"flights": [
+"VOZ7",
+"QTR239",
+"THY2006"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"malta|MEL": [
+{
+"minutes": 1442,
+"orig": "MEL",
+"dest": "MLA",
+"hub": "ATH",
+"wait": 133,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T11:23:00+00:00",
+"arr_utc": "2026-12-23T12:42:00+00:00",
+"orig": "ATH",
+"dest": "MLA",
+"dep_local": "Wed 13:23",
+"arr_local": "Wed 13:42",
+"minutes": 79,
+"via": [],
+"layovers": [],
+"flights": [
+"VJT634"
+],
+"airlines": [
+"VistaJet \"Vista\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-MLA",
+"flights": [
+"VOZ7",
+"QTR203",
+"VJT634"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia",
+"VistaJet \"Vista\""
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1442,
+"orig": "MEL",
+"dest": "MLA",
+"hub": "ATH",
+"wait": 133,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T11:23:00+00:00",
+"arr_utc": "2026-12-23T12:42:00+00:00",
+"orig": "ATH",
+"dest": "MLA",
+"dep_local": "Wed 13:23",
+"arr_local": "Wed 13:42",
+"minutes": 79,
+"via": [],
+"layovers": [],
+"flights": [
+"VJT634"
+],
+"airlines": [
+"VistaJet \"Vista\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-MLA",
+"flights": [
+"VOZ7",
+"QTR203",
+"VJT634"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia",
+"VistaJet \"Vista\""
+],
+"fetched": "2026-12-22"
+}
+],
+"marrakech|MEL": [
+{
+"minutes": 1645,
+"orig": "MEL",
+"dest": "RAK",
+"hub": "DXB",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T03:15:00+00:00",
+"arr_utc": "2026-12-21T14:55:00+00:00",
+"orig": "DXB",
+"dest": "RAK",
+"dep_local": "Mon 07:15",
+"arr_local": "Mon 14:55",
+"minutes": 700,
+"via": [
+"LIS"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"UAE191",
+"TAP1454"
+],
+"airlines": [
+"Emirates",
+"TAP Air Portugal"
+],
+"stops": 1
+},
+"route": "MEL-DXB-LIS-RAK",
+"flights": [
+"UAE407",
+"UAE191",
+"TAP1454"
+],
+"airlines": [
+"Emirates",
+"TAP Air Portugal"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1675,
+"orig": "MEL",
+"dest": "RAK",
+"hub": "BCN",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-21T05:55:00+00:00",
+"arr_utc": "2026-12-22T05:40:00+00:00",
+"orig": "MEL",
+"dest": "BCN",
+"dep_local": "Mon 16:55",
+"arr_local": "Tue 06:40",
+"minutes": 1425,
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"QFA37",
+"SIA388"
+],
+"airlines": [
+"Qantas",
+"Singapore Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-19T07:15:00+00:00",
+"arr_utc": "2026-12-19T09:50:00+00:00",
+"orig": "BCN",
+"dest": "RAK",
+"dep_local": "Sat 08:15",
+"arr_local": "Sat 09:50",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR2250"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "MEL-SIN-BCN-RAK",
+"flights": [
+"QFA37",
+"SIA388",
+"RYR2250"
+],
+"airlines": [
+"Qantas",
+"Ryanair",
+"Singapore Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"agadir|MEL": [
+{
+"minutes": 1650,
+"orig": "MEL",
+"dest": "AGA",
+"hub": "DOH",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T04:35:00+00:00",
+"arr_utc": "2026-12-21T16:10:00+00:00",
+"orig": "DOH",
+"dest": "AGA",
+"dep_local": "Mon 07:35",
+"arr_local": "Mon 16:10",
+"minutes": 695,
+"via": [
+"CMN"
+],
+"layovers": [
+"2 hours 10 minutes"
+],
+"flights": [
+"QTR1397",
+"RAM425"
+],
+"airlines": [
+"Qatar Airways",
+"Royal Air Maroc"
+],
+"stops": 1
+},
+"route": "MEL-DOH-CMN-AGA",
+"flights": [
+"VOZ7",
+"QTR1397",
+"RAM425"
+],
+"airlines": [
+"Qatar Airways",
+"Royal Air Maroc",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1650,
+"orig": "MEL",
+"dest": "AGA",
+"hub": "MAD",
+"wait": 90,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1420,
+"arr_utc": "2026-12-23T18:55:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 30 minutes"
+],
+"flights": [
+"UAE409",
+"UAE143"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-20T20:25:00+00:00",
+"arr_utc": "2026-12-20T22:45:00+00:00",
+"orig": "MAD",
+"dest": "AGA",
+"dep_local": "Sun 21:25",
+"arr_local": "Sun 22:45",
+"minutes": 140,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR3430"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "MEL-DXB-MAD-AGA",
+"flights": [
+"UAE409",
+"UAE143",
+"RYR3430"
+],
+"airlines": [
+"Emirates",
+"Ryanair"
+],
+"fetched": "2026-12-22"
+}
+],
+"djerba|MEL": [
+{
+"minutes": 1840,
+"orig": "MEL",
+"dest": "DJE",
+"hub": "CDG",
+"wait": 265,
+"legA": {
+"orig": "MEL",
+"dest": "CDG",
+"minutes": 1405,
+"arr_utc": "2026-12-23T05:35:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 5 minutes"
+],
+"flights": [
+"QTR905",
+"QTR41"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-20T10:00:00+00:00",
+"arr_utc": "2026-12-20T12:50:00+00:00",
+"orig": "CDG",
+"dest": "DJE",
+"dep_local": "Sun 11:00",
+"arr_local": "Sun 13:50",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"LBT555"
+],
+"airlines": [
+"Nouvel Air Tunisie"
+],
+"stops": 0
+},
+"route": "MEL-DOH-CDG-DJE",
+"flights": [
+"QTR905",
+"QTR41",
+"LBT555"
+],
+"airlines": [
+"Nouvel Air Tunisie",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1855,
+"orig": "MEL",
+"dest": "DJE",
+"hub": "CDG",
+"wait": 295,
+"legA": {
+"dep_utc": "2026-12-21T05:55:00+00:00",
+"arr_utc": "2026-12-22T05:05:00+00:00",
+"orig": "MEL",
+"dest": "CDG",
+"dep_local": "Mon 16:55",
+"arr_local": "Tue 06:05",
+"minutes": 1390,
+"via": [
+"SIN"
+],
+"layovers": [
+"45 minutes"
+],
+"flights": [
+"QFA37",
+"AFR257"
+],
+"airlines": [
+"Air France",
+"Qantas"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T10:00:00+00:00",
+"arr_utc": "2026-12-20T12:50:00+00:00",
+"orig": "CDG",
+"dest": "DJE",
+"dep_local": "Sun 11:00",
+"arr_local": "Sun 13:50",
+"minutes": 170,
+"via": [],
+"layovers": [],
+"flights": [
+"LBT555"
+],
+"airlines": [
+"Nouvel Air Tunisie"
+],
+"stops": 0
+},
+"route": "MEL-SIN-CDG-DJE",
+"flights": [
+"QFA37",
+"AFR257",
+"LBT555"
+],
+"airlines": [
+"Air France",
+"Nouvel Air Tunisie",
+"Qantas"
+],
+"fetched": "2026-12-22"
+}
+],
+"tenerife|MEL": [
+{
+"minutes": 1785,
+"orig": "MEL",
+"dest": "TFS",
+"hub": "DXB",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T03:40:00+00:00",
+"arr_utc": "2026-12-21T17:15:00+00:00",
+"orig": "DXB",
+"dest": "TFS",
+"dep_local": "Mon 07:40",
+"arr_local": "Mon 17:15",
+"minutes": 815,
+"via": [
+"LGW"
+],
+"layovers": [
+"1 hour 5 minutes"
+],
+"flights": [
+"UAE15",
+"EFW2702"
+],
+"airlines": [
+"BA Euroflyer",
+"Emirates"
+],
+"stops": 1
+},
+"route": "MEL-DXB-LGW-TFS",
+"flights": [
+"UAE407",
+"UAE15",
+"EFW2702"
+],
+"airlines": [
+"BA Euroflyer",
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1790,
+"orig": "MEL",
+"dest": "TFS",
+"hub": "MAD",
+"wait": 190,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1420,
+"arr_utc": "2026-12-23T18:55:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 30 minutes"
+],
+"flights": [
+"UAE409",
+"UAE143"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T22:05:00+00:00",
+"arr_utc": "2026-12-22T01:05:00+00:00",
+"orig": "MAD",
+"dest": "TFS",
+"dep_local": "Mon 23:05",
+"arr_local": "Tue 01:05",
+"minutes": 180,
+"via": [],
+"layovers": [],
+"flights": [
+"IBS1553"
+],
+"airlines": [
+"Iberia Express"
+],
+"stops": 0
+},
+"route": "MEL-DXB-MAD-TFS",
+"flights": [
+"UAE409",
+"UAE143",
+"IBS1553"
+],
+"airlines": [
+"Emirates",
+"Iberia Express"
+],
+"fetched": "2026-12-22"
+}
+],
+"grancanaria|MEL": [
+{
+"minutes": 1660,
+"orig": "MEL",
+"dest": "LPA",
+"hub": "DXB",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T10:45:00+00:00",
+"arr_utc": "2026-12-20T22:55:00+00:00",
+"orig": "DXB",
+"dest": "LPA",
+"dep_local": "Sun 14:45",
+"arr_local": "Sun 22:55",
+"minutes": 730,
+"via": [
+"MAD"
+],
+"layovers": [
+"1 hour 5 minutes"
+],
+"flights": [
+"UAE143",
+"IBS1629"
+],
+"airlines": [
+"Emirates",
+"Iberia Express"
+],
+"stops": 1
+},
+"route": "MEL-DXB-MAD-LPA",
+"flights": [
+"UAE409",
+"UAE143",
+"IBS1629"
+],
+"airlines": [
+"Emirates",
+"Iberia Express"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1705,
+"orig": "MEL",
+"dest": "LPA",
+"hub": "MAD",
+"wait": 115,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1415,
+"arr_utc": "2026-12-23T05:45:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"QTR905",
+"QTR147"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T07:40:00+00:00",
+"arr_utc": "2026-12-21T10:35:00+00:00",
+"orig": "MAD",
+"dest": "LPA",
+"dep_local": "Mon 08:40",
+"arr_local": "Mon 10:35",
+"minutes": 175,
+"via": [],
+"layovers": [],
+"flights": [
+"IBS1605"
+],
+"airlines": [
+"Iberia Express"
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-LPA",
+"flights": [
+"QTR905",
+"QTR147",
+"IBS1605"
+],
+"airlines": [
+"Iberia Express",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"lanzarote|MEL": [
+{
+"minutes": 1700,
+"orig": "MEL",
+"dest": "ACE",
+"hub": "DOH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"arr_utc": "2026-12-21T20:25:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 17:10",
+"arr_local": "Mon 23:25",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR905"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T22:15:00+00:00",
+"arr_utc": "2026-12-21T10:30:00+00:00",
+"orig": "DOH",
+"dest": "ACE",
+"dep_local": "Mon 01:15",
+"arr_local": "Mon 10:30",
+"minutes": 735,
+"via": [
+"MAD"
+],
+"layovers": [
+"2 hours"
+],
+"flights": [
+"QTR147",
+"IBS1501"
+],
+"airlines": [
+"Iberia Express",
+"Qatar Airways"
+],
+"stops": 1
+},
+"route": "MEL-DOH-MAD-ACE",
+"flights": [
+"QTR905",
+"QTR147",
+"IBS1501"
+],
+"airlines": [
+"Iberia Express",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1700,
+"orig": "MEL",
+"dest": "ACE",
+"hub": "MAD",
+"wait": 120,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1415,
+"arr_utc": "2026-12-23T05:45:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"QTR905",
+"QTR147"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T07:45:00+00:00",
+"arr_utc": "2026-12-21T10:30:00+00:00",
+"orig": "MAD",
+"dest": "ACE",
+"dep_local": "Mon 08:45",
+"arr_local": "Mon 10:30",
+"minutes": 165,
+"via": [],
+"layovers": [],
+"flights": [
+"IBS1501"
+],
+"airlines": [
+"Iberia Express"
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-ACE",
+"flights": [
+"QTR905",
+"QTR147",
+"IBS1501"
+],
+"airlines": [
+"Iberia Express",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"madeira|MEL": [
+{
+"minutes": 1735,
+"orig": "MEL",
+"dest": "FNC",
+"hub": "DXB",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T03:40:00+00:00",
+"arr_utc": "2026-12-21T16:25:00+00:00",
+"orig": "DXB",
+"dest": "FNC",
+"dep_local": "Mon 07:40",
+"arr_local": "Mon 16:25",
+"minutes": 765,
+"via": [
+"LGW"
+],
+"layovers": [
+"50 minutes"
+],
+"flights": [
+"UAE15",
+"EFW2718"
+],
+"airlines": [
+"BA Euroflyer",
+"Emirates"
+],
+"stops": 1
+},
+"route": "MEL-DXB-LGW-FNC",
+"flights": [
+"UAE407",
+"UAE15",
+"EFW2718"
+],
+"airlines": [
+"BA Euroflyer",
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1875,
+"orig": "MEL",
+"dest": "FNC",
+"hub": "IST",
+"wait": 110,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1285,
+"arr_utc": "2026-12-23T03:35:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"QTR905",
+"THY781"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T05:25:00+00:00",
+"arr_utc": "2026-12-21T13:25:00+00:00",
+"orig": "IST",
+"dest": "FNC",
+"dep_local": "Mon 08:25",
+"arr_local": "Mon 13:25",
+"minutes": 480,
+"via": [
+"LIS"
+],
+"layovers": [
+"1 hour 5 minutes"
+],
+"flights": [
+"THY1755",
+"TAP1689"
+],
+"airlines": [
+"TAP Air Portugal",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"route": "MEL-DOH-IST-LIS-FNC",
+"flights": [
+"QTR905",
+"THY781",
+"THY1755",
+"TAP1689"
+],
+"airlines": [
+"Qatar Airways",
+"TAP Air Portugal",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"sal|MEL": [
+{
+"minutes": 2025,
+"orig": "MEL",
+"dest": "SID",
+"hub": "BCN",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:25:00+00:00",
+"orig": "MEL",
+"dest": "BCN",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:25",
+"minutes": 1425,
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR145"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T13:55:00+00:00",
+"arr_utc": "2026-12-20T22:25:00+00:00",
+"orig": "BCN",
+"dest": "SID",
+"dep_local": "Sun 14:55",
+"arr_local": "Sun 21:25",
+"minutes": 510,
+"via": [
+"ZRH"
+],
+"layovers": [
+"25 minutes"
+],
+"flights": [
+"SWR1955",
+"EDW104"
+],
+"airlines": [
+"Edelweiss Air AG",
+"Swiss"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BCN-ZRH-SID",
+"flights": [
+"VOZ7",
+"QTR145",
+"SWR1955",
+"EDW104"
+],
+"airlines": [
+"Edelweiss Air AG",
+"Qatar Airways",
+"Swiss",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 2025,
+"orig": "MEL",
+"dest": "SID",
+"hub": "BCN",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:25:00+00:00",
+"orig": "MEL",
+"dest": "BCN",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:25",
+"minutes": 1425,
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR145"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T13:55:00+00:00",
+"arr_utc": "2026-12-20T22:25:00+00:00",
+"orig": "BCN",
+"dest": "SID",
+"dep_local": "Sun 14:55",
+"arr_local": "Sun 21:25",
+"minutes": 510,
+"via": [
+"ZRH"
+],
+"layovers": [
+"25 minutes"
+],
+"flights": [
+"SWR1955",
+"EDW104"
+],
+"airlines": [
+"Edelweiss Air AG",
+"Swiss"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BCN-ZRH-SID",
+"flights": [
+"VOZ7",
+"QTR145",
+"SWR1955",
+"EDW104"
+],
+"airlines": [
+"Edelweiss Air AG",
+"Qatar Airways",
+"Swiss",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"limassol|MEL": [
+{
+"minutes": 1210,
+"orig": "MEL",
+"dest": "LCA",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T03:35:00+00:00",
+"arr_utc": "2026-12-21T07:40:00+00:00",
+"orig": "DXB",
+"dest": "LCA",
+"dep_local": "Mon 07:35",
+"arr_local": "Mon 09:40",
+"minutes": 245,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE109"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-LCA",
+"flights": [
+"UAE407",
+"UAE109"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1325,
+"orig": "MEL",
+"dest": "PFO",
+"hub": "AUH",
+"wait": 150,
+"legA": {
+"dep_utc": "2026-12-21T07:05:00+00:00",
+"arr_utc": "2026-12-21T21:10:00+00:00",
+"orig": "MEL",
+"dest": "AUH",
+"dep_local": "Mon 18:05",
+"arr_local": "Tue 01:10",
+"minutes": 845,
+"via": [],
+"layovers": [],
+"flights": [
+"ETD461"
+],
+"airlines": [
+"Etihad Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T23:40:00+00:00",
+"arr_utc": "2026-12-21T05:10:00+00:00",
+"orig": "AUH",
+"dest": "PFO",
+"dep_local": "Mon 03:40",
+"arr_local": "Mon 07:10",
+"minutes": 330,
+"via": [
+"TLV"
+],
+"layovers": [
+"30 minutes"
+],
+"flights": [
+"ETD595",
+"ELY5137"
+],
+"airlines": [
+"El Al",
+"Etihad Airways"
+],
+"stops": 1
+},
+"route": "MEL-AUH-TLV-PFO",
+"flights": [
+"ETD461",
+"ETD595",
+"ELY5137"
+],
+"airlines": [
+"El Al",
+"Etihad Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1450,
+"orig": "MEL",
+"dest": "LCA",
+"hub": "ATH",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:10:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "ATH",
+"dest": "LCA",
+"dep_local": "Mon 13:10",
+"arr_local": "Mon 14:50",
+"minutes": 100,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE904"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-LCA",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE904"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1555,
+"orig": "MEL",
+"dest": "PFO",
+"hub": "ATH",
+"wait": 230,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-19T13:00:00+00:00",
+"arr_utc": "2026-12-19T14:35:00+00:00",
+"orig": "ATH",
+"dest": "PFO",
+"dep_local": "Sat 15:00",
+"arr_local": "Sat 16:35",
+"minutes": 95,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR325"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-PFO",
+"flights": [
+"VOZ7",
+"QTR203",
+"RYR325"
+],
+"airlines": [
+"Qatar Airways",
+"Ryanair",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"istanbul|MEL": [
+{
+"minutes": 1240,
+"orig": "MEL",
+"dest": "IST",
+"hub": "DOH",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T04:35:00+00:00",
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"orig": "DOH",
+"dest": "IST",
+"dep_local": "Wed 07:35",
+"arr_local": "Wed 12:20",
+"minutes": 285,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR239"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST",
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1290,
+"orig": "MEL",
+"dest": "SAW",
+"hub": "DOH",
+"wait": 160,
+"legA": {
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"arr_utc": "2026-12-21T20:25:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 17:10",
+"arr_local": "Mon 23:25",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR905"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T23:05:00+00:00",
+"arr_utc": "2026-12-23T03:40:00+00:00",
+"orig": "DOH",
+"dest": "SAW",
+"dep_local": "Wed 02:05",
+"arr_local": "Wed 06:40",
+"minutes": 275,
+"via": [],
+"layovers": [],
+"flights": [
+"PGT615"
+],
+"airlines": [
+"Pegasus Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-SAW",
+"flights": [
+"QTR905",
+"PGT615"
+],
+"airlines": [
+"Pegasus Airlines",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1482,
+"orig": "MEL",
+"dest": "SAW",
+"hub": "IST",
+"wait": 96,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1360,
+"arr_utc": "2026-12-22T15:40:00+00:00",
+"dep_utc": "2026-12-17T17:00:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 5 minutes"
+],
+"flights": [
+"QTR3177",
+"QTR245"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T17:16:00+00:00",
+"arr_utc": "2026-12-21T17:42:00+00:00",
+"orig": "IST",
+"dest": "SAW",
+"dep_local": "Mon 20:16",
+"arr_local": "Mon 20:42",
+"minutes": 26,
+"via": [],
+"layovers": [],
+"flights": [
+"MNB9401"
+],
+"airlines": [
+"MNG Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-SAW",
+"flights": [
+"QTR3177",
+"QTR245",
+"MNB9401"
+],
+"airlines": [
+"MNG Airlines",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1710,
+"orig": "MEL",
+"dest": "IST",
+"hub": "FCO",
+"wait": 185,
+"legA": {
+"orig": "MEL",
+"dest": "FCO",
+"minutes": 1365,
+"arr_utc": "2026-12-23T07:10:00+00:00",
+"dep_utc": "2026-12-21T08:25:00+00:00",
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"SIA208",
+"SIA366"
+],
+"airlines": [
+"Singapore Airlines",
+"Singapore Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T10:15:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "FCO",
+"dest": "IST",
+"dep_local": "Wed 11:15",
+"arr_local": "Wed 15:55",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"THY1862"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-FCO-IST",
+"flights": [
+"SIA208",
+"SIA366",
+"THY1862"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"rome|MEL": [
+{
+"minutes": 1355,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:10:00+00:00",
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"orig": "DXB",
+"dest": "FCO",
+"dep_local": "Tue 15:10",
+"arr_local": "Tue 18:50",
+"minutes": 400,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO",
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1455,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "ATH",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T10:45:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "ATH",
+"dest": "FCO",
+"dep_local": "Wed 12:45",
+"arr_local": "Wed 13:55",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY719"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-FCO",
+"flights": [
+"VOZ7",
+"QTR203",
+"ITY719"
+],
+"airlines": [
+"ITA Airways",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"sicily|MEL": [
+{
+"minutes": 1365,
+"orig": "MEL",
+"dest": "CTA",
+"hub": "DXB",
+"wait": 125,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T03:45:00+00:00",
+"arr_utc": "2026-12-23T10:15:00+00:00",
+"orig": "DXB",
+"dest": "CTA",
+"dep_local": "Wed 07:45",
+"arr_local": "Wed 11:15",
+"minutes": 390,
+"via": [],
+"layovers": [],
+"flights": [
+"FDB1501"
+],
+"airlines": [
+"FlyDubai"
+],
+"stops": 0
+},
+"route": "MEL-DXB-CTA",
+"flights": [
+"UAE407",
+"FDB1501"
+],
+"airlines": [
+"Emirates",
+"FlyDubai"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1525,
+"orig": "MEL",
+"dest": "CTA",
+"hub": "IST",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1285,
+"arr_utc": "2026-12-23T03:35:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"QTR905",
+"THY781"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T05:10:00+00:00",
+"arr_utc": "2026-12-23T07:35:00+00:00",
+"orig": "IST",
+"dest": "CTA",
+"dep_local": "Wed 08:10",
+"arr_local": "Wed 08:35",
+"minutes": 145,
+"via": [],
+"layovers": [],
+"flights": [
+"THY1393"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-CTA",
+"flights": [
+"QTR905",
+"THY781",
+"THY1393"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"barcelona|MEL": [
+{
+"minutes": 1396,
+"orig": "MEL",
+"dest": "BCN",
+"hub": "AUH",
+"wait": 117,
+"legA": {
+"dep_utc": "2026-12-21T07:05:00+00:00",
+"arr_utc": "2026-12-21T21:10:00+00:00",
+"orig": "MEL",
+"dest": "AUH",
+"dep_local": "Mon 18:05",
+"arr_local": "Tue 01:10",
+"minutes": 845,
+"via": [],
+"layovers": [],
+"flights": [
+"ETD461"
+],
+"airlines": [
+"Etihad Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-19T23:07:00+00:00",
+"arr_utc": "2026-12-20T06:21:00+00:00",
+"orig": "AUH",
+"dest": "BCN",
+"dep_local": "Sun 03:07",
+"arr_local": "Sun 07:21",
+"minutes": 434,
+"via": [],
+"layovers": [],
+"flights": [
+"ETD111"
+],
+"airlines": [
+"Etihad Airways"
+],
+"stops": 0
+},
+"route": "MEL-AUH-BCN",
+"flights": [
+"ETD461",
+"ETD111"
+],
+"airlines": [
+"Etihad Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1565,
+"orig": "MEL",
+"dest": "BCN",
+"hub": "FCO",
+"wait": 90,
+"legA": {
+"orig": "MEL",
+"dest": "FCO",
+"minutes": 1365,
+"arr_utc": "2026-12-23T07:10:00+00:00",
+"dep_utc": "2026-12-21T08:25:00+00:00",
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"SIA208",
+"SIA366"
+],
+"airlines": [
+"Singapore Airlines",
+"Singapore Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T08:40:00+00:00",
+"arr_utc": "2026-12-23T10:30:00+00:00",
+"orig": "FCO",
+"dest": "BCN",
+"dep_local": "Wed 09:40",
+"arr_local": "Wed 11:30",
+"minutes": 110,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG6001"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-FCO-BCN",
+"flights": [
+"SIA208",
+"SIA366",
+"VLG6001"
+],
+"airlines": [
+"Singapore Airlines",
+"Vueling Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"nafplio|MEL": [
+{
+"minutes": 1335,
+"orig": "MEL",
+"dest": "ATH",
+"hub": "SIN",
+"wait": 150,
+"legA": {
+"dep_utc": "2026-12-21T08:25:00+00:00",
+"arr_utc": "2026-12-21T16:15:00+00:00",
+"orig": "MEL",
+"dest": "SIN",
+"dep_local": "Mon 19:25",
+"arr_local": "Tue 00:15",
+"minutes": 470,
+"via": [],
+"layovers": [],
+"flights": [
+"SIA208"
+],
+"airlines": [
+"Singapore Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T18:45:00+00:00",
+"arr_utc": "2026-12-21T06:40:00+00:00",
+"orig": "SIN",
+"dest": "ATH",
+"dep_local": "Mon 02:45",
+"arr_local": "Mon 08:40",
+"minutes": 715,
+"via": [],
+"layovers": [],
+"flights": [
+"TGW50"
+],
+"airlines": [
+"Scoot"
+],
+"stops": 0
+},
+"route": "MEL-SIN-ATH",
+"flights": [
+"SIA208",
+"TGW50"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1406,
+"orig": "MEL",
+"dest": "ATH",
+"hub": "IST",
+"wait": 120,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1240,
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Virgin Australia",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-22T11:20:00+00:00",
+"arr_utc": "2026-12-22T12:06:00+00:00",
+"orig": "IST",
+"dest": "ATH",
+"dep_local": "Tue 14:20",
+"arr_local": "Tue 14:06",
+"minutes": 46,
+"via": [],
+"layovers": [],
+"flights": [
+"AAN181"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-ATH",
+"flights": [
+"VOZ7",
+"QTR239",
+"AAN181"
+],
+"airlines": [
+"Qatar Airways",
+"Unknown Owner",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"abruzzo|LON": [
+{
+"minutes": 270,
+"orig": "LGW",
+"dest": "FCO",
+"hub": "CDG",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-19T16:35:00+00:00",
+"arr_utc": "2026-12-19T17:50:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Sat 16:35",
+"arr_local": "Sat 18:50",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8407"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T19:24:00+00:00",
+"arr_utc": "2026-12-20T21:05:00+00:00",
+"orig": "CDG",
+"dest": "FCO",
+"dep_local": "Sun 20:24",
+"arr_local": "Sun 22:05",
+"minutes": 101,
+"via": [],
+"layovers": [],
+"flights": [
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium"
+],
+"stops": 0
+},
+"route": "LGW-CDG-FCO",
+"flights": [
+"EZY8407",
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"abruzzo|MEL": [
+{
+"minutes": 1355,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:10:00+00:00",
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"orig": "DXB",
+"dest": "FCO",
+"dep_local": "Tue 15:10",
+"arr_local": "Tue 18:50",
+"minutes": 400,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO",
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1455,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "ATH",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T10:45:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "ATH",
+"dest": "FCO",
+"dep_local": "Wed 12:45",
+"arr_local": "Wed 13:55",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY719"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-FCO",
+"flights": [
+"VOZ7",
+"QTR203",
+"ITY719"
+],
+"airlines": [
+"ITA Airways",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"abruzzo_coast|LON": [
+{
+"minutes": 270,
+"orig": "LGW",
+"dest": "FCO",
+"hub": "CDG",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-19T16:35:00+00:00",
+"arr_utc": "2026-12-19T17:50:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Sat 16:35",
+"arr_local": "Sat 18:50",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8407"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T19:24:00+00:00",
+"arr_utc": "2026-12-20T21:05:00+00:00",
+"orig": "CDG",
+"dest": "FCO",
+"dep_local": "Sun 20:24",
+"arr_local": "Sun 22:05",
+"minutes": 101,
+"via": [],
+"layovers": [],
+"flights": [
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium"
+],
+"stops": 0
+},
+"route": "LGW-CDG-FCO",
+"flights": [
+"EZY8407",
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"abruzzo_coast|MEL": [
+{
+"minutes": 1355,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:10:00+00:00",
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"orig": "DXB",
+"dest": "FCO",
+"dep_local": "Tue 15:10",
+"arr_local": "Tue 18:50",
+"minutes": 400,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO",
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1455,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "ATH",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T10:45:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "ATH",
+"dest": "FCO",
+"dep_local": "Wed 12:45",
+"arr_local": "Wed 13:55",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY719"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-FCO",
+"flights": [
+"VOZ7",
+"QTR203",
+"ITY719"
+],
+"airlines": [
+"ITA Airways",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"puglia|LON": [
+{
+"minutes": 320,
+"orig": "LHR",
+"dest": "BRI",
+"hub": "FCO",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-19T11:15:00+00:00",
+"arr_utc": "2026-12-19T13:55:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Sat 11:15",
+"arr_local": "Sat 14:55",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW554"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-18T15:25:00+00:00",
+"arr_utc": "2026-12-18T16:35:00+00:00",
+"orig": "FCO",
+"dest": "BRI",
+"dep_local": "Fri 16:25",
+"arr_local": "Fri 17:35",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR7075"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "LHR-FCO-BRI",
+"flights": [
+"BAW554",
+"RYR7075"
+],
+"airlines": [
+"British Airways",
+"Ryanair"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 325,
+"orig": "LHR",
+"dest": "BDS",
+"hub": "FCO",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-19T16:00:00+00:00",
+"arr_utc": "2026-12-19T18:40:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Sat 16:00",
+"arr_local": "Sat 19:40",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW560"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T20:10:00+00:00",
+"arr_utc": "2026-12-21T21:25:00+00:00",
+"orig": "FCO",
+"dest": "BDS",
+"dep_local": "Mon 21:10",
+"arr_local": "Mon 22:25",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5842"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "LHR-FCO-BDS",
+"flights": [
+"BAW560",
+"RYR5842"
+],
+"airlines": [
+"British Airways",
+"Ryanair"
+],
+"fetched": "2026-12-22"
+}
+],
+"puglia|MEL": [
+{
+"minutes": 1520,
+"orig": "MEL",
+"dest": "BRI",
+"hub": "IST",
+"wait": 110,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1285,
+"arr_utc": "2026-12-23T03:35:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"QTR905",
+"THY781"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T05:25:00+00:00",
+"arr_utc": "2026-12-21T07:30:00+00:00",
+"orig": "IST",
+"dest": "BRI",
+"dep_local": "Mon 08:25",
+"arr_local": "Mon 08:30",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"THY1445"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-BRI",
+"flights": [
+"QTR905",
+"THY781",
+"THY1445"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1570,
+"orig": "MEL",
+"dest": "BRI",
+"hub": "IST",
+"wait": 155,
+"legA": {
+"dep_utc": "2026-12-21T05:20:00+00:00",
+"arr_utc": "2026-12-22T02:50:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Mon 16:20",
+"arr_local": "Tue 05:50",
+"minutes": 1290,
+"via": [
+"SIN"
+],
+"layovers": [
+"2 hours 15 minutes"
+],
+"flights": [
+"SIA228",
+"THY55"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T05:25:00+00:00",
+"arr_utc": "2026-12-21T07:30:00+00:00",
+"orig": "IST",
+"dest": "BRI",
+"dep_local": "Mon 08:25",
+"arr_local": "Mon 08:30",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"THY1445"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-BRI",
+"flights": [
+"SIA228",
+"THY55",
+"THY1445"
+],
+"airlines": [
+"Singapore Airlines",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1570,
+"orig": "MEL",
+"dest": "BDS",
+"hub": "FCO",
+"wait": 140,
+"legA": {
+"orig": "MEL",
+"dest": "FCO",
+"minutes": 1355,
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 55 minutes"
+],
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T20:10:00+00:00",
+"arr_utc": "2026-12-21T21:25:00+00:00",
+"orig": "FCO",
+"dest": "BDS",
+"dep_local": "Mon 21:10",
+"arr_local": "Mon 22:25",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR5842"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO-BDS",
+"flights": [
+"UAE409",
+"UAE95",
+"RYR5842"
+],
+"airlines": [
+"Emirates",
+"Ryanair"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1610,
+"orig": "MEL",
+"dest": "BDS",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:10:00+00:00",
+"arr_utc": "2026-12-22T22:05:00+00:00",
+"orig": "DXB",
+"dest": "BDS",
+"dep_local": "Tue 15:10",
+"arr_local": "Tue 23:05",
+"minutes": 655,
+"via": [
+"FCO"
+],
+"layovers": [
+"2 hours 55 minutes"
+],
+"flights": [
+"UAE95",
+"ITY1625"
+],
+"airlines": [
+"Emirates",
+"ITA Airways"
+],
+"stops": 1
+},
+"route": "MEL-DXB-FCO-BDS",
+"flights": [
+"UAE409",
+"UAE95",
+"ITY1625"
+],
+"airlines": [
+"Emirates",
+"ITA Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"amalfi|LON": [
+{
+"minutes": 270,
+"orig": "LGW",
+"dest": "FCO",
+"hub": "CDG",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-19T16:35:00+00:00",
+"arr_utc": "2026-12-19T17:50:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Sat 16:35",
+"arr_local": "Sat 18:50",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8407"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T19:24:00+00:00",
+"arr_utc": "2026-12-20T21:05:00+00:00",
+"orig": "CDG",
+"dest": "FCO",
+"dep_local": "Sun 20:24",
+"arr_local": "Sun 22:05",
+"minutes": 101,
+"via": [],
+"layovers": [],
+"flights": [
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium"
+],
+"stops": 0
+},
+"route": "LGW-CDG-FCO",
+"flights": [
+"EZY8407",
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium",
+"easyJet"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 305,
+"orig": "LGW",
+"dest": "NAP",
+"hub": "FCO",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-19T16:40:00+00:00",
+"arr_utc": "2026-12-19T19:10:00+00:00",
+"orig": "LGW",
+"dest": "FCO",
+"dep_local": "Sat 16:40",
+"arr_local": "Sat 20:10",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8329"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T20:45:00+00:00",
+"arr_utc": "2026-12-22T21:45:00+00:00",
+"orig": "FCO",
+"dest": "NAP",
+"dep_local": "Tue 21:45",
+"arr_local": "Tue 22:45",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY1267"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "LGW-FCO-NAP",
+"flights": [
+"EZY8329",
+"ITY1267"
+],
+"airlines": [
+"ITA Airways",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"amalfi|MEL": [
+{
+"minutes": 1355,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:10:00+00:00",
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"orig": "DXB",
+"dest": "FCO",
+"dep_local": "Tue 15:10",
+"arr_local": "Tue 18:50",
+"minutes": 400,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO",
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1365,
+"orig": "MEL",
+"dest": "NAP",
+"hub": "DXB",
+"wait": 130,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T03:50:00+00:00",
+"arr_utc": "2026-12-23T10:15:00+00:00",
+"orig": "DXB",
+"dest": "NAP",
+"dep_local": "Wed 07:50",
+"arr_local": "Wed 11:15",
+"minutes": 385,
+"via": [],
+"layovers": [],
+"flights": [
+"FDB1681"
+],
+"airlines": [
+"FlyDubai"
+],
+"stops": 0
+},
+"route": "MEL-DXB-NAP",
+"flights": [
+"UAE407",
+"FDB1681"
+],
+"airlines": [
+"Emirates",
+"FlyDubai"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1455,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "ATH",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T10:45:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "ATH",
+"dest": "FCO",
+"dep_local": "Wed 12:45",
+"arr_local": "Wed 13:55",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY719"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-FCO",
+"flights": [
+"VOZ7",
+"QTR203",
+"ITY719"
+],
+"airlines": [
+"ITA Airways",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1480,
+"orig": "MEL",
+"dest": "NAP",
+"hub": "ATH",
+"wait": 140,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-18T11:30:00+00:00",
+"arr_utc": "2026-12-18T13:20:00+00:00",
+"orig": "ATH",
+"dest": "NAP",
+"dep_local": "Fri 13:30",
+"arr_local": "Fri 14:20",
+"minutes": 110,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY4154"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-NAP",
+"flights": [
+"VOZ7",
+"QTR203",
+"EZY4154"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"tuscany|LON": [
+{
+"minutes": 260,
+"orig": "LGW",
+"dest": "FLR",
+"hub": "CDG",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T09:05:00+00:00",
+"arr_utc": "2026-12-21T10:10:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Mon 09:05",
+"arr_local": "Mon 11:10",
+"minutes": 65,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY2105"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:40:00+00:00",
+"arr_utc": "2026-12-22T13:25:00+00:00",
+"orig": "CDG",
+"dest": "FLR",
+"dep_local": "Tue 12:40",
+"arr_local": "Tue 14:25",
+"minutes": 105,
+"via": [],
+"layovers": [],
+"flights": [
+"AFR1566"
+],
+"airlines": [
+"Air France"
+],
+"stops": 0
+},
+"route": "LGW-CDG-FLR",
+"flights": [
+"EZY2105",
+"AFR1566"
+],
+"airlines": [
+"Air France",
+"easyJet"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 270,
+"orig": "LGW",
+"dest": "FCO",
+"hub": "CDG",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-19T16:35:00+00:00",
+"arr_utc": "2026-12-19T17:50:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Sat 16:35",
+"arr_local": "Sat 18:50",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8407"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T19:24:00+00:00",
+"arr_utc": "2026-12-20T21:05:00+00:00",
+"orig": "CDG",
+"dest": "FCO",
+"dep_local": "Sun 20:24",
+"arr_local": "Sun 22:05",
+"minutes": 101,
+"via": [],
+"layovers": [],
+"flights": [
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium"
+],
+"stops": 0
+},
+"route": "LGW-CDG-FCO",
+"flights": [
+"EZY8407",
+"EI-HRG"
+],
+"airlines": [
+"ASL Airlines Belgium",
+"easyJet"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 375,
+"orig": "LHR",
+"dest": "PSA",
+"hub": "MAD",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-21T07:30:00+00:00",
+"arr_utc": "2026-12-21T10:00:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Mon 07:30",
+"arr_local": "Mon 11:00",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW458"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T11:35:00+00:00",
+"arr_utc": "2026-12-21T13:45:00+00:00",
+"orig": "MAD",
+"dest": "PSA",
+"dep_local": "Mon 12:35",
+"arr_local": "Mon 14:45",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR9472"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "LHR-MAD-PSA",
+"flights": [
+"BAW458",
+"RYR9472"
+],
+"airlines": [
+"British Airways",
+"Ryanair"
+],
+"fetched": "2026-12-22"
+}
+],
+"tuscany|MEL": [
+{
+"minutes": 1355,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "DXB",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T11:10:00+00:00",
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"orig": "DXB",
+"dest": "FCO",
+"dep_local": "Tue 15:10",
+"arr_local": "Tue 18:50",
+"minutes": 400,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO",
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1455,
+"orig": "MEL",
+"dest": "FCO",
+"hub": "ATH",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T10:45:00+00:00",
+"arr_utc": "2026-12-23T12:55:00+00:00",
+"orig": "ATH",
+"dest": "FCO",
+"dep_local": "Wed 12:45",
+"arr_local": "Wed 13:55",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY719"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-FCO",
+"flights": [
+"VOZ7",
+"QTR203",
+"ITY719"
+],
+"airlines": [
+"ITA Airways",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1515,
+"orig": "MEL",
+"dest": "FLR",
+"hub": "FCO",
+"wait": 90,
+"legA": {
+"orig": "MEL",
+"dest": "FCO",
+"minutes": 1365,
+"arr_utc": "2026-12-23T07:10:00+00:00",
+"dep_utc": "2026-12-21T08:25:00+00:00",
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"SIA208",
+"SIA366"
+],
+"airlines": [
+"Singapore Airlines",
+"Singapore Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T08:40:00+00:00",
+"arr_utc": "2026-12-23T09:40:00+00:00",
+"orig": "FCO",
+"dest": "FLR",
+"dep_local": "Wed 09:40",
+"arr_local": "Wed 10:40",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"ITY1675"
+],
+"airlines": [
+"ITA Airways"
+],
+"stops": 0
+},
+"route": "MEL-SIN-FCO-FLR",
+"flights": [
+"SIA208",
+"SIA366",
+"ITY1675"
+],
+"airlines": [
+"ITA Airways",
+"Singapore Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1565,
+"orig": "MEL",
+"dest": "FLR",
+"hub": "DOH",
+"wait": 155,
+"legA": {
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"arr_utc": "2026-12-21T20:25:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 17:10",
+"arr_local": "Mon 23:25",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR905"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T23:00:00+00:00",
+"arr_utc": "2026-12-23T08:15:00+00:00",
+"orig": "DOH",
+"dest": "FLR",
+"dep_local": "Wed 02:00",
+"arr_local": "Wed 09:15",
+"minutes": 555,
+"via": [
+"BCN"
+],
+"layovers": [
+"25 minutes"
+],
+"flights": [
+"QTR137",
+"VLG6070"
+],
+"airlines": [
+"Qatar Airways",
+"Vueling Airlines"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BCN-FLR",
+"flights": [
+"QTR905",
+"QTR137",
+"VLG6070"
+],
+"airlines": [
+"Qatar Airways",
+"Vueling Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1665,
+"orig": "MEL",
+"dest": "PSA",
+"hub": "MUC",
+"wait": 184,
+"legA": {
+"dep_utc": "2026-12-22T12:40:00+00:00",
+"arr_utc": "2026-12-23T12:25:00+00:00",
+"orig": "MEL",
+"dest": "MUC",
+"dep_local": "Tue 23:40",
+"arr_local": "Wed 13:25",
+"minutes": 1425,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 30 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR57"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-24T15:29:00+00:00",
+"arr_utc": "2026-12-24T16:25:00+00:00",
+"orig": "MUC",
+"dest": "PSA",
+"dep_local": "Thu 16:29",
+"arr_local": "Thu 17:25",
+"minutes": 56,
+"via": [],
+"layovers": [],
+"flights": [
+"BOH211"
+],
+"airlines": [
+"AirBohemia \"Bohemia\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MUC-PSA",
+"flights": [
+"VOZ7",
+"QTR57",
+"BOH211"
+],
+"airlines": [
+"AirBohemia \"Bohemia\"",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1665,
+"orig": "MEL",
+"dest": "PSA",
+"hub": "MUC",
+"wait": 184,
+"legA": {
+"dep_utc": "2026-12-22T12:40:00+00:00",
+"arr_utc": "2026-12-23T12:25:00+00:00",
+"orig": "MEL",
+"dest": "MUC",
+"dep_local": "Tue 23:40",
+"arr_local": "Wed 13:25",
+"minutes": 1425,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 30 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR57"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-24T15:29:00+00:00",
+"arr_utc": "2026-12-24T16:25:00+00:00",
+"orig": "MUC",
+"dest": "PSA",
+"dep_local": "Thu 16:29",
+"arr_local": "Thu 17:25",
+"minutes": 56,
+"via": [],
+"layovers": [],
+"flights": [
+"BOH211"
+],
+"airlines": [
+"AirBohemia \"Bohemia\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MUC-PSA",
+"flights": [
+"VOZ7",
+"QTR57",
+"BOH211"
+],
+"airlines": [
+"AirBohemia \"Bohemia\"",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"sardinia|LON": [
+{
+"minutes": 294,
+"orig": "LHR",
+"dest": "CAG",
+"hub": "FCO",
+"wait": 91,
+"legA": {
+"dep_utc": "2026-12-21T13:15:00+00:00",
+"arr_utc": "2026-12-21T15:55:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Mon 13:15",
+"arr_local": "Mon 16:55",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW556"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T17:26:00+00:00",
+"arr_utc": "2026-12-21T18:09:00+00:00",
+"orig": "FCO",
+"dest": "CAG",
+"dep_local": "Mon 18:26",
+"arr_local": "Mon 19:09",
+"minutes": 43,
+"via": [],
+"layovers": [],
+"flights": [
+"MSA780"
+],
+"airlines": [
+"Poste Air Cargo"
+],
+"stops": 0
+},
+"route": "LHR-FCO-CAG",
+"flights": [
+"BAW556",
+"MSA780"
+],
+"airlines": [
+"British Airways",
+"Poste Air Cargo"
+],
+"fetched": "2026-12-22"
+}
+],
+"sardinia|MEL": [
+{
+"minutes": 1515,
+"orig": "MEL",
+"dest": "CAG",
+"hub": "FCO",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "FCO",
+"minutes": 1355,
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 55 minutes"
+],
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-20T19:25:00+00:00",
+"arr_utc": "2026-12-20T20:30:00+00:00",
+"orig": "FCO",
+"dest": "CAG",
+"dep_local": "Sun 20:25",
+"arr_local": "Sun 21:30",
+"minutes": 65,
+"via": [],
+"layovers": [],
+"flights": [
+"MSA786"
+],
+"airlines": [
+"Poste Air Cargo"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO-CAG",
+"flights": [
+"UAE409",
+"UAE95",
+"MSA786"
+],
+"airlines": [
+"Emirates",
+"Poste Air Cargo"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1610,
+"orig": "MEL",
+"dest": "CAG",
+"hub": "FCO",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-22T14:20:00+00:00",
+"arr_utc": "2026-12-22T15:30:00+00:00",
+"orig": "FCO",
+"dest": "CAG",
+"dep_local": "Tue 15:20",
+"arr_local": "Tue 16:30",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"AEZ2339"
+],
+"airlines": [
+"Aeroitalia"
+],
+"stops": 0
+},
+"route": "MEL-DOH-FCO-CAG",
+"flights": [
+"VOZ7",
+"QTR131",
+"AEZ2339"
+],
+"airlines": [
+"Aeroitalia",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"split|LON": [
+{
+"minutes": 340,
+"orig": "LGW",
+"dest": "SPU",
+"hub": "FCO",
+"wait": 125,
+"legA": {
+"dep_utc": "2026-12-21T12:25:00+00:00",
+"arr_utc": "2026-12-21T14:55:00+00:00",
+"orig": "LGW",
+"dest": "FCO",
+"dep_local": "Mon 12:25",
+"arr_local": "Mon 15:55",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8325"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T17:00:00+00:00",
+"arr_utc": "2026-12-22T18:05:00+00:00",
+"orig": "FCO",
+"dest": "SPU",
+"dep_local": "Tue 18:00",
+"arr_local": "Tue 19:05",
+"minutes": 65,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN381"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "LGW-FCO-SPU",
+"flights": [
+"EZY8325",
+"CTN381"
+],
+"airlines": [
+"Croatia Airlines",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"split|MEL": [
+{
+"minutes": 1525,
+"orig": "MEL",
+"dest": "SPU",
+"hub": "IST",
+"wait": 135,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1260,
+"arr_utc": "2026-12-22T16:15:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"UAE409",
+"THY765"
+],
+"airlines": [
+"Emirates",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-22T18:30:00+00:00",
+"arr_utc": "2026-12-22T20:40:00+00:00",
+"orig": "IST",
+"dest": "SPU",
+"dep_local": "Tue 21:30",
+"arr_local": "Tue 21:40",
+"minutes": 130,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN4353"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DXB-IST-SPU",
+"flights": [
+"UAE409",
+"THY765",
+"CTN4353"
+],
+"airlines": [
+"Croatia Airlines",
+"Emirates",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1655,
+"orig": "MEL",
+"dest": "SPU",
+"hub": "FRA",
+"wait": 130,
+"legA": {
+"dep_utc": "2026-12-23T05:55:00+00:00",
+"arr_utc": "2026-12-24T05:40:00+00:00",
+"orig": "MEL",
+"dest": "FRA",
+"dep_local": "Wed 16:55",
+"arr_local": "Thu 06:40",
+"minutes": 1425,
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hour 50 minutes"
+],
+"flights": [
+"QFA37",
+"SIA26"
+],
+"airlines": [
+"Qantas",
+"Singapore Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-24T07:50:00+00:00",
+"arr_utc": "2026-12-24T09:30:00+00:00",
+"orig": "FRA",
+"dest": "SPU",
+"dep_local": "Thu 08:50",
+"arr_local": "Thu 10:30",
+"minutes": 100,
+"via": [],
+"layovers": [],
+"flights": [
+"OCN912"
+],
+"airlines": [
+"Discover"
+],
+"stops": 0
+},
+"route": "MEL-SIN-FRA-SPU",
+"flights": [
+"QFA37",
+"SIA26",
+"OCN912"
+],
+"airlines": [
+"Discover",
+"Qantas",
+"Singapore Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"dubrovnik|LON": [
+{
+"minutes": 345,
+"orig": "LHR",
+"dest": "DBV",
+"hub": "FCO",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-20T09:55:00+00:00",
+"arr_utc": "2026-12-20T12:35:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Sun 09:55",
+"arr_local": "Sun 13:35",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW552"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T15:40:00+00:00",
+"orig": "FCO",
+"dest": "DBV",
+"dep_local": "Sun 15:30",
+"arr_local": "Sun 16:40",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "LHR-FCO-DBV",
+"flights": [
+"BAW552",
+"CTN385"
+],
+"airlines": [
+"British Airways",
+"Croatia Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"dubrovnik|MEL": [
+{
+"minutes": 1620,
+"orig": "MEL",
+"dest": "DBV",
+"hub": "FCO",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T15:40:00+00:00",
+"orig": "FCO",
+"dest": "DBV",
+"dep_local": "Sun 15:30",
+"arr_local": "Sun 16:40",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-FCO-DBV",
+"flights": [
+"VOZ7",
+"QTR131",
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1620,
+"orig": "MEL",
+"dest": "DBV",
+"hub": "FCO",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T15:40:00+00:00",
+"orig": "FCO",
+"dest": "DBV",
+"dep_local": "Sun 15:30",
+"arr_local": "Sun 16:40",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-FCO-DBV",
+"flights": [
+"VOZ7",
+"QTR131",
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"montenegro|LON": [
+{
+"minutes": 305,
+"orig": "LGW",
+"dest": "TGD",
+"hub": "CDG",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T10:00:00+00:00",
+"arr_utc": "2026-12-21T11:10:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Mon 10:00",
+"arr_local": "Mon 12:10",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"AFR1705"
+],
+"airlines": [
+"Air France"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T12:40:00+00:00",
+"arr_utc": "2026-12-22T15:05:00+00:00",
+"orig": "CDG",
+"dest": "TGD",
+"dep_local": "Tue 13:40",
+"arr_local": "Tue 16:05",
+"minutes": 145,
+"via": [],
+"layovers": [],
+"flights": [
+"MNE325"
+],
+"airlines": [
+"Air Montenegro"
+],
+"stops": 0
+},
+"route": "LGW-CDG-TGD",
+"flights": [
+"AFR1705",
+"MNE325"
+],
+"airlines": [
+"Air France",
+"Air Montenegro"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 345,
+"orig": "LHR",
+"dest": "DBV",
+"hub": "FCO",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-20T09:55:00+00:00",
+"arr_utc": "2026-12-20T12:35:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Sun 09:55",
+"arr_local": "Sun 13:35",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW552"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T15:40:00+00:00",
+"orig": "FCO",
+"dest": "DBV",
+"dep_local": "Sun 15:30",
+"arr_local": "Sun 16:40",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "LHR-FCO-DBV",
+"flights": [
+"BAW552",
+"CTN385"
+],
+"airlines": [
+"British Airways",
+"Croatia Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 450,
+"orig": "LHR",
+"dest": "TIV",
+"hub": "IST",
+"wait": 105,
+"legA": {
+"dep_utc": "2026-12-19T07:00:00+00:00",
+"arr_utc": "2026-12-19T10:55:00+00:00",
+"orig": "LHR",
+"dest": "IST",
+"dep_local": "Sat 07:00",
+"arr_local": "Sat 13:55",
+"minutes": 235,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW676"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-19T12:40:00+00:00",
+"arr_utc": "2026-12-19T14:30:00+00:00",
+"orig": "IST",
+"dest": "TIV",
+"dep_local": "Sat 15:40",
+"arr_local": "Sat 15:30",
+"minutes": 110,
+"via": [],
+"layovers": [],
+"flights": [
+"MNE401"
+],
+"airlines": [
+"Air Montenegro"
+],
+"stops": 0
+},
+"route": "LHR-IST-TIV",
+"flights": [
+"BAW676",
+"MNE401"
+],
+"airlines": [
+"Air Montenegro",
+"British Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"montenegro|MEL": [
+{
+"minutes": 1495,
+"orig": "MEL",
+"dest": "TGD",
+"hub": "DOH",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T04:25:00+00:00",
+"arr_utc": "2026-12-23T13:35:00+00:00",
+"orig": "DOH",
+"dest": "TGD",
+"dep_local": "Wed 07:25",
+"arr_local": "Wed 14:35",
+"minutes": 550,
+"via": [
+"BEG"
+],
+"layovers": [
+"2 hours 45 minutes"
+],
+"flights": [
+"QTR231",
+"ASL662"
+],
+"airlines": [
+"Air Serbia",
+"Qatar Airways"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BEG-TGD",
+"flights": [
+"VOZ7",
+"QTR231",
+"ASL662"
+],
+"airlines": [
+"Air Serbia",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1500,
+"orig": "MEL",
+"dest": "TIV",
+"hub": "DOH",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T04:25:00+00:00",
+"arr_utc": "2026-12-23T13:40:00+00:00",
+"orig": "DOH",
+"dest": "TIV",
+"dep_local": "Wed 07:25",
+"arr_local": "Wed 14:40",
+"minutes": 555,
+"via": [
+"BEG"
+],
+"layovers": [
+"2 hours 45 minutes"
+],
+"flights": [
+"QTR231",
+"ASL682"
+],
+"airlines": [
+"Air Serbia",
+"Qatar Airways"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BEG-TIV",
+"flights": [
+"VOZ7",
+"QTR231",
+"ASL682"
+],
+"airlines": [
+"Air Serbia",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1505,
+"orig": "MEL",
+"dest": "TGD",
+"hub": "IST",
+"wait": 105,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1285,
+"arr_utc": "2026-12-23T03:35:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"QTR905",
+"THY781"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T05:20:00+00:00",
+"arr_utc": "2026-12-23T07:15:00+00:00",
+"orig": "IST",
+"dest": "TGD",
+"dep_local": "Wed 08:20",
+"arr_local": "Wed 08:15",
+"minutes": 115,
+"via": [],
+"layovers": [],
+"flights": [
+"THY1085"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-TGD",
+"flights": [
+"QTR905",
+"THY781",
+"THY1085"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1550,
+"orig": "MEL",
+"dest": "TIV",
+"hub": "IST",
+"wait": 200,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1240,
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Virgin Australia",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-19T12:40:00+00:00",
+"arr_utc": "2026-12-19T14:30:00+00:00",
+"orig": "IST",
+"dest": "TIV",
+"dep_local": "Sat 15:40",
+"arr_local": "Sat 15:30",
+"minutes": 110,
+"via": [],
+"layovers": [],
+"flights": [
+"MNE401"
+],
+"airlines": [
+"Air Montenegro"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-TIV",
+"flights": [
+"VOZ7",
+"QTR239",
+"MNE401"
+],
+"airlines": [
+"Air Montenegro",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1620,
+"orig": "MEL",
+"dest": "DBV",
+"hub": "FCO",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T15:40:00+00:00",
+"orig": "FCO",
+"dest": "DBV",
+"dep_local": "Sun 15:30",
+"arr_local": "Sun 16:40",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-FCO-DBV",
+"flights": [
+"VOZ7",
+"QTR131",
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1620,
+"orig": "MEL",
+"dest": "DBV",
+"hub": "FCO",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "MEL",
+"dest": "FCO",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:30",
+"minutes": 1430,
+"via": [
+"DOH"
+],
+"layovers": [
+"3 hours 35 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR131"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-20T14:30:00+00:00",
+"arr_utc": "2026-12-20T15:40:00+00:00",
+"orig": "FCO",
+"dest": "DBV",
+"dep_local": "Sun 15:30",
+"arr_local": "Sun 16:40",
+"minutes": 70,
+"via": [],
+"layovers": [],
+"flights": [
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-FCO-DBV",
+"flights": [
+"VOZ7",
+"QTR131",
+"CTN385"
+],
+"airlines": [
+"Croatia Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"albania|LON": [
+{
+"minutes": 345,
+"orig": "LHR",
+"dest": "TIA",
+"hub": "FCO",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-20T16:05:00+00:00",
+"arr_utc": "2026-12-20T18:45:00+00:00",
+"orig": "LHR",
+"dest": "FCO",
+"dep_local": "Sun 16:05",
+"arr_local": "Sun 19:45",
+"minutes": 160,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW560"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T20:20:00+00:00",
+"arr_utc": "2026-12-22T21:50:00+00:00",
+"orig": "FCO",
+"dest": "TIA",
+"dep_local": "Tue 21:20",
+"arr_local": "Tue 22:50",
+"minutes": 90,
+"via": [],
+"layovers": [],
+"flights": [
+"WMT5014"
+],
+"airlines": [
+"Wizz Air Malta"
+],
+"stops": 0
+},
+"route": "LHR-FCO-TIA",
+"flights": [
+"BAW560",
+"WMT5014"
+],
+"airlines": [
+"British Airways",
+"Wizz Air Malta"
+],
+"fetched": "2026-12-22"
+}
+],
+"albania|MEL": [
+{
+"minutes": 1375,
+"orig": "MEL",
+"dest": "TIA",
+"hub": "DXB",
+"wait": 160,
+"legA": {
+"dep_utc": "2026-12-21T11:30:00+00:00",
+"arr_utc": "2026-12-22T01:40:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Mon 22:30",
+"arr_local": "Tue 05:40",
+"minutes": 850,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE407"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T04:20:00+00:00",
+"arr_utc": "2026-12-23T10:25:00+00:00",
+"orig": "DXB",
+"dest": "TIA",
+"dep_local": "Wed 08:20",
+"arr_local": "Wed 11:25",
+"minutes": 365,
+"via": [],
+"layovers": [],
+"flights": [
+"FDB745"
+],
+"airlines": [
+"FlyDubai"
+],
+"stops": 0
+},
+"route": "MEL-DXB-TIA",
+"flights": [
+"UAE407",
+"FDB745"
+],
+"airlines": [
+"Emirates",
+"FlyDubai"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1490,
+"orig": "MEL",
+"dest": "TIA",
+"hub": "IST",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1285,
+"arr_utc": "2026-12-23T03:35:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 20 minutes"
+],
+"flights": [
+"QTR905",
+"THY781"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T05:10:00+00:00",
+"arr_utc": "2026-12-23T07:00:00+00:00",
+"orig": "IST",
+"dest": "TIA",
+"dep_local": "Wed 08:10",
+"arr_local": "Wed 08:00",
+"minutes": 110,
+"via": [],
+"layovers": [],
+"flights": [
+"THY1073"
+],
+"airlines": [
+"Turkish Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-TIA",
+"flights": [
+"QTR905",
+"THY781",
+"THY1073"
+],
+"airlines": [
+"Qatar Airways",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"kefalonia|LON": [
+{
+"minutes": 420,
+"orig": "LHR",
+"dest": "EFL",
+"hub": "ATH",
+"wait": 130,
+"legA": {
+"dep_utc": "2026-12-23T08:15:00+00:00",
+"arr_utc": "2026-12-23T12:05:00+00:00",
+"orig": "LHR",
+"dest": "ATH",
+"dep_local": "Wed 08:15",
+"arr_local": "Wed 14:05",
+"minutes": 230,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW632"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T14:15:00+00:00",
+"arr_utc": "2026-12-24T15:15:00+00:00",
+"orig": "ATH",
+"dest": "EFL",
+"dep_local": "Thu 16:15",
+"arr_local": "Thu 17:15",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"SEH260"
+],
+"airlines": [
+"Sky Express"
+],
+"stops": 0
+},
+"route": "LHR-ATH-EFL",
+"flights": [
+"BAW632",
+"SEH260"
+],
+"airlines": [
+"British Airways",
+"Sky Express"
+],
+"fetched": "2026-12-22"
+}
+],
+"kefalonia|MEL": [
+{
+"minutes": 1430,
+"orig": "MEL",
+"dest": "EFL",
+"hub": "ATH",
+"wait": 125,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:15:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "ATH",
+"dest": "EFL",
+"dep_local": "Mon 13:15",
+"arr_local": "Mon 14:30",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"OAL292"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-EFL",
+"flights": [
+"VOZ7",
+"QTR203",
+"OAL292"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1430,
+"orig": "MEL",
+"dest": "EFL",
+"hub": "ATH",
+"wait": 125,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-21T11:15:00+00:00",
+"arr_utc": "2026-12-21T12:30:00+00:00",
+"orig": "ATH",
+"dest": "EFL",
+"dep_local": "Mon 13:15",
+"arr_local": "Mon 14:30",
+"minutes": 75,
+"via": [],
+"layovers": [],
+"flights": [
+"OAL292"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-EFL",
+"flights": [
+"VOZ7",
+"QTR203",
+"OAL292"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"mani|LON": [
+{
+"minutes": 336,
+"orig": "LHR",
+"dest": "ATH",
+"hub": "CDG",
+"wait": 107,
+"legA": {
+"dep_utc": "2026-12-21T06:20:00+00:00",
+"arr_utc": "2026-12-21T07:40:00+00:00",
+"orig": "LHR",
+"dest": "CDG",
+"dep_local": "Mon 06:20",
+"arr_local": "Mon 08:40",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"AFR1381"
+],
+"airlines": [
+"Air France"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-19T09:27:00+00:00",
+"arr_utc": "2026-12-19T11:56:00+00:00",
+"orig": "CDG",
+"dest": "ATH",
+"dep_local": "Sat 10:27",
+"arr_local": "Sat 13:56",
+"minutes": 149,
+"via": [],
+"layovers": [],
+"flights": [
+"FDX4630"
+],
+"airlines": [
+"FedEx"
+],
+"stops": 0
+},
+"route": "LHR-CDG-ATH",
+"flights": [
+"AFR1381",
+"FDX4630"
+],
+"airlines": [
+"Air France",
+"FedEx"
+],
+"fetched": "2026-12-22"
+}
+],
+"mani|MEL": [
+{
+"minutes": 1335,
+"orig": "MEL",
+"dest": "ATH",
+"hub": "SIN",
+"wait": 150,
+"legA": {
+"dep_utc": "2026-12-21T08:25:00+00:00",
+"arr_utc": "2026-12-21T16:15:00+00:00",
+"orig": "MEL",
+"dest": "SIN",
+"dep_local": "Mon 19:25",
+"arr_local": "Tue 00:15",
+"minutes": 470,
+"via": [],
+"layovers": [],
+"flights": [
+"SIA208"
+],
+"airlines": [
+"Singapore Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T18:45:00+00:00",
+"arr_utc": "2026-12-21T06:40:00+00:00",
+"orig": "SIN",
+"dest": "ATH",
+"dep_local": "Mon 02:45",
+"arr_local": "Mon 08:40",
+"minutes": 715,
+"via": [],
+"layovers": [],
+"flights": [
+"TGW50"
+],
+"airlines": [
+"Scoot"
+],
+"stops": 0
+},
+"route": "MEL-SIN-ATH",
+"flights": [
+"SIA208",
+"TGW50"
+],
+"airlines": [
+"Scoot",
+"Singapore Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1406,
+"orig": "MEL",
+"dest": "ATH",
+"hub": "IST",
+"wait": 120,
+"legA": {
+"orig": "MEL",
+"dest": "IST",
+"minutes": 1240,
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 40 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR239"
+],
+"airlines": [
+"Virgin Australia",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-22T11:20:00+00:00",
+"arr_utc": "2026-12-22T12:06:00+00:00",
+"orig": "IST",
+"dest": "ATH",
+"dep_local": "Tue 14:20",
+"arr_local": "Tue 14:06",
+"minutes": 46,
+"via": [],
+"layovers": [],
+"flights": [
+"AAN181"
+],
+"airlines": [
+"Unknown Owner"
+],
+"stops": 0
+},
+"route": "MEL-DOH-IST-ATH",
+"flights": [
+"VOZ7",
+"QTR239",
+"AAN181"
+],
+"airlines": [
+"Qatar Airways",
+"Unknown Owner",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"seville|LON": [
+{
+"minutes": 279,
+"orig": "LHR",
+"dest": "AGP",
+"hub": "MAD",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T07:30:00+00:00",
+"arr_utc": "2026-12-21T10:00:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Mon 07:30",
+"arr_local": "Mon 11:00",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW458"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T11:40:00+00:00",
+"arr_utc": "2026-12-24T12:09:00+00:00",
+"orig": "MAD",
+"dest": "AGP",
+"dep_local": "Thu 12:40",
+"arr_local": "Thu 13:09",
+"minutes": 29,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"route": "LHR-MAD-AGP",
+"flights": [
+"BAW458",
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 283,
+"orig": "LHR",
+"dest": "SVQ",
+"hub": "MAD",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-20T13:20:00+00:00",
+"arr_utc": "2026-12-20T15:50:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Sun 13:20",
+"arr_local": "Sun 16:50",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW464"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-18T17:24:00+00:00",
+"arr_utc": "2026-12-18T18:03:00+00:00",
+"orig": "MAD",
+"dest": "SVQ",
+"dep_local": "Fri 18:24",
+"arr_local": "Fri 19:03",
+"minutes": 39,
+"via": [],
+"layovers": [],
+"flights": [
+"VJH728"
+],
+"airlines": [
+"VistaJet \"VISTA GERMANY\""
+],
+"stops": 0
+},
+"route": "LHR-MAD-SVQ",
+"flights": [
+"BAW464",
+"VJH728"
+],
+"airlines": [
+"British Airways",
+"VistaJet \"VISTA GERMANY\""
+],
+"fetched": "2026-12-22"
+}
+],
+"seville|MEL": [
+{
+"minutes": 1435,
+"orig": "MEL",
+"dest": "AGP",
+"hub": "DOH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T12:35:00+00:00",
+"orig": "DOH",
+"dest": "AGP",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 13:35",
+"minutes": 470,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR155"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-AGP",
+"flights": [
+"VOZ7",
+"QTR155"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1525,
+"orig": "MEL",
+"dest": "SVQ",
+"hub": "DOH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"arr_utc": "2026-12-21T20:25:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 17:10",
+"arr_local": "Mon 23:25",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR905"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T22:15:00+00:00",
+"arr_utc": "2026-12-23T07:35:00+00:00",
+"orig": "DOH",
+"dest": "SVQ",
+"dep_local": "Wed 01:15",
+"arr_local": "Wed 08:35",
+"minutes": 560,
+"via": [
+"MAD"
+],
+"layovers": [
+"35 minutes"
+],
+"flights": [
+"QTR147",
+"IBE605"
+],
+"airlines": [
+"Iberia",
+"Qatar Airways"
+],
+"stops": 1
+},
+"route": "MEL-DOH-MAD-SVQ",
+"flights": [
+"QTR905",
+"QTR147",
+"IBE605"
+],
+"airlines": [
+"Iberia",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1537,
+"orig": "MEL",
+"dest": "SVQ",
+"hub": "MAD",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1415,
+"arr_utc": "2026-12-23T05:45:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"QTR905",
+"QTR147"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-18T07:20:00+00:00",
+"arr_utc": "2026-12-18T07:47:00+00:00",
+"orig": "MAD",
+"dest": "SVQ",
+"dep_local": "Fri 08:20",
+"arr_local": "Fri 08:47",
+"minutes": 27,
+"via": [],
+"layovers": [],
+"flights": [
+"TAY1VQ"
+],
+"airlines": [
+"ASL Airlines Belgium"
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-SVQ",
+"flights": [
+"QTR905",
+"QTR147",
+"TAY1VQ"
+],
+"airlines": [
+"ASL Airlines Belgium",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1556,
+"orig": "MEL",
+"dest": "AGP",
+"hub": "MAD",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1415,
+"arr_utc": "2026-12-23T05:45:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"QTR905",
+"QTR147"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T07:20:00+00:00",
+"arr_utc": "2026-12-21T08:06:00+00:00",
+"orig": "MAD",
+"dest": "AGP",
+"dep_local": "Mon 08:20",
+"arr_local": "Mon 09:06",
+"minutes": 46,
+"via": [],
+"layovers": [],
+"flights": [
+"PAV651"
+],
+"airlines": [
+"Proair-Charter-Transport GmbH \"Brilliant\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-AGP",
+"flights": [
+"QTR905",
+"QTR147",
+"PAV651"
+],
+"airlines": [
+"Proair-Charter-Transport GmbH \"Brilliant\"",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"ronda|LON": [
+{
+"minutes": 279,
+"orig": "LHR",
+"dest": "AGP",
+"hub": "MAD",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T07:30:00+00:00",
+"arr_utc": "2026-12-21T10:00:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Mon 07:30",
+"arr_local": "Mon 11:00",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW458"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T11:40:00+00:00",
+"arr_utc": "2026-12-24T12:09:00+00:00",
+"orig": "MAD",
+"dest": "AGP",
+"dep_local": "Thu 12:40",
+"arr_local": "Thu 13:09",
+"minutes": 29,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"route": "LHR-MAD-AGP",
+"flights": [
+"BAW458",
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"ronda|MEL": [
+{
+"minutes": 1435,
+"orig": "MEL",
+"dest": "AGP",
+"hub": "DOH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T12:35:00+00:00",
+"orig": "DOH",
+"dest": "AGP",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 13:35",
+"minutes": 470,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR155"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-AGP",
+"flights": [
+"VOZ7",
+"QTR155"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1556,
+"orig": "MEL",
+"dest": "AGP",
+"hub": "MAD",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1415,
+"arr_utc": "2026-12-23T05:45:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"QTR905",
+"QTR147"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T07:20:00+00:00",
+"arr_utc": "2026-12-21T08:06:00+00:00",
+"orig": "MAD",
+"dest": "AGP",
+"dep_local": "Mon 08:20",
+"arr_local": "Mon 09:06",
+"minutes": 46,
+"via": [],
+"layovers": [],
+"flights": [
+"PAV651"
+],
+"airlines": [
+"Proair-Charter-Transport GmbH \"Brilliant\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-AGP",
+"flights": [
+"QTR905",
+"QTR147",
+"PAV651"
+],
+"airlines": [
+"Proair-Charter-Transport GmbH \"Brilliant\"",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"granada|LON": [
+{
+"minutes": 279,
+"orig": "LHR",
+"dest": "AGP",
+"hub": "MAD",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T07:30:00+00:00",
+"arr_utc": "2026-12-21T10:00:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Mon 07:30",
+"arr_local": "Mon 11:00",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW458"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T11:40:00+00:00",
+"arr_utc": "2026-12-24T12:09:00+00:00",
+"orig": "MAD",
+"dest": "AGP",
+"dep_local": "Thu 12:40",
+"arr_local": "Thu 13:09",
+"minutes": 29,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"route": "LHR-MAD-AGP",
+"flights": [
+"BAW458",
+"BAW422"
+],
+"airlines": [
+"British Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 310,
+"orig": "LGW",
+"dest": "GRX",
+"hub": "BCN",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-21T16:00:00+00:00",
+"arr_utc": "2026-12-21T18:05:00+00:00",
+"orig": "LGW",
+"dest": "BCN",
+"dep_local": "Mon 16:00",
+"arr_local": "Mon 19:05",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8057"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T19:40:00+00:00",
+"arr_utc": "2026-12-21T21:10:00+00:00",
+"orig": "BCN",
+"dest": "GRX",
+"dep_local": "Mon 20:40",
+"arr_local": "Mon 22:10",
+"minutes": 90,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG1114"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0
+},
+"route": "LGW-BCN-GRX",
+"flights": [
+"EZY8057",
+"VLG1114"
+],
+"airlines": [
+"Vueling Airlines",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"granada|MEL": [
+{
+"minutes": 1435,
+"orig": "MEL",
+"dest": "AGP",
+"hub": "DOH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T04:45:00+00:00",
+"arr_utc": "2026-12-21T12:35:00+00:00",
+"orig": "DOH",
+"dest": "AGP",
+"dep_local": "Mon 07:45",
+"arr_local": "Mon 13:35",
+"minutes": 470,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR155"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-AGP",
+"flights": [
+"VOZ7",
+"QTR155"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1556,
+"orig": "MEL",
+"dest": "AGP",
+"hub": "MAD",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1415,
+"arr_utc": "2026-12-23T05:45:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hours 50 minutes"
+],
+"flights": [
+"QTR905",
+"QTR147"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-21T07:20:00+00:00",
+"arr_utc": "2026-12-21T08:06:00+00:00",
+"orig": "MAD",
+"dest": "AGP",
+"dep_local": "Mon 08:20",
+"arr_local": "Mon 09:06",
+"minutes": 46,
+"via": [],
+"layovers": [],
+"flights": [
+"PAV651"
+],
+"airlines": [
+"Proair-Charter-Transport GmbH \"Brilliant\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-AGP",
+"flights": [
+"QTR905",
+"QTR147",
+"PAV651"
+],
+"airlines": [
+"Proair-Charter-Transport GmbH \"Brilliant\"",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1575,
+"orig": "MEL",
+"dest": "GRX",
+"hub": "DOH",
+"wait": 145,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T05:20:00+00:00",
+"arr_utc": "2026-12-23T14:55:00+00:00",
+"orig": "DOH",
+"dest": "GRX",
+"dep_local": "Wed 08:20",
+"arr_local": "Wed 15:55",
+"minutes": 575,
+"via": [
+"BCN"
+],
+"layovers": [
+"1 hour"
+],
+"flights": [
+"QTR145",
+"VLG1112"
+],
+"airlines": [
+"Qatar Airways",
+"Vueling Airlines"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BCN-GRX",
+"flights": [
+"VOZ7",
+"QTR145",
+"VLG1112"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia",
+"Vueling Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1625,
+"orig": "MEL",
+"dest": "GRX",
+"hub": "BCN",
+"wait": 95,
+"legA": {
+"orig": "MEL",
+"dest": "BCN",
+"minutes": 1435,
+"arr_utc": "2026-12-23T06:05:00+00:00",
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 35 minutes"
+],
+"flights": [
+"QTR905",
+"QTR137"
+],
+"airlines": [
+"Qatar Airways",
+"Qatar Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-23T07:40:00+00:00",
+"arr_utc": "2026-12-23T09:15:00+00:00",
+"orig": "BCN",
+"dest": "GRX",
+"dep_local": "Wed 08:40",
+"arr_local": "Wed 10:15",
+"minutes": 95,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG1106"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-BCN-GRX",
+"flights": [
+"QTR905",
+"QTR137",
+"VLG1106"
+],
+"airlines": [
+"Qatar Airways",
+"Vueling Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"valencia|LON": [
+{
+"minutes": 290,
+"orig": "LHR",
+"dest": "VLC",
+"hub": "CDG",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T17:35:00+00:00",
+"arr_utc": "2026-12-21T18:55:00+00:00",
+"orig": "LHR",
+"dest": "CDG",
+"dep_local": "Mon 17:35",
+"arr_local": "Mon 19:55",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"AFR1281"
+],
+"airlines": [
+"Air France"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T20:25:00+00:00",
+"arr_utc": "2026-12-22T22:25:00+00:00",
+"orig": "CDG",
+"dest": "VLC",
+"dep_local": "Tue 21:25",
+"arr_local": "Tue 23:25",
+"minutes": 120,
+"via": [],
+"layovers": [],
+"flights": [
+"HOP1492"
+],
+"airlines": [
+"HOP!"
+],
+"stops": 0
+},
+"route": "LHR-CDG-VLC",
+"flights": [
+"AFR1281",
+"HOP1492"
+],
+"airlines": [
+"Air France",
+"HOP!"
+],
+"fetched": "2026-12-22"
+}
+],
+"valencia|MEL": [
+{
+"minutes": 1555,
+"orig": "MEL",
+"dest": "VLC",
+"hub": "DOH",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-21T06:10:00+00:00",
+"arr_utc": "2026-12-21T20:25:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 17:10",
+"arr_local": "Mon 23:25",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR905"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T22:15:00+00:00",
+"arr_utc": "2026-12-23T08:05:00+00:00",
+"orig": "DOH",
+"dest": "VLC",
+"dep_local": "Wed 01:15",
+"arr_local": "Wed 09:05",
+"minutes": 590,
+"via": [
+"MAD"
+],
+"layovers": [
+"1 hour 15 minutes"
+],
+"flights": [
+"QTR147",
+"ANE1079"
+],
+"airlines": [
+"Air Nostrum",
+"Qatar Airways"
+],
+"stops": 1
+},
+"route": "MEL-DOH-MAD-VLC",
+"flights": [
+"QTR905",
+"QTR147",
+"ANE1079"
+],
+"airlines": [
+"Air Nostrum",
+"Qatar Airways"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1590,
+"orig": "MEL",
+"dest": "VLC",
+"hub": "FCO",
+"wait": 110,
+"legA": {
+"orig": "MEL",
+"dest": "FCO",
+"minutes": 1355,
+"arr_utc": "2026-12-22T17:50:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 55 minutes"
+],
+"flights": [
+"UAE409",
+"UAE95"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-22T19:40:00+00:00",
+"arr_utc": "2026-12-22T21:45:00+00:00",
+"orig": "FCO",
+"dest": "VLC",
+"dep_local": "Tue 20:40",
+"arr_local": "Tue 22:45",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"RYR999"
+],
+"airlines": [
+"Ryanair"
+],
+"stops": 0
+},
+"route": "MEL-DXB-FCO-VLC",
+"flights": [
+"UAE409",
+"UAE95",
+"RYR999"
+],
+"airlines": [
+"Emirates",
+"Ryanair"
+],
+"fetched": "2026-12-22"
+}
+],
+"mallorca|LON": [
+{
+"minutes": 244,
+"orig": "LGW",
+"dest": "PMI",
+"hub": "BCN",
+"wait": 91,
+"legA": {
+"dep_utc": "2026-12-19T13:10:00+00:00",
+"arr_utc": "2026-12-19T15:15:00+00:00",
+"orig": "LGW",
+"dest": "BCN",
+"dep_local": "Sat 13:10",
+"arr_local": "Sat 16:15",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"VLG7607"
+],
+"airlines": [
+"Vueling Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T16:46:00+00:00",
+"arr_utc": "2026-12-21T17:14:00+00:00",
+"orig": "BCN",
+"dest": "PMI",
+"dep_local": "Mon 17:46",
+"arr_local": "Mon 18:14",
+"minutes": 28,
+"via": [],
+"layovers": [],
+"flights": [
+"NJE624D"
+],
+"airlines": [
+"NetJets Europe \"Fraction\""
+],
+"stops": 0
+},
+"route": "LGW-BCN-PMI",
+"flights": [
+"VLG7607",
+"NJE624D"
+],
+"airlines": [
+"NetJets Europe \"Fraction\"",
+"Vueling Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"mallorca|MEL": [
+{
+"minutes": 1510,
+"orig": "MEL",
+"dest": "PMI",
+"hub": "DOH",
+"wait": 145,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T05:20:00+00:00",
+"arr_utc": "2026-12-23T13:50:00+00:00",
+"orig": "DOH",
+"dest": "PMI",
+"dep_local": "Wed 08:20",
+"arr_local": "Wed 14:50",
+"minutes": 510,
+"via": [
+"BCN"
+],
+"layovers": [
+"35 minutes"
+],
+"flights": [
+"QTR145",
+"VLG3928"
+],
+"airlines": [
+"Qatar Airways",
+"Vueling Airlines"
+],
+"stops": 1
+},
+"route": "MEL-DOH-BCN-PMI",
+"flights": [
+"VOZ7",
+"QTR145",
+"VLG3928"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia",
+"Vueling Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1522,
+"orig": "MEL",
+"dest": "PMI",
+"hub": "BCN",
+"wait": 94,
+"legA": {
+"orig": "MEL",
+"dest": "BCN",
+"minutes": 1396,
+"arr_utc": "2026-12-20T06:21:00+00:00",
+"dep_utc": "2026-12-21T07:05:00+00:00",
+"via": [
+"AUH"
+],
+"layovers": [
+"1 hours 57 minutes"
+],
+"flights": [
+"ETD461",
+"ETD111"
+],
+"airlines": [
+"Etihad Airways",
+"Etihad Airways"
+]
+},
+"legB": {
+"dep_utc": "2026-12-18T07:55:00+00:00",
+"arr_utc": "2026-12-18T08:27:00+00:00",
+"orig": "BCN",
+"dest": "PMI",
+"dep_local": "Fri 08:55",
+"arr_local": "Fri 09:27",
+"minutes": 32,
+"via": [],
+"layovers": [],
+"flights": [
+"EC-JRP"
+],
+"airlines": [
+"Swiftair"
+],
+"stops": 0
+},
+"route": "MEL-AUH-BCN-PMI",
+"flights": [
+"ETD461",
+"ETD111",
+"EC-JRP"
+],
+"airlines": [
+"Etihad Airways",
+"Swiftair"
+],
+"fetched": "2026-12-22"
+}
+],
+"algarve|LON": [
+{
+"minutes": 289,
+"orig": "LHR",
+"dest": "FAO",
+"hub": "MAD",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T10:45:00+00:00",
+"arr_utc": "2026-12-21T13:15:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Mon 10:45",
+"arr_local": "Mon 14:15",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"IBE714"
+],
+"airlines": [
+"Iberia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-18T14:45:00+00:00",
+"arr_utc": "2026-12-18T15:34:00+00:00",
+"orig": "MAD",
+"dest": "FAO",
+"dep_local": "Fri 15:45",
+"arr_local": "Fri 15:34",
+"minutes": 49,
+"via": [],
+"layovers": [],
+"flights": [
+"SUA4R"
+],
+"airlines": [
+"Silesia Air \"\""
+],
+"stops": 0
+},
+"route": "LHR-MAD-FAO",
+"flights": [
+"IBE714",
+"SUA4R"
+],
+"airlines": [
+"Iberia",
+"Silesia Air \"\""
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 292,
+"orig": "LHR",
+"dest": "LIS",
+"hub": "MAD",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-20T10:05:00+00:00",
+"arr_utc": "2026-12-20T12:35:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Sun 10:05",
+"arr_local": "Sun 13:35",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW462"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T14:09:00+00:00",
+"arr_utc": "2026-12-24T14:57:00+00:00",
+"orig": "MAD",
+"dest": "LIS",
+"dep_local": "Thu 15:09",
+"arr_local": "Thu 14:57",
+"minutes": 48,
+"via": [],
+"layovers": [],
+"flights": [
+"BCS232P"
+],
+"airlines": [
+"European Air Transport"
+],
+"stops": 0
+},
+"route": "LHR-MAD-LIS",
+"flights": [
+"BAW462",
+"BCS232P"
+],
+"airlines": [
+"British Airways",
+"European Air Transport"
+],
+"fetched": "2026-12-22"
+}
+],
+"algarve|MEL": [
+{
+"minutes": 1445,
+"orig": "MEL",
+"dest": "LIS",
+"hub": "DOH",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-19T04:35:00+00:00",
+"arr_utc": "2026-12-19T12:45:00+00:00",
+"orig": "DOH",
+"dest": "LIS",
+"dep_local": "Sat 07:35",
+"arr_local": "Sat 12:45",
+"minutes": 490,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR341"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-LIS",
+"flights": [
+"VOZ7",
+"QTR341"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1595,
+"orig": "MEL",
+"dest": "LIS",
+"hub": "MAD",
+"wait": 90,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1420,
+"arr_utc": "2026-12-23T18:55:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 30 minutes"
+],
+"flights": [
+"UAE409",
+"UAE143"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-19T20:25:00+00:00",
+"arr_utc": "2026-12-19T21:50:00+00:00",
+"orig": "MAD",
+"dest": "LIS",
+"dep_local": "Sat 21:25",
+"arr_local": "Sat 21:50",
+"minutes": 85,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY7646"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"route": "MEL-DXB-MAD-LIS",
+"flights": [
+"UAE409",
+"UAE143",
+"EZY7646"
+],
+"airlines": [
+"Emirates",
+"easyJet"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1614,
+"orig": "MEL",
+"dest": "FAO",
+"hub": "MAD",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "MEL",
+"dest": "MAD",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:50",
+"minutes": 1450,
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR149"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-18T14:45:00+00:00",
+"arr_utc": "2026-12-18T15:34:00+00:00",
+"orig": "MAD",
+"dest": "FAO",
+"dep_local": "Fri 15:45",
+"arr_local": "Fri 15:34",
+"minutes": 49,
+"via": [],
+"layovers": [],
+"flights": [
+"SUA4R"
+],
+"airlines": [
+"Silesia Air \"\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-FAO",
+"flights": [
+"VOZ7",
+"QTR149",
+"SUA4R"
+],
+"airlines": [
+"Qatar Airways",
+"Silesia Air \"\"",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1614,
+"orig": "MEL",
+"dest": "FAO",
+"hub": "MAD",
+"wait": 115,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T12:50:00+00:00",
+"orig": "MEL",
+"dest": "MAD",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 13:50",
+"minutes": 1450,
+"via": [
+"DOH"
+],
+"layovers": [
+"2 hours 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR149"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-18T14:45:00+00:00",
+"arr_utc": "2026-12-18T15:34:00+00:00",
+"orig": "MAD",
+"dest": "FAO",
+"dep_local": "Fri 15:45",
+"arr_local": "Fri 15:34",
+"minutes": 49,
+"via": [],
+"layovers": [],
+"flights": [
+"SUA4R"
+],
+"airlines": [
+"Silesia Air \"\""
+],
+"stops": 0
+},
+"route": "MEL-DOH-MAD-FAO",
+"flights": [
+"VOZ7",
+"QTR149",
+"SUA4R"
+],
+"airlines": [
+"Qatar Airways",
+"Silesia Air \"\"",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+}
+],
+"alentejo|LON": [
+{
+"minutes": 292,
+"orig": "LHR",
+"dest": "LIS",
+"hub": "MAD",
+"wait": 94,
+"legA": {
+"dep_utc": "2026-12-20T10:05:00+00:00",
+"arr_utc": "2026-12-20T12:35:00+00:00",
+"orig": "LHR",
+"dest": "MAD",
+"dep_local": "Sun 10:05",
+"arr_local": "Sun 13:35",
+"minutes": 150,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW462"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T14:09:00+00:00",
+"arr_utc": "2026-12-24T14:57:00+00:00",
+"orig": "MAD",
+"dest": "LIS",
+"dep_local": "Thu 15:09",
+"arr_local": "Thu 14:57",
+"minutes": 48,
+"via": [],
+"layovers": [],
+"flights": [
+"BCS232P"
+],
+"airlines": [
+"European Air Transport"
+],
+"stops": 0
+},
+"route": "LHR-MAD-LIS",
+"flights": [
+"BAW462",
+"BCS232P"
+],
+"airlines": [
+"British Airways",
+"European Air Transport"
+],
+"fetched": "2026-12-22"
+}
+],
+"alentejo|MEL": [
+{
+"minutes": 1445,
+"orig": "MEL",
+"dest": "LIS",
+"hub": "DOH",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-19T04:35:00+00:00",
+"arr_utc": "2026-12-19T12:45:00+00:00",
+"orig": "DOH",
+"dest": "LIS",
+"dep_local": "Sat 07:35",
+"arr_local": "Sat 12:45",
+"minutes": 490,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR341"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-LIS",
+"flights": [
+"VOZ7",
+"QTR341"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1595,
+"orig": "MEL",
+"dest": "LIS",
+"hub": "MAD",
+"wait": 90,
+"legA": {
+"orig": "MEL",
+"dest": "MAD",
+"minutes": 1420,
+"arr_utc": "2026-12-23T18:55:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 30 minutes"
+],
+"flights": [
+"UAE409",
+"UAE143"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-19T20:25:00+00:00",
+"arr_utc": "2026-12-19T21:50:00+00:00",
+"orig": "MAD",
+"dest": "LIS",
+"dep_local": "Sat 21:25",
+"arr_local": "Sat 21:50",
+"minutes": 85,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY7646"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"route": "MEL-DXB-MAD-LIS",
+"flights": [
+"UAE409",
+"UAE143",
+"EZY7646"
+],
+"airlines": [
+"Emirates",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"provence|LON": [
+{
+"minutes": 246,
+"orig": "LHR",
+"dest": "MRS",
+"hub": "CDG",
+"wait": 127,
+"legA": {
+"dep_utc": "2026-12-17T21:34:00+00:00",
+"arr_utc": "2026-12-17T22:31:00+00:00",
+"orig": "LHR",
+"dest": "CDG",
+"dep_local": "Thu 21:34",
+"arr_local": "Thu 23:31",
+"minutes": 57,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL504"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-19T00:38:00+00:00",
+"arr_utc": "2026-12-19T01:40:00+00:00",
+"orig": "CDG",
+"dest": "MRS",
+"dep_local": "Sat 01:38",
+"arr_local": "Sat 02:40",
+"minutes": 62,
+"via": [],
+"layovers": [],
+"flights": [
+"F-HIQI"
+],
+"airlines": [
+"ASL Airlines France"
+],
+"stops": 0
+},
+"route": "LHR-CDG-MRS",
+"flights": [
+"KAL504",
+"F-HIQI"
+],
+"airlines": [
+"ASL Airlines France",
+"Korean Air"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 260,
+"orig": "LGW",
+"dest": "NCE",
+"hub": "CDG",
+"wait": 98,
+"legA": {
+"dep_utc": "2026-12-19T12:05:00+00:00",
+"arr_utc": "2026-12-19T13:25:00+00:00",
+"orig": "LGW",
+"dest": "CDG",
+"dep_local": "Sat 12:05",
+"arr_local": "Sat 14:25",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"EZY8405"
+],
+"airlines": [
+"easyJet"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T15:03:00+00:00",
+"arr_utc": "2026-12-23T16:25:00+00:00",
+"orig": "CDG",
+"dest": "NCE",
+"dep_local": "Wed 16:03",
+"arr_local": "Wed 17:25",
+"minutes": 82,
+"via": [],
+"layovers": [],
+"flights": [
+"VJT691"
+],
+"airlines": [
+"VistaJet \"Vista\""
+],
+"stops": 0
+},
+"route": "LGW-CDG-NCE",
+"flights": [
+"EZY8405",
+"VJT691"
+],
+"airlines": [
+"VistaJet \"Vista\"",
+"easyJet"
+],
+"fetched": "2026-12-22"
+}
+],
+"provence|MEL": [
+{
+"minutes": 1415,
+"orig": "MEL",
+"dest": "NCE",
+"hub": "DOH",
+"wait": 180,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T05:55:00+00:00",
+"arr_utc": "2026-12-22T12:15:00+00:00",
+"orig": "DOH",
+"dest": "NCE",
+"dep_local": "Tue 08:55",
+"arr_local": "Tue 13:15",
+"minutes": 380,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR55"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-NCE",
+"flights": [
+"VOZ7",
+"QTR55"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1485,
+"orig": "MEL",
+"dest": "NCE",
+"hub": "ATH",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-20T12:40:00+00:00",
+"arr_utc": "2026-12-21T09:10:00+00:00",
+"orig": "MEL",
+"dest": "ATH",
+"dep_local": "Sun 23:40",
+"arr_local": "Mon 11:10",
+"minutes": 1230,
+"via": [
+"DOH"
+],
+"layovers": [
+"1 hour 25 minutes"
+],
+"flights": [
+"VOZ7",
+"QTR203"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T10:50:00+00:00",
+"arr_utc": "2026-12-23T13:25:00+00:00",
+"orig": "ATH",
+"dest": "NCE",
+"dep_local": "Wed 12:50",
+"arr_local": "Wed 14:25",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"AEE690"
+],
+"airlines": [
+"Aegean Airlines"
+],
+"stops": 0
+},
+"route": "MEL-DOH-ATH-NCE",
+"flights": [
+"VOZ7",
+"QTR203",
+"AEE690"
+],
+"airlines": [
+"Aegean Airlines",
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1525,
+"orig": "MEL",
+"dest": "MRS",
+"hub": "DXB",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"arr_utc": "2026-12-22T09:15:00+00:00",
+"orig": "MEL",
+"dest": "DXB",
+"dep_local": "Tue 06:15",
+"arr_local": "Tue 13:15",
+"minutes": 840,
+"via": [],
+"layovers": [],
+"flights": [
+"UAE409"
+],
+"airlines": [
+"Emirates"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T10:45:00+00:00",
+"arr_utc": "2026-12-22T20:40:00+00:00",
+"orig": "DXB",
+"dest": "MRS",
+"dep_local": "Tue 14:45",
+"arr_local": "Tue 21:40",
+"minutes": 595,
+"via": [
+"CDG"
+],
+"layovers": [
+"40 minutes"
+],
+"flights": [
+"UAE75",
+"AFR7344"
+],
+"airlines": [
+"Air France",
+"Emirates"
+],
+"stops": 1
+},
+"route": "MEL-DXB-CDG-MRS",
+"flights": [
+"UAE409",
+"UAE75",
+"AFR7344"
+],
+"airlines": [
+"Air France",
+"Emirates"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1600,
+"orig": "MEL",
+"dest": "MRS",
+"hub": "CDG",
+"wait": 120,
+"legA": {
+"orig": "MEL",
+"dest": "CDG",
+"minutes": 1390,
+"arr_utc": "2026-12-23T18:25:00+00:00",
+"dep_utc": "2026-12-21T19:15:00+00:00",
+"via": [
+"DXB"
+],
+"layovers": [
+"1 hours 30 minutes"
+],
+"flights": [
+"UAE409",
+"UAE75"
+],
+"airlines": [
+"Emirates",
+"Emirates"
+]
+},
+"legB": {
+"dep_utc": "2026-12-22T20:25:00+00:00",
+"arr_utc": "2026-12-22T21:55:00+00:00",
+"orig": "CDG",
+"dest": "MRS",
+"dep_local": "Tue 21:25",
+"arr_local": "Tue 22:55",
+"minutes": 90,
+"via": [],
+"layovers": [],
+"flights": [
+"AFR7346"
+],
+"airlines": [
+"Air France"
+],
+"stops": 0
+},
+"route": "MEL-DXB-CDG-MRS",
+"flights": [
+"UAE409",
+"UAE75",
+"AFR7346"
+],
+"airlines": [
+"Air France",
+"Emirates"
+],
+"fetched": "2026-12-22"
+}
+],
+"tunis|LON": [
+{
+"minutes": 309,
+"orig": "LHR",
+"dest": "TUN",
+"hub": "CDG",
+"wait": 134,
+"legA": {
+"dep_utc": "2026-12-17T21:34:00+00:00",
+"arr_utc": "2026-12-17T22:31:00+00:00",
+"orig": "LHR",
+"dest": "CDG",
+"dep_local": "Thu 21:34",
+"arr_local": "Thu 23:31",
+"minutes": 57,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL504"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-24T00:45:00+00:00",
+"arr_utc": "2026-12-24T02:43:00+00:00",
+"orig": "CDG",
+"dest": "TUN",
+"dep_local": "Thu 01:45",
+"arr_local": "Thu 03:43",
+"minutes": 118,
+"via": [],
+"layovers": [],
+"flights": [
+"TAR2723"
+],
+"airlines": [
+"Tunisair"
+],
+"stops": 0
+},
+"route": "LHR-CDG-TUN",
+"flights": [
+"KAL504",
+"TAR2723"
+],
+"airlines": [
+"Korean Air",
+"Tunisair"
+],
+"fetched": "2026-12-22"
+}
+],
+"tunis|MEL": [
+{
+"minutes": 1435,
+"orig": "MEL",
+"dest": "TUN",
+"hub": "DOH",
+"wait": 195,
+"legA": {
+"dep_utc": "2026-12-21T12:40:00+00:00",
+"arr_utc": "2026-12-22T02:55:00+00:00",
+"orig": "MEL",
+"dest": "DOH",
+"dep_local": "Mon 23:40",
+"arr_local": "Tue 05:55",
+"minutes": 855,
+"via": [],
+"layovers": [],
+"flights": [
+"VOZ7"
+],
+"airlines": [
+"Virgin Australia"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T06:10:00+00:00",
+"arr_utc": "2026-12-23T12:35:00+00:00",
+"orig": "DOH",
+"dest": "TUN",
+"dep_local": "Wed 09:10",
+"arr_local": "Wed 13:35",
+"minutes": 385,
+"via": [],
+"layovers": [],
+"flights": [
+"QTR1399"
+],
+"airlines": [
+"Qatar Airways"
+],
+"stops": 0
+},
+"route": "MEL-DOH-TUN",
+"flights": [
+"VOZ7",
+"QTR1399"
+],
+"airlines": [
+"Qatar Airways",
+"Virgin Australia"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1515,
+"orig": "MEL",
+"dest": "TUN",
+"hub": "IST",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-20T11:35:00+00:00",
+"arr_utc": "2026-12-21T08:10:00+00:00",
+"orig": "MEL",
+"dest": "IST",
+"dep_local": "Sun 22:35",
+"arr_local": "Mon 11:10",
+"minutes": 1235,
+"via": [
+"SIN"
+],
+"layovers": [
+"1 hour 5 minutes"
+],
+"flights": [
+"TGW39",
+"THY23"
+],
+"airlines": [
+"Scoot",
+"Turkish Airlines"
+],
+"stops": 1
+},
+"legB": {
+"dep_utc": "2026-12-23T09:50:00+00:00",
+"arr_utc": "2026-12-23T12:50:00+00:00",
+"orig": "IST",
+"dest": "TUN",
+"dep_local": "Wed 12:50",
+"arr_local": "Wed 13:50",
+"minutes": 180,
+"via": [],
+"layovers": [],
+"flights": [
+"LBT641"
+],
+"airlines": [
+"Nouvel Air Tunisie"
+],
+"stops": 0
+},
+"route": "MEL-SIN-IST-TUN",
+"flights": [
+"TGW39",
+"THY23",
+"LBT641"
+],
+"airlines": [
+"Nouvel Air Tunisie",
+"Scoot",
+"Turkish Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"setouchi|LON": [
+{
+"minutes": 980,
+"orig": "LHR",
+"dest": "TAK",
+"hub": "ICN",
+"wait": 150,
+"legA": {
+"dep_utc": "2026-12-21T14:30:00+00:00",
+"arr_utc": "2026-12-22T02:40:00+00:00",
+"orig": "LHR",
+"dest": "ICN",
+"dep_local": "Mon 14:30",
+"arr_local": "Tue 11:40",
+"minutes": 730,
+"via": [],
+"layovers": [],
+"flights": [
+"VIR208"
+],
+"airlines": [
+"Virgin Atlantic"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T05:10:00+00:00",
+"arr_utc": "2026-12-23T06:50:00+00:00",
+"orig": "ICN",
+"dest": "TAK",
+"dep_local": "Wed 14:10",
+"arr_local": "Wed 15:50",
+"minutes": 100,
+"via": [],
+"layovers": [],
+"flights": [
+"JNA299"
+],
+"airlines": [
+"Jin Air"
+],
+"stops": 0
+},
+"route": "LHR-ICN-TAK",
+"flights": [
+"VIR208",
+"JNA299"
+],
+"airlines": [
+"Jin Air",
+"Virgin Atlantic"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1005,
+"orig": "LHR",
+"dest": "OKJ",
+"hub": "HND",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T11:40:00+00:00",
+"arr_utc": "2026-12-22T01:25:00+00:00",
+"orig": "LHR",
+"dest": "HND",
+"dep_local": "Mon 11:40",
+"arr_local": "Tue 10:25",
+"minutes": 825,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW5"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T03:05:00+00:00",
+"arr_utc": "2026-12-23T04:25:00+00:00",
+"orig": "HND",
+"dest": "OKJ",
+"dep_local": "Wed 12:05",
+"arr_local": "Wed 13:25",
+"minutes": 80,
+"via": [],
+"layovers": [],
+"flights": [
+"AKX655"
+],
+"airlines": [
+"ANA Wings"
+],
+"stops": 0
+},
+"route": "LHR-HND-OKJ",
+"flights": [
+"BAW5",
+"AKX655"
+],
+"airlines": [
+"ANA Wings",
+"British Airways"
+],
+"fetched": "2026-12-22"
+}
+],
+"setouchi|MEL": [
+{
+"minutes": 780,
+"orig": "MEL",
+"dest": "TAK",
+"hub": "TPE",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-20T12:20:00+00:00",
+"arr_utc": "2026-12-20T21:30:00+00:00",
+"orig": "MEL",
+"dest": "TPE",
+"dep_local": "Sun 23:20",
+"arr_local": "Mon 05:30",
+"minutes": 550,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL58"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-17T23:00:00+00:00",
+"arr_utc": "2026-12-18T01:20:00+00:00",
+"orig": "TPE",
+"dest": "TAK",
+"dep_local": "Fri 07:00",
+"arr_local": "Fri 10:20",
+"minutes": 140,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL278"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"route": "MEL-TPE-TAK",
+"flights": [
+"CAL58",
+"CAL278"
+],
+"airlines": [
+"China Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 885,
+"orig": "MEL",
+"dest": "OKJ",
+"hub": "ICN",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-20T11:00:00+00:00",
+"arr_utc": "2026-12-20T22:35:00+00:00",
+"orig": "MEL",
+"dest": "ICN",
+"dep_local": "Sun 22:00",
+"arr_local": "Mon 07:35",
+"minutes": 695,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL410"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T00:05:00+00:00",
+"arr_utc": "2026-12-22T01:45:00+00:00",
+"orig": "ICN",
+"dest": "OKJ",
+"dep_local": "Tue 09:05",
+"arr_local": "Tue 10:45",
+"minutes": 100,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL2185"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"route": "MEL-ICN-OKJ",
+"flights": [
+"KAL410",
+"KAL2185"
+],
+"airlines": [
+"Korean Air"
+],
+"fetched": "2026-12-22"
+}
+],
+"kyushu|LON": [
+{
+"minutes": 900,
+"orig": "LGW",
+"dest": "FUK",
+"hub": "PVG",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T17:00:00+00:00",
+"arr_utc": "2026-12-22T04:25:00+00:00",
+"orig": "LGW",
+"dest": "PVG",
+"dep_local": "Mon 17:00",
+"arr_local": "Tue 12:25",
+"minutes": 685,
+"via": [],
+"layovers": [],
+"flights": [
+"CES214"
+],
+"airlines": [
+"China Eastern"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T06:05:00+00:00",
+"arr_utc": "2026-12-23T08:00:00+00:00",
+"orig": "PVG",
+"dest": "FUK",
+"dep_local": "Wed 14:05",
+"arr_local": "Wed 17:00",
+"minutes": 115,
+"via": [],
+"layovers": [],
+"flights": [
+"CQH6537"
+],
+"airlines": [
+"Spring Airlines"
+],
+"stops": 0
+},
+"route": "LGW-PVG-FUK",
+"flights": [
+"CES214",
+"CQH6537"
+],
+"airlines": [
+"China Eastern",
+"Spring Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 940,
+"orig": "LHR",
+"dest": "KMJ",
+"hub": "ICN",
+"wait": 95,
+"legA": {
+"dep_utc": "2026-12-21T17:40:00+00:00",
+"arr_utc": "2026-12-22T06:10:00+00:00",
+"orig": "LHR",
+"dest": "ICN",
+"dep_local": "Mon 17:40",
+"arr_local": "Tue 15:10",
+"minutes": 750,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL910"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T07:45:00+00:00",
+"arr_utc": "2026-12-23T09:20:00+00:00",
+"orig": "ICN",
+"dest": "KMJ",
+"dep_local": "Wed 16:45",
+"arr_local": "Wed 18:20",
+"minutes": 95,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL2155"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"route": "LHR-ICN-KMJ",
+"flights": [
+"KAL910",
+"KAL2155"
+],
+"airlines": [
+"Korean Air"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1030,
+"orig": "LHR",
+"dest": "OIT",
+"hub": "HND",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-21T11:40:00+00:00",
+"arr_utc": "2026-12-22T01:25:00+00:00",
+"orig": "LHR",
+"dest": "HND",
+"dep_local": "Mon 11:40",
+"arr_local": "Tue 10:25",
+"minutes": 825,
+"via": [],
+"layovers": [],
+"flights": [
+"BAW5"
+],
+"airlines": [
+"British Airways"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T03:05:00+00:00",
+"arr_utc": "2026-12-23T04:50:00+00:00",
+"orig": "HND",
+"dest": "OIT",
+"dep_local": "Wed 12:05",
+"arr_local": "Wed 13:50",
+"minutes": 105,
+"via": [],
+"layovers": [],
+"flights": [
+"JAL665"
+],
+"airlines": [
+"Japan Airlines"
+],
+"stops": 0
+},
+"route": "LHR-HND-OIT",
+"flights": [
+"BAW5",
+"JAL665"
+],
+"airlines": [
+"British Airways",
+"Japan Airlines"
+],
+"fetched": "2026-12-22"
+}
+],
+"kyushu|MEL": [
+{
+"minutes": 795,
+"orig": "MEL",
+"dest": "KMJ",
+"hub": "TPE",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:20:00+00:00",
+"arr_utc": "2026-12-20T21:30:00+00:00",
+"orig": "MEL",
+"dest": "TPE",
+"dep_local": "Sun 23:20",
+"arr_local": "Mon 05:30",
+"minutes": 550,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL58"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T23:30:00+00:00",
+"arr_utc": "2026-12-23T01:35:00+00:00",
+"orig": "TPE",
+"dest": "KMJ",
+"dep_local": "Wed 07:30",
+"arr_local": "Wed 10:35",
+"minutes": 125,
+"via": [],
+"layovers": [],
+"flights": [
+"SJX846"
+],
+"airlines": [
+"Starlux"
+],
+"stops": 0
+},
+"route": "MEL-TPE-KMJ",
+"flights": [
+"CAL58",
+"SJX846"
+],
+"airlines": [
+"China Airlines",
+"Starlux"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 820,
+"orig": "MEL",
+"dest": "FUK",
+"hub": "HKG",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-21T13:45:00+00:00",
+"arr_utc": "2026-12-21T22:45:00+00:00",
+"orig": "MEL",
+"dest": "HKG",
+"dep_local": "Tue 00:45",
+"arr_local": "Tue 06:45",
+"minutes": 540,
+"via": [],
+"layovers": [],
+"flights": [
+"CPA178"
+],
+"airlines": [
+"Cathay Pacific"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T00:15:00+00:00",
+"arr_utc": "2026-12-23T03:25:00+00:00",
+"orig": "HKG",
+"dest": "FUK",
+"dep_local": "Wed 08:15",
+"arr_local": "Wed 12:25",
+"minutes": 190,
+"via": [],
+"layovers": [],
+"flights": [
+"CRK638"
+],
+"airlines": [
+"Hong Kong Airlines"
+],
+"stops": 0
+},
+"route": "MEL-HKG-FUK",
+"flights": [
+"CPA178",
+"CRK638"
+],
+"airlines": [
+"Cathay Pacific",
+"Hong Kong Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 890,
+"orig": "MEL",
+"dest": "OIT",
+"hub": "ICN",
+"wait": 100,
+"legA": {
+"dep_utc": "2026-12-20T11:00:00+00:00",
+"arr_utc": "2026-12-20T22:35:00+00:00",
+"orig": "MEL",
+"dest": "ICN",
+"dep_local": "Sun 22:00",
+"arr_local": "Mon 07:35",
+"minutes": 695,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL410"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T00:15:00+00:00",
+"arr_utc": "2026-12-23T01:50:00+00:00",
+"orig": "ICN",
+"dest": "OIT",
+"dep_local": "Wed 09:15",
+"arr_local": "Wed 10:50",
+"minutes": 95,
+"via": [],
+"layovers": [],
+"flights": [
+"KAL2177"
+],
+"airlines": [
+"Korean Air"
+],
+"stops": 0
+},
+"route": "MEL-ICN-OIT",
+"flights": [
+"KAL410",
+"KAL2177"
+],
+"airlines": [
+"Korean Air"
+],
+"fetched": "2026-12-22"
+}
+],
+"takayama|LON": [
+{
+"minutes": 905,
+"orig": "LHR",
+"dest": "NGO",
+"hub": "PVG",
+"wait": 90,
+"legA": {
+"dep_utc": "2026-12-19T12:30:00+00:00",
+"arr_utc": "2026-12-19T23:45:00+00:00",
+"orig": "LHR",
+"dest": "PVG",
+"dep_local": "Sat 12:30",
+"arr_local": "Sun 07:45",
+"minutes": 675,
+"via": [],
+"layovers": [],
+"flights": [
+"CES216"
+],
+"airlines": [
+"China Eastern"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-22T01:15:00+00:00",
+"arr_utc": "2026-12-22T03:35:00+00:00",
+"orig": "PVG",
+"dest": "NGO",
+"dep_local": "Tue 09:15",
+"arr_local": "Tue 12:35",
+"minutes": 140,
+"via": [],
+"layovers": [],
+"flights": [
+"CES529"
+],
+"airlines": [
+"China Eastern"
+],
+"stops": 0
+},
+"route": "LHR-PVG-NGO",
+"flights": [
+"CES216",
+"CES529"
+],
+"airlines": [
+"China Eastern"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 1000,
+"orig": "LHR",
+"dest": "TOY",
+"hub": "HND",
+"wait": 105,
+"legA": {
+"dep_utc": "2026-12-21T19:00:00+00:00",
+"arr_utc": "2026-12-22T08:55:00+00:00",
+"orig": "LHR",
+"dest": "HND",
+"dep_local": "Mon 19:00",
+"arr_local": "Tue 17:55",
+"minutes": 835,
+"via": [],
+"layovers": [],
+"flights": [
+"ANA212"
+],
+"airlines": [
+"All Nippon"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-23T10:40:00+00:00",
+"arr_utc": "2026-12-23T11:40:00+00:00",
+"orig": "HND",
+"dest": "TOY",
+"dep_local": "Wed 19:40",
+"arr_local": "Wed 20:40",
+"minutes": 60,
+"via": [],
+"layovers": [],
+"flights": [
+"AKX321"
+],
+"airlines": [
+"ANA Wings"
+],
+"stops": 0
+},
+"route": "LHR-HND-TOY",
+"flights": [
+"ANA212",
+"AKX321"
+],
+"airlines": [
+"ANA Wings",
+"All Nippon"
+],
+"fetched": "2026-12-22"
+}
+],
+"takayama|MEL": [
+{
+"minutes": 825,
+"orig": "MEL",
+"dest": "NGO",
+"hub": "TPE",
+"wait": 120,
+"legA": {
+"dep_utc": "2026-12-20T12:20:00+00:00",
+"arr_utc": "2026-12-20T21:30:00+00:00",
+"orig": "MEL",
+"dest": "TPE",
+"dep_local": "Sun 23:20",
+"arr_local": "Mon 05:30",
+"minutes": 550,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL58"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-21T23:30:00+00:00",
+"arr_utc": "2026-12-22T02:05:00+00:00",
+"orig": "TPE",
+"dest": "NGO",
+"dep_local": "Tue 07:30",
+"arr_local": "Tue 11:05",
+"minutes": 155,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL5314"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"route": "MEL-TPE-NGO",
+"flights": [
+"CAL58",
+"CAL5314"
+],
+"airlines": [
+"China Airlines"
+],
+"fetched": "2026-12-22"
+},
+{
+"minutes": 835,
+"orig": "MEL",
+"dest": "TOY",
+"hub": "TPE",
+"wait": 110,
+"legA": {
+"dep_utc": "2026-12-20T12:20:00+00:00",
+"arr_utc": "2026-12-20T21:30:00+00:00",
+"orig": "MEL",
+"dest": "TPE",
+"dep_local": "Sun 23:20",
+"arr_local": "Mon 05:30",
+"minutes": 550,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL58"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"legB": {
+"dep_utc": "2026-12-20T23:20:00+00:00",
+"arr_utc": "2026-12-21T02:15:00+00:00",
+"orig": "TPE",
+"dest": "TOY",
+"dep_local": "Mon 07:20",
+"arr_local": "Mon 11:15",
+"minutes": 175,
+"via": [],
+"layovers": [],
+"flights": [
+"CAL170"
+],
+"airlines": [
+"China Airlines"
+],
+"stops": 0
+},
+"route": "MEL-TPE-TOY",
+"flights": [
+"CAL58",
+"CAL170"
+],
+"airlines": [
+"China Airlines"
+],
+"fetched": "2026-12-22"
+}
+]
+}
+}

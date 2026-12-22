@@ -294,12 +294,12 @@
     "note": "Country level."
    },
    {
-    "area": "Crete \u2013 Heraklion coast",
+    "area": "Crete – Heraklion coast",
     "level": 1,
     "note": "Country level."
    },
    {
-    "area": "Crete \u2013 Chania",
+    "area": "Crete – Chania",
     "level": 1,
     "note": "Country level."
    },
@@ -338,7 +338,7 @@
   "conflicts": "All evidence is WebSearch result summaries (allowed_domains smartraveller.gov.au, searched 21 Dec 2026), not the pages themselves. No conflicting levels seen."
  },
  {
-  "country": "Turkey (T\u00fcrkiye)",
+  "country": "Turkey (Türkiye)",
   "overall_level": 2,
   "overall_wording": "Exercise a high degree of caution",
   "update_date": "04 Dec 2026",
@@ -350,12 +350,12 @@
     "note": "Country level; far from Syrian border and Hakkari/Sirnak."
    },
    {
-    "area": "Ka\u015f / Kalkan",
+    "area": "Kaş / Kalkan",
     "level": 2,
     "note": "Country level; far from Syrian border and Hakkari/Sirnak."
    },
    {
-    "area": "Fethiye / \u00d6l\u00fcdeniz",
+    "area": "Fethiye / Ölüdeniz",
     "level": 2,
     "note": "Country level; far from Syrian border and Hakkari/Sirnak."
    },
@@ -365,7 +365,7 @@
     "note": "Country level; far from Syrian border and Hakkari/Sirnak."
    },
    {
-    "area": "Cappadocia (G\u00f6reme)",
+    "area": "Cappadocia (Göreme)",
     "level": 2,
     "note": "Country level; far from Syrian border and Hakkari/Sirnak."
    }
@@ -470,7 +470,7 @@
    "https://www.smartraveller.gov.au/destinations"
   ],
   "confidence": "high",
-  "conflicts": "All evidence is WebSearch result summaries (allowed_domains smartraveller.gov.au, searched 21 Dec 2026), not the pages themselves. A Schengen info page listed Spain among destinations with no travel advice \u2014 contradicts the Spain advisory; likely stale/template error."
+  "conflicts": "All evidence is WebSearch result summaries (allowed_domains smartraveller.gov.au, searched 21 Dec 2026), not the pages themselves. A Schengen info page listed Spain among destinations with no travel advice — contradicts the Spain advisory; likely stale/template error."
  },
  {
   "country": "Portugal (Madeira)",
@@ -579,12 +579,12 @@
   "overall_level": 1,
   "overall_wording": "Exercise normal safety precautions",
   "update_date": "05 Dec 2026",
-  "regional_level3_4": "Level 4 'Do not travel': Rubavu district incl. Gisenyi. Level 3 'Reconsider': within 10 km of the DRC border (incl. parts of Rusizi district). Rwanda\u2013Burundi land border closed.",
+  "regional_level3_4": "Level 4 'Do not travel': Rubavu district incl. Gisenyi. Level 3 'Reconsider': within 10 km of the DRC border (incl. parts of Rusizi district). Rwanda–Burundi land border closed.",
   "areas": [
    {
     "area": "Volcanoes NP (Musanze)",
     "level": null,
-    "note": "UNRESOLVED: the park adjoins the DRC border (Virunga volcanoes) and the adjacent Rubavu district is Level 4, so parts of the park/trekking area may fall inside the Level 3 '10 km from DRC border' zone; results do not say whether the park is in or out. Page separately warns of rebel-attack risk in the park, advises organised tours only, permit needed, military escort possible. Musanze town and the Kigali\u2013Musanze road are not named in any Level 3/4 zone. Check map on live page."
+    "note": "UNRESOLVED: the park adjoins the DRC border (Virunga volcanoes) and the adjacent Rubavu district is Level 4, so parts of the park/trekking area may fall inside the Level 3 '10 km from DRC border' zone; results do not say whether the park is in or out. Page separately warns of rebel-attack risk in the park, advises organised tours only, permit needed, military escort possible. Musanze town and the Kigali–Musanze road are not named in any Level 3/4 zone. Check map on live page."
    }
   ],
   "sources": [
@@ -599,7 +599,7 @@
   "country": "South Africa",
   "overall_level": 2,
   "overall_wording": "Exercise a high degree of caution",
-  "update_date": "05 Dec 2026 (page 'still current' 19\u201321 Dec 2026)",
+  "update_date": "05 Dec 2026 (page 'still current' 19–21 Dec 2026)",
   "regional_level3_4": "None at Level 3/4 found.",
   "areas": [
    {
@@ -787,16 +787,16 @@
   "conflicts": "All evidence is WebSearch result summaries (allowed_domains smartraveller.gov.au, searched 21 Dec 2026), not the pages themselves. No conflicting levels seen."
  },
  {
-  "country": "France (R\u00e9union)",
+  "country": "France (Réunion)",
   "overall_level": null,
   "overall_wording": "no data",
-  "update_date": "no data for R\u00e9union (France advisory: 04 Dec 2026)",
+  "update_date": "no data for Réunion (France advisory: 04 Dec 2026)",
   "regional_level3_4": "no data",
   "areas": [
    {
-    "area": "R\u00e9union west coast (St-Gilles)",
+    "area": "Réunion west coast (St-Gilles)",
     "level": null,
-    "note": "no data: old-style R\u00e9union URL returns 'No travel advice' page; Smartraveller appears not to issue R\u00e9union advice. France (metropolitan) advisory is Level 2 'Exercise a high degree of caution' (terrorism), updated 04 Dec 2026, but results do not show it covering R\u00e9union."
+    "note": "no data: old-style Réunion URL returns 'No travel advice' page; Smartraveller appears not to issue Réunion advice. France (metropolitan) advisory is Level 2 'Exercise a high degree of caution' (terrorism), updated 04 Dec 2026, but results do not show it covering Réunion."
    }
   ],
   "sources": [
@@ -806,7 +806,7 @@
    "https://www.smartraveller.gov.au/destinations"
   ],
   "confidence": "low",
-  "conflicts": "All evidence is WebSearch result summaries (allowed_domains smartraveller.gov.au, searched 21 Dec 2026), not the pages themselves. Standard and extended searches found no R\u00e9union advisory."
+  "conflicts": "All evidence is WebSearch result summaries (allowed_domains smartraveller.gov.au, searched 21 Dec 2026), not the pages themselves. Standard and extended searches found no Réunion advisory."
  },
  {
   "country": "Seychelles",
@@ -816,12 +816,12 @@
   "regional_level3_4": "None reported.",
   "areas": [
    {
-    "area": "Seychelles \u2013 Mah\u00e9",
+    "area": "Seychelles – Mahé",
     "level": 1,
     "note": "Country level."
    },
    {
-    "area": "Seychelles \u2013 Praslin",
+    "area": "Seychelles – Praslin",
     "level": 1,
     "note": "Country level."
    }
@@ -841,17 +841,17 @@
   "regional_level3_4": "None at Level 3/4 found.",
   "areas": [
    {
-    "area": "Maldives \u2013 North Mal\u00e9 atoll (speedboat resort)",
+    "area": "Maldives – North Malé atoll (speedboat resort)",
     "level": 2,
     "note": "Country level."
    },
    {
-    "area": "Maldives \u2013 Baa atoll (seaplane resort)",
+    "area": "Maldives – Baa atoll (seaplane resort)",
     "level": 2,
     "note": "Country level."
    },
    {
-    "area": "Maldives \u2013 Addu atoll (Gan)",
+    "area": "Maldives – Addu atoll (Gan)",
     "level": 2,
     "note": "Country level."
    }
@@ -871,7 +871,7 @@
   "regional_level3_4": "None at Level 3/4 found (minefields noted in Northern and Eastern Provinces).",
   "areas": [
    {
-    "area": "Sri Lanka south-west coast (Bentota\u2013Galle)",
+    "area": "Sri Lanka south-west coast (Bentota–Galle)",
     "level": 2,
     "note": "Country level."
    },
@@ -903,7 +903,7 @@
   "overall_level": 2,
   "overall_wording": "Exercise a high degree of caution",
   "update_date": "16 Dec 2026",
-  "regional_level3_4": "Level 4 'Do not travel': Union Territory of Jammu and Kashmir; the India\u2013Pakistan border; Manipur.",
+  "regional_level3_4": "Level 4 'Do not travel': Union Territory of Jammu and Kashmir; the India–Pakistan border; Manipur.",
   "areas": [
    {
     "area": "Goa (north)",
@@ -989,7 +989,7 @@
   "overall_level": 2,
   "overall_wording": "Exercise a high degree of caution",
   "update_date": "04 Dec 2026",
-  "regional_level3_4": "Level 4 'Do not travel': within 10 km of the Thailand\u2013Cambodia land border in Sa Kaeo, Buriram, Si Saket, Surin, Ubon Ratchathani, Chanthaburi and mainland Trat (armed clashes, landmines); all Thai\u2013Cambodian border crossings closed. Level 3 'Reconsider': Yala, Pattani and Narathiwat provinces.",
+  "regional_level3_4": "Level 4 'Do not travel': within 10 km of the Thailand–Cambodia land border in Sa Kaeo, Buriram, Si Saket, Surin, Ubon Ratchathani, Chanthaburi and mainland Trat (armed clashes, landmines); all Thai–Cambodian border crossings closed. Level 3 'Reconsider': Yala, Pattani and Narathiwat provinces.",
   "areas": [
    {
     "area": "Phuket (Andaman coast)",
@@ -1024,7 +1024,7 @@
    {
     "area": "Koh Chang (eastern Gulf)",
     "level": 2,
-    "note": "Island in Trat province; Level 4 wording covers 'mainland Trat' within 10 km of the border only, so the island appears outside it (results do not say so explicitly). Access is via mainland Trat (Trat airport / Laem Ngop or Centrepoint piers) \u2014 whether these transfer points are within 10 km of the border was NOT established; check the Smartraveller Thailand map."
+    "note": "Island in Trat province; Level 4 wording covers 'mainland Trat' within 10 km of the border only, so the island appears outside it (results do not say so explicitly). Access is via mainland Trat (Trat airport / Laem Ngop or Centrepoint piers) — whether these transfer points are within 10 km of the border was NOT established; check the Smartraveller Thailand map."
    }
   ],
   "sources": [
@@ -1080,12 +1080,12 @@
   "overall_level": 2,
   "overall_wording": "Exercise a high degree of caution",
   "update_date": "03 Dec 2026",
-  "regional_level3_4": "Level 4 'Do not travel': within 50 km of the Cambodia\u2013Thailand border in Banteay Meanchey, Oddar Meanchey, Preah Vihear, Battambang, Pailin, Pursat and Koh Kong (armed conflict, landmines). All land crossings with Thailand closed.",
+  "regional_level3_4": "Level 4 'Do not travel': within 50 km of the Cambodia–Thailand border in Banteay Meanchey, Oddar Meanchey, Preah Vihear, Battambang, Pailin, Pursat and Koh Kong (armed conflict, landmines). All land crossings with Thailand closed.",
   "areas": [
    {
     "area": "Siem Reap (Angkor)",
     "level": 2,
-    "note": "Siem Reap province is not on the Level 4 province list. Note: the Level 4 zone is defined by province (Oddar Meanchey, Banteay Meanchey border neighbours of Siem Reap), so Siem Reap and Angkor are outside it per the wording; arrival by air (Siem Reap\u2013Angkor International) avoids border provinces."
+    "note": "Siem Reap province is not on the Level 4 province list. Note: the Level 4 zone is defined by province (Oddar Meanchey, Banteay Meanchey border neighbours of Siem Reap), so Siem Reap and Angkor are outside it per the wording; arrival by air (Siem Reap–Angkor International) avoids border provinces."
    }
   ],
   "sources": [
@@ -1141,7 +1141,7 @@
   "overall_level": 1,
   "overall_wording": "Exercise normal safety precautions",
   "update_date": "04 Dec 2026 (another listing snapshot: 02 Oct 2026)",
-  "regional_level3_4": "Level 3 'Reconsider': offshore islands, resorts and dive sites of eastern Sabah from Lankayan Island south to Tawau (kidnap for ransom). Eastern Sabah mainland shoreline Terusan\u2013Tawau is Level 2. 6pm\u20136am water-travel curfew in 6 eastern Sabah coastal districts.",
+  "regional_level3_4": "Level 3 'Reconsider': offshore islands, resorts and dive sites of eastern Sabah from Lankayan Island south to Tawau (kidnap for ransom). Eastern Sabah mainland shoreline Terusan–Tawau is Level 2. 6pm–6am water-travel curfew in 6 eastern Sabah coastal districts.",
   "areas": [
    {
     "area": "Langkawi",
@@ -1346,7 +1346,7 @@
    {
     "area": "Sanya (Hainan)",
     "level": 2,
-    "note": "No Hainan-specific level; typhoon warning for southern coasts May\u2013Nov."
+    "note": "No Hainan-specific level; typhoon warning for southern coasts May–Nov."
    }
   ],
   "sources": [
@@ -1362,7 +1362,7 @@
   "overall_level": 2,
   "overall_wording": "Exercise a high degree of caution",
   "update_date": "03 Dec 2026",
-  "regional_level3_4": "Level 3 'Reconsider' (main page list): Chiapas, Chihuahua, Colima, Guanajuato, Guerrero (except Ixtapa/Zihuatanejo if accessed by air), Michoac\u00e1n, north-western Durango, Sinaloa, Sonora, Tamaulipas, Zacatecas (with some city/route exceptions, e.g. Mazatl\u00e1n, Hermosillo). No Level 4 states found.",
+  "regional_level3_4": "Level 3 'Reconsider' (main page list): Chiapas, Chihuahua, Colima, Guanajuato, Guerrero (except Ixtapa/Zihuatanejo if accessed by air), Michoacán, north-western Durango, Sinaloa, Sonora, Tamaulipas, Zacatecas (with some city/route exceptions, e.g. Mazatlán, Hermosillo). No Level 4 states found.",
   "areas": [
    {
     "area": "Los Cabos",
@@ -1390,7 +1390,7 @@
     "note": "Guerrero is Level 3 EXCEPT Ixtapa/Zihuatanejo if accessed by air -> Level 2 only when flying into Zihuatanejo (ZIH); by road it would be Level 3."
    },
    {
-    "area": "Canc\u00fan",
+    "area": "Cancún",
     "level": 2,
     "note": "Quintana Roo not in Level 3 list."
    },
@@ -1400,9 +1400,9 @@
     "note": "Quintana Roo not in Level 3 list."
    },
    {
-    "area": "M\u00e9rida",
+    "area": "Mérida",
     "level": 2,
-    "note": "Yucat\u00e1n not in Level 3 list."
+    "note": "Yucatán not in Level 3 list."
    }
   ],
   "sources": [
@@ -1417,7 +1417,7 @@
   "country": "USA",
   "overall_level": 1,
   "overall_wording": "Exercise normal safety precautions",
-  "update_date": "11 Dec 2026 (page still current 19\u201321 Dec 2026)",
+  "update_date": "11 Dec 2026 (page still current 19–21 Dec 2026)",
   "regional_level3_4": "None reported.",
   "areas": [
    {
@@ -1466,17 +1466,17 @@
     "note": "Country level."
    },
    {
-    "area": "Hawaii \u2013 Honolulu (Waikiki)",
+    "area": "Hawaii – Honolulu (Waikiki)",
     "level": 1,
     "note": "Country level."
    },
    {
-    "area": "Hawaii \u2013 Maui (Wailea)",
+    "area": "Hawaii – Maui (Wailea)",
     "level": 1,
     "note": "Country level."
    },
    {
-    "area": "Hawaii \u2013 Big Island (Kona)",
+    "area": "Hawaii – Big Island (Kona)",
     "level": 1,
     "note": "Country level."
    }
@@ -1658,7 +1658,7 @@
    {
     "area": "Turks and Caicos (Providenciales)",
     "level": null,
-    "note": "no data: standard and extended searches returned no Smartraveller page (results were for T\u00fcrkiye); Smartraveller appears not to issue advice."
+    "note": "no data: standard and extended searches returned no Smartraveller page (results were for Türkiye); Smartraveller appears not to issue advice."
    }
   ],
   "sources": [
@@ -1714,7 +1714,7 @@
    {
     "area": "Fiji (Nadi / Denarau)",
     "level": 1,
-    "note": "Country level; National State of Disaster declared for El Ni\u00f1o (water rationing possible); cyclone season Nov\u2013Apr."
+    "note": "Country level; National State of Disaster declared for El Niño (water rationing possible); cyclone season Nov–Apr."
    }
   ],
   "sources": [
@@ -1820,6 +1820,62 @@
    "https://www.smartraveller.gov.au/destinations"
   ],
   "confidence": "high",
+  "conflicts": "WebSearch result summaries only (allowed_domains smartraveller.gov.au, searched 22 Dec 2026)."
+ },
+ {
+  "country": "Croatia",
+  "overall_level": 1,
+  "overall_wording": "Exercise normal safety precautions",
+  "update_date": "04 Dec 2026 (destinations listing)",
+  "regional_level3_4": "None reported in results.",
+  "areas": [],
+  "sources": [
+   "https://www.smartraveller.gov.au/destinations/europe/croatia",
+   "https://www.smartraveller.gov.au/destinations"
+  ],
+  "confidence": "medium",
+  "conflicts": "WebSearch result summaries only (allowed_domains smartraveller.gov.au, searched 22 Dec 2026)."
+ },
+ {
+  "country": "Montenegro",
+  "overall_level": 1,
+  "overall_wording": "Exercise normal safety precautions",
+  "update_date": "04 Dec 2026 (destinations listing)",
+  "regional_level3_4": "None reported in results.",
+  "areas": [],
+  "sources": [
+   "https://www.smartraveller.gov.au/destinations/europe/montenegro",
+   "https://www.smartraveller.gov.au/destinations"
+  ],
+  "confidence": "medium",
+  "conflicts": "WebSearch result summaries only (allowed_domains smartraveller.gov.au, searched 22 Dec 2026)."
+ },
+ {
+  "country": "Albania",
+  "overall_level": 2,
+  "overall_wording": "Exercise a high degree of caution",
+  "update_date": "22 Jul 2026 (destinations listing)",
+  "regional_level3_4": "None reported in results.",
+  "areas": [],
+  "sources": [
+   "https://www.smartraveller.gov.au/destinations/europe/albania",
+   "https://www.smartraveller.gov.au/destinations"
+  ],
+  "confidence": "medium",
+  "conflicts": "WebSearch result summaries only (allowed_domains smartraveller.gov.au, searched 22 Dec 2026)."
+ },
+ {
+  "country": "France",
+  "overall_level": 2,
+  "overall_wording": "Exercise a high degree of caution",
+  "update_date": "04 Dec 2026 (destinations listing)",
+  "regional_level3_4": "None reported in results.",
+  "areas": [],
+  "sources": [
+   "https://www.smartraveller.gov.au/destinations/europe/france",
+   "https://www.smartraveller.gov.au/destinations"
+  ],
+  "confidence": "medium",
   "conflicts": "WebSearch result summaries only (allowed_domains smartraveller.gov.au, searched 22 Dec 2026)."
  }
 ]

@@ -3551,5 +3551,461 @@
    "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
    "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
   }
+ },
+ "abruzzo": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Italy).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "abruzzo_coast": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Italy).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "puglia": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Italy).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "amalfi": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Italy).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "tuscany": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Italy).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "sardinia": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Italy).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "split": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Croatia).",
+   "source": "https://www.cdc.gov/malaria/travelers/country_table/c.html (older CDC table, via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "dubrovnik": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Croatia).",
+   "source": "https://www.cdc.gov/malaria/travelers/country_table/c.html (older CDC table, via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "montenegro": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": null,
+   "text": "no data: CDC entry not seen",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html"
+  }
+ },
+ "albania": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Albania).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "kefalonia": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "mani": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None in tourist areas per CDC: 'Rare, local transmission in agricultural areas, associated with imported malaria (May–November). No malaria transmission in tourist areas'; prophylaxis: none.",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Greece; data updated 23 Apr 2025)"
+  }
+ },
+ "seville": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Spain).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "ronda": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Spain).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "granada": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Spain).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "valencia": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Spain).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "mallorca": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Spain).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "algarve": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Portugal).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "alentejo": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (Portugal).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "provence": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: no malaria transmission listed (France).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (via WebSearch summary, 22 Dec 2026)"
+  }
+ },
+ "tunis": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Tunisia).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Tunisia; data updated 23 Apr 2025)"
+  }
+ },
+ "setouchi": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Japan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Japan; data updated 23 Apr 2025)"
+  }
+ },
+ "kyushu": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Japan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Japan; data updated 23 Apr 2025)"
+  }
+ },
+ "takayama": {
+  "monsoon": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see the wet-day figures"
+  },
+  "haze_dust": {
+   "P1": "",
+   "P2": "",
+   "P3": "",
+   "source": "Not researched for this place; see modelled AQI"
+  },
+  "malaria": {
+   "flag": false,
+   "text": "None per CDC: 'No malaria transmission' (Japan).",
+   "source": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html (CDC Yellow Book 2026, country: Japan; data updated 23 Apr 2025)"
+  }
  }
 }

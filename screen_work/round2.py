@@ -1,8 +1,9 @@
 """Round 2 scoring (22 Dec 2026): Americas excluded; hotter places allowed when the air is dry.
 Reads rows_r2.json (assemble.py run with SCREEN_EXTRA=1 SCREEN_SUFFIX=_r2)."""
-import json
+import json, os
 from climate import rh_from, heat_index_c
-R = json.load(open("rows_r2.json"))
+SFX = os.environ.get("ROUND_SUFFIX", "")  # "" = round two; "_26h" = the 25-26 h Melbourne limit
+R = json.load(open(f"rows{SFX or '_r2'}.json"))
 num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
 def band(x, lo, hi, tol):
     return "PASS" if lo <= x <= hi else ("BORDERLINE" if lo - tol <= x <= hi + tol else "FAIL")
@@ -49,7 +50,7 @@ for r in R:
              london_type=r.get("london_itinerary_type"), melbourne_type=r.get("melbourne_itinerary_type"), london_routing=r.get("london_routing"), melbourne_routing=r.get("melbourne_routing"),
              london_status=r.get("london_status"), melbourne_status=r.get("melbourne_status"), climate_verdict=score(t, dew, hi, sun, wet)[0])
     out.append(o)
-json.dump(out, open("round2.json", "w"), indent=0, ensure_ascii=False)
+json.dump(out, open(f"round2{SFX}.json", "w"), indent=0, ensure_ascii=False)
 if __name__ == "__main__":
     for p in ("P1", "P2", "P3"):
         print("=====", p)

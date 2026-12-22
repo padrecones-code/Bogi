@@ -5,9 +5,12 @@ TR = {t["tag"]: t for t in json.load(open("transfers.json"))}
 P1 = json.load(open("travel_phase1.json"))
 P2 = json.load(open("travel_phase2.json")) if os.path.exists("travel_phase2.json") else {}
 import os as _os
+if _os.environ.get("SCREEN_EXTRA") == "2":
+    _P3 = json.load(open("travel_phase3.json")); P1.update(_P3["published"])
+    for _k, _v in _P3["chained"].items(): P2[_k] = sorted(P2.get(_k, []) + _v, key=lambda r: r["minutes"])
 _LON = int(_os.environ.get("SCREEN_LON_LIMIT_H", "16"))
-_MEL = int(_os.environ.get("SCREEN_MEL_LIMIT_H", "22"))
-LIM = {"LON": ((_LON - 1) * 60, (_LON + 1) * 60), "MEL": ((_MEL - 1) * 60, (_MEL + 1) * 60)}
+_MP, _MX = (float(_os.environ.get(k, d)) for k, d in (("SCREEN_MEL_PASS_H", "21"), ("SCREEN_MEL_MAX_H", "23")))  # pass up to _MP, borderline up to _MX
+LIM = {"LON": ((_LON - 1) * 60, (_LON + 1) * 60), "MEL": (_MP * 60, _MX * 60)}
 OSRM_SRC = "OSRM road routing on OpenStreetMap (router.project-osrm.org), free-flow driving time"
 def transfer(c, airport):
     """returns (minutes, mode, source)"""

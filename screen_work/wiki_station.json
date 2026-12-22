@@ -7239,5 +7239,2412 @@
 },
 "n_boxes": 1,
 "note": "nearest available table"
+},
+"abruzzo": {
+"title": "Sulmona",
+"box": {
+"location": "Sulmona, elevation {{convert|420|m|ft|abbr=on}}, (1951\u20132000)",
+"source": "Regione Abruzzo<ref name=Clim>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 10.6,
+"low": 1.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.4,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 14.1,
+"low": 4.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.4,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 17.9,
+"low": 6.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.1,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 23.1,
+"low": 10.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.9,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 27.6,
+"low": 14.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.7,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"abruzzo_coast": {
+"title": "Pescara",
+"box": {
+"location": "Pescara (Abruzzo Airport), 1981\u20132010 normals",
+"source": " ",
+"raindays_unit": "",
+"Feb": {
+"high": 11.8,
+"low": 1.7,
+"sun": 109.2,
+"d_sun": null,
+"precip_days": 5.5,
+"dew": 0.5,
+"humidity": 73.0
+},
+"Mar": {
+"high": 14.7,
+"low": 3.8,
+"sun": 151.9,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": 2.8,
+"humidity": 72.0
+},
+"Apr": {
+"high": 18.1,
+"low": 7.1,
+"sun": 192.0,
+"d_sun": null,
+"precip_days": 5.4,
+"dew": 6.2,
+"humidity": 71.0
+},
+"May": {
+"high": 23.1,
+"low": 11.3,
+"sun": 241.8,
+"d_sun": null,
+"precip_days": 4.5,
+"dew": 10.6,
+"humidity": 72.0
+},
+"Jun": {
+"high": 27.0,
+"low": 15.0,
+"sun": 261.0,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": 14.2,
+"humidity": 70.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"puglia": {
+"title": "Brindisi",
+"box": {
+"location": "Brindisi, elevation: {{convert|15|m|abbr=on|disp=or}}, 1991\u20132020 normals, extremes 1932\u2013present",
+"source": "NOAA<ref name= NOAA>{{cite web Temperature estreme in Toscana<ref>{{cite web",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 13.5,
+"low": 6.6,
+"sun": 155.4,
+"d_sun": null,
+"precip_days": 6.9,
+"dew": null,
+"humidity": 75.9
+},
+"Mar": {
+"high": 15.7,
+"low": 8.4,
+"sun": 210.5,
+"d_sun": null,
+"precip_days": 6.3,
+"dew": null,
+"humidity": 75.0
+},
+"Apr": {
+"high": 18.5,
+"low": 10.7,
+"sun": 227.7,
+"d_sun": null,
+"precip_days": 6.2,
+"dew": null,
+"humidity": 74.7
+},
+"May": {
+"high": 22.7,
+"low": 14.8,
+"sun": 286.4,
+"d_sun": null,
+"precip_days": 4.0,
+"dew": null,
+"humidity": 74.6
+},
+"Jun": {
+"high": 27.6,
+"low": 19.1,
+"sun": 312.0,
+"d_sun": null,
+"precip_days": 2.1,
+"dew": null,
+"humidity": 72.2
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"amalfi": {
+"title": "Naples",
+"box": {
+"location": "Naples (Naples International Airport) (1991\u20132020 normals, extremes 1971\u2013present)",
+"source": "Istituto Superiore per la Protezione e la Ricerca Ambientale<ref name = ISPRA> [[NOAA]] (humidity 1961\u20131990 and dew point 1991\u20132020)<ref>",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 13.9,
+"low": 4.9,
+"sun": 127.6,
+"d_sun": null,
+"precip_days": 9.1,
+"dew": 4.3,
+"humidity": 73.0
+},
+"Mar": {
+"high": 16.4,
+"low": 7.3,
+"sun": 158.1,
+"d_sun": null,
+"precip_days": 8.6,
+"dew": 6.3,
+"humidity": 71.0
+},
+"Apr": {
+"high": 19.4,
+"low": 10.0,
+"sun": 189.0,
+"d_sun": null,
+"precip_days": 9.3,
+"dew": 8.8,
+"humidity": 70.0
+},
+"May": {
+"high": 23.6,
+"low": 14.3,
+"sun": 244.9,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": 12.6,
+"humidity": 70.0
+},
+"Jun": {
+"high": 27.7,
+"low": 18.4,
+"sun": 279.0,
+"d_sun": null,
+"precip_days": 3.3,
+"dew": 16.3,
+"humidity": 72.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"tuscany": {
+"title": "Siena",
+"box": {
+"location": "Siena (1991\u20132020 normals, extremes 1962\u2013present)",
+"source": "Consorzio LaMMA<ref name=Clim>{{cite web Temperature estreme in Toscana<ref>{{cite web",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 11.0,
+"low": 3.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.6,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 14.6,
+"low": 5.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.5,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 18.1,
+"low": 7.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.1,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 22.7,
+"low": 11.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.2,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 27.1,
+"low": 15.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.9,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"sardinia": {
+"title": "Cagliari",
+"box": {
+"location": "Cagliari (Cagliari Elmas Airport|Elmas Airport), elevation: {{convert|4|m|abbr=on}}, 1991\u20132020 normals, extremes 1981\u2013present",
+"source": "[[NCEI|NCEI.NOAA]] Meteo Climat, [[Servizio Meteorologico]] and WeatherBase",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 15.0,
+"low": 5.1,
+"sun": 166.0,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": null,
+"humidity": 73.4
+},
+"Mar": {
+"high": 17.5,
+"low": 7.3,
+"sun": 217.6,
+"d_sun": null,
+"precip_days": 5.7,
+"dew": null,
+"humidity": 71.4
+},
+"Apr": {
+"high": 19.9,
+"low": 9.7,
+"sun": 222.6,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": 69.8
+},
+"May": {
+"high": 24.1,
+"low": 13.3,
+"sun": 271.3,
+"d_sun": null,
+"precip_days": 4.2,
+"dew": null,
+"humidity": 67.8
+},
+"Jun": {
+"high": 28.7,
+"low": 17.3,
+"sun": 312.3,
+"d_sun": null,
+"precip_days": 2.2,
+"dew": null,
+"humidity": 63.5
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"split": {
+"title": "Split, Croatia",
+"box": {
+"location": "Split (Marjan Hill, 1991\u20132020, extremes 1926\u2013present)",
+"source": "[[NCEI|NOAA NCEI]] [[Croatian Meteorological and Hydrological Service]](percent sun-extremes)",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 11.5,
+"low": 6.0,
+"sun": 151.7,
+"d_sun": null,
+"precip_days": 9.4,
+"dew": null,
+"humidity": 59.0
+},
+"Mar": {
+"high": 14.5,
+"low": 8.5,
+"sun": 195.1,
+"d_sun": null,
+"precip_days": 9.6,
+"dew": null,
+"humidity": 59.0
+},
+"Apr": {
+"high": 18.4,
+"low": 11.8,
+"sun": 221.5,
+"d_sun": null,
+"precip_days": 10.4,
+"dew": null,
+"humidity": 59.0
+},
+"May": {
+"high": 23.4,
+"low": 16.1,
+"sun": 277.9,
+"d_sun": null,
+"precip_days": 9.4,
+"dew": null,
+"humidity": 56.0
+},
+"Jun": {
+"high": 28.1,
+"low": 20.2,
+"sun": 317.8,
+"d_sun": null,
+"precip_days": 7.8,
+"dew": null,
+"humidity": 53.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"dubrovnik": {
+"title": "Dubrovnik",
+"box": {
+"location": "",
+"source": "[[Croatian Meteorological and Hydrological Service]]<ref name= WMO >{{cite web ",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 12.6,
+"low": 6.8,
+"sun": 142.8,
+"d_sun": null,
+"precip_days": 11.2,
+"dew": null,
+"humidity": 58.4
+},
+"Mar": {
+"high": 14.4,
+"low": 8.4,
+"sun": 179.8,
+"d_sun": null,
+"precip_days": 11.2,
+"dew": null,
+"humidity": 61.2
+},
+"Apr": {
+"high": 16.9,
+"low": 11.0,
+"sun": 207.0,
+"d_sun": null,
+"precip_days": 12.0,
+"dew": null,
+"humidity": 64.2
+},
+"May": {
+"high": 21.5,
+"low": 15.3,
+"sun": 266.6,
+"d_sun": null,
+"precip_days": 9.4,
+"dew": null,
+"humidity": 66.7
+},
+"Jun": {
+"high": 25.3,
+"low": 18.9,
+"sun": 312.0,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": 63.8
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"montenegro": {
+"title": "Herceg Novi",
+"box": {
+"location": "Herceg Novi (1991\u20132020, extremes 1948\u2013present)",
+"source": "Hydrological and Meteorological Service of Montenegro<ref name = HMSM>{{cite web National Oceanic and Atmospheric Administration<ref name = WMOCLINO>{{cite web",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 13.7,
+"low": 4.8,
+"sun": 113.7,
+"d_sun": null,
+"precip_days": 13.0,
+"dew": null,
+"humidity": 70.0
+},
+"Mar": {
+"high": 15.9,
+"low": 7.0,
+"sun": 160.1,
+"d_sun": null,
+"precip_days": 13.0,
+"dew": null,
+"humidity": 70.0
+},
+"Apr": {
+"high": 19.3,
+"low": 9.9,
+"sun": 191.6,
+"d_sun": null,
+"precip_days": 12.0,
+"dew": null,
+"humidity": 72.0
+},
+"May": {
+"high": 23.8,
+"low": 13.9,
+"sun": 254.2,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 73.0
+},
+"Jun": {
+"high": 28.3,
+"low": 17.8,
+"sun": 288.4,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 71.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"albania": {
+"title": "Sarand\u00eb",
+"box": {
+"location": "Sarand\u00eb",
+"source": "{{Better source needed|date=March 2022}}{{Unreliable source?|date=March 2022}} ",
+"raindays_unit": "",
+"Feb": {
+"high": 14.0,
+"low": 6.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 73.0
+},
+"Mar": {
+"high": 16.0,
+"low": 8.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 74.0
+},
+"Apr": {
+"high": 21.0,
+"low": 10.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 74.0
+},
+"May": {
+"high": 24.0,
+"low": 13.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 65.0
+},
+"Jun": {
+"high": 30.0,
+"low": 19.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": 55.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"kefalonia": {
+"title": "Argostoli",
+"box": {
+"location": "Argostoli (1970\u20132010)",
+"source": "[[Hellenic National Meteorological Service]]<ref name = HNMS>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 14.3,
+"low": 8.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 13.4,
+"dew": null,
+"humidity": 71.7
+},
+"Mar": {
+"high": 16.0,
+"low": 9.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.7,
+"dew": null,
+"humidity": 71.3
+},
+"Apr": {
+"high": 18.6,
+"low": 11.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 70.8
+},
+"May": {
+"high": 23.0,
+"low": 14.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 70.1
+},
+"Jun": {
+"high": 26.9,
+"low": 18.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.8,
+"dew": null,
+"humidity": 66.2
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"mani": {
+"title": "Kalamata",
+"box": {
+"location": "Kalamata airport, HNMS 1971\u20132010 normals",
+"source": " ",
+"raindays_unit": "",
+"Feb": {
+"high": 14.9,
+"low": 5.3,
+"sun": 140.8,
+"d_sun": null,
+"precip_days": 13.7,
+"dew": null,
+"humidity": 73.5
+},
+"Mar": {
+"high": 16.9,
+"low": 6.4,
+"sun": 185.9,
+"d_sun": null,
+"precip_days": 11.8,
+"dew": null,
+"humidity": 73.3
+},
+"Apr": {
+"high": 19.9,
+"low": 8.7,
+"sun": 212.2,
+"d_sun": null,
+"precip_days": 10.3,
+"dew": null,
+"humidity": 70.3
+},
+"May": {
+"high": 24.6,
+"low": 12.4,
+"sun": 286.0,
+"d_sun": null,
+"precip_days": 6.8,
+"dew": null,
+"humidity": 66.3
+},
+"Jun": {
+"high": 29.1,
+"low": 16.0,
+"sun": 338.2,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": 57.7
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"seville": {
+"title": "Seville",
+"box": {
+"location": "Seville Airport (1991\u20132020 normals, extremes 1951\u2013present)",
+"source": "[[Agencia Estatal de Meteorologia]] (AEMET OpenData) ",
+"raindays_unit": "1 mm",
+"Feb": {
+"high": 18.3,
+"low": 7.0,
+"sun": 198.0,
+"d_sun": null,
+"precip_days": 5.3,
+"dew": null,
+"humidity": 66.0
+},
+"Mar": {
+"high": 21.6,
+"low": 9.5,
+"sun": 229.0,
+"d_sun": null,
+"precip_days": 5.5,
+"dew": null,
+"humidity": 61.0
+},
+"Apr": {
+"high": 24.0,
+"low": 11.6,
+"sun": 255.0,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 57.0
+},
+"May": {
+"high": 28.2,
+"low": 14.9,
+"sun": 307.0,
+"d_sun": null,
+"precip_days": 4.2,
+"dew": null,
+"humidity": 51.0
+},
+"Jun": {
+"high": 32.9,
+"low": 18.5,
+"sun": 339.0,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": 45.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"ronda": {
+"title": "Grazalema",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"granada": {
+"title": "Granada",
+"box": {
+"location": "Granada <small>(Granada Base A\u00e9rea, altitude {{cvt|687|m|disp=semicolon}})</small>",
+"source": "[[Agencia Estatal de Meteorolog\u00eda]] ",
+"raindays_unit": "",
+"Feb": {
+"high": 14.6,
+"low": 2.4,
+"sun": 172.0,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": 68.0
+},
+"Mar": {
+"high": 18.0,
+"low": 4.8,
+"sun": 219.0,
+"d_sun": null,
+"precip_days": 5.1,
+"dew": null,
+"humidity": 60.0
+},
+"Apr": {
+"high": 19.5,
+"low": 6.8,
+"sun": 234.0,
+"d_sun": null,
+"precip_days": 6.3,
+"dew": null,
+"humidity": 57.0
+},
+"May": {
+"high": 24.0,
+"low": 10.2,
+"sun": 280.0,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 51.0
+},
+"Jun": {
+"high": 30.2,
+"low": 14.7,
+"sun": 331.0,
+"d_sun": null,
+"precip_days": 1.7,
+"dew": null,
+"humidity": 43.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"valencia": {
+"title": "Valencia",
+"box": {
+"location": "Valencia (1991\u20132020 normals), altitude: {{cvt|11|m|ft}} Metres above sea level|a.s.l.",
+"source": " ",
+"raindays_unit": "1mm",
+"Feb": {
+"high": 17.4,
+"low": 8.0,
+"sun": 181.0,
+"d_sun": null,
+"precip_days": 3.5,
+"dew": null,
+"humidity": 64.0
+},
+"Mar": {
+"high": 19.4,
+"low": 9.9,
+"sun": 217.0,
+"d_sun": null,
+"precip_days": 4.1,
+"dew": null,
+"humidity": 64.0
+},
+"Apr": {
+"high": 21.2,
+"low": 11.9,
+"sun": 237.0,
+"d_sun": null,
+"precip_days": 4.5,
+"dew": null,
+"humidity": 62.0
+},
+"May": {
+"high": 24.0,
+"low": 15.1,
+"sun": 267.0,
+"d_sun": null,
+"precip_days": 4.2,
+"dew": null,
+"humidity": 66.0
+},
+"Jun": {
+"high": 27.5,
+"low": 19.0,
+"sun": 282.0,
+"d_sun": null,
+"precip_days": 2.2,
+"dew": null,
+"humidity": 66.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"mallorca": {
+"title": "Palma de Mallorca",
+"box": {
+"location": "Palma de Mallorca (Port of Palma|Puerto de Palma)<br>Location identifier#WMO station identifiers|WMO ID: 08301; Climate ID: B228; coordinates {{coordinates|39|33|19|N|02|37|31|W}}; elevation: {{cvt|3|m}}; 1991\u20132020 provisional normals,{{efn|Mean monthly maxima and minima (i.e. the highest and lowest temperature readings during an entire month or year) calculated based on data at said location from 1991 to 2020.}} extremes 1978\u2013present<ref>{{cite web",
+"source": "[[State Meteorological Agency]]/AEMET OpenData<ref>{{cite web [[NOAA]]/[[NCEI]]<ref>{{cite web",
+"raindays_unit": "1&nbsp;mm",
+"Feb": {
+"high": 15.7,
+"low": 8.4,
+"sun": 172.0,
+"d_sun": null,
+"precip_days": 5.9,
+"dew": null,
+"humidity": 73.0
+},
+"Mar": {
+"high": 17.6,
+"low": 9.9,
+"sun": 217.0,
+"d_sun": null,
+"precip_days": 4.6,
+"dew": null,
+"humidity": 71.0
+},
+"Apr": {
+"high": 19.7,
+"low": 12.2,
+"sun": 249.0,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 69.0
+},
+"May": {
+"high": 23.0,
+"low": 15.5,
+"sun": 298.0,
+"d_sun": null,
+"precip_days": 3.1,
+"dew": null,
+"humidity": 70.0
+},
+"Jun": {
+"high": 27.0,
+"low": 19.4,
+"sun": 327.0,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": 68.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"algarve": {
+"title": "Faro, Portugal",
+"box": {
+"location": "Faro (Faro Airport|FAO), 1991-2020 normals, extremes 1981\u2013present, sun hours 1971-1995",
+"source": "[[Instituto Portugu\u00eas do Mar e da Atmosfera|IPMA]] ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 17.0,
+"low": 8.8,
+"sun": 172.0,
+"d_sun": null,
+"precip_days": 5.4,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 18.9,
+"low": 10.8,
+"sun": 242.6,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 20.7,
+"low": 12.4,
+"sun": 253.6,
+"d_sun": null,
+"precip_days": 5.3,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 23.5,
+"low": 15.0,
+"sun": 305.0,
+"d_sun": null,
+"precip_days": 3.8,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 26.8,
+"low": 17.8,
+"sun": 326.9,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"alentejo": {
+"title": "\u00c9vora",
+"box": {
+"location": "\u00c9vora (Nossa Senhora da Sa\u00fade), elevation: {{convert|321|m|abbr=on|disp=or}}, 1961-1990 normals and extremes",
+"source": " ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 13.7,
+"low": 6.7,
+"sun": 148.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 77.0
+},
+"Mar": {
+"high": 15.9,
+"low": 7.7,
+"sun": 203.0,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 70.0
+},
+"Apr": {
+"high": 17.8,
+"low": 8.9,
+"sun": 220.0,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 67.0
+},
+"May": {
+"high": 21.6,
+"low": 11.1,
+"sun": 285.0,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 63.0
+},
+"Jun": {
+"high": 26.2,
+"low": 14.0,
+"sun": 301.0,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": 58.0
+}
+},
+"n_boxes": 5,
+"note": ""
+},
+"provence": {
+"title": "Avignon",
+"box": {
+"location": "Avignon (1993\u20132020 averages, extremes 1993\u2013present)",
+"source": "[[M\u00e9t\u00e9o France]]<ref>{{cite web ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 12.4,
+"low": 2.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.8,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 16.6,
+"low": 5.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.4,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 19.7,
+"low": 7.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 23.9,
+"low": 11.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 28.7,
+"low": 15.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.7,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"tunis": {
+"title": "Tunis",
+"box": {
+"location": "Tunis (Tunis\u2013Carthage International Airport) 1991\u20132020, extremes 1943\u2014present",
+"source": "Institut National de la M\u00e9t\u00e9orologie (humidity 1961-1990, sun 1981\u20132010)<ref name=IMN1>{{cite web [[NOAA]] (humidity/daily sun 1961\u20131990),<ref name = \"Tunis-Carthage Climate Normals 1961\u20131990\">{{cite web",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 16.8,
+"low": 8.1,
+"sun": 176.8,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 74.0
+},
+"Mar": {
+"high": 19.4,
+"low": 9.8,
+"sun": 220.0,
+"d_sun": null,
+"precip_days": 6.3,
+"dew": null,
+"humidity": 73.0
+},
+"Apr": {
+"high": 22.3,
+"low": 12.1,
+"sun": 235.8,
+"d_sun": null,
+"precip_days": 5.7,
+"dew": null,
+"humidity": 71.0
+},
+"May": {
+"high": 26.5,
+"low": 15.4,
+"sun": 291.4,
+"d_sun": null,
+"precip_days": 3.7,
+"dew": null,
+"humidity": 68.0
+},
+"Jun": {
+"high": 31.0,
+"low": 19.3,
+"sun": 317.3,
+"d_sun": null,
+"precip_days": 1.5,
+"dew": null,
+"humidity": 64.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"heraklion": {
+"title": "Heraklion",
+"box": {
+"location": "Heraklion (Averages: Nikos Kazantzakis Airport 1991\u20132020; Extremes: City Station 1951\u2013present)",
+"source": " ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 15.3,
+"low": 9.2,
+"sun": 124.3,
+"d_sun": null,
+"precip_days": 9.1,
+"dew": 6.9,
+"humidity": 70.0
+},
+"Mar": {
+"high": 16.8,
+"low": 10.2,
+"sun": 176.7,
+"d_sun": null,
+"precip_days": 6.9,
+"dew": 7.7,
+"humidity": 68.0
+},
+"Apr": {
+"high": 20.1,
+"low": 12.8,
+"sun": 228.0,
+"d_sun": null,
+"precip_days": 3.4,
+"dew": 9.7,
+"humidity": 64.0
+},
+"May": {
+"high": 24.3,
+"low": 16.2,
+"sun": 300.7,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": 12.8,
+"humidity": 62.0
+},
+"Jun": {
+"high": 28.5,
+"low": 20.3,
+"sun": 351.0,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": 15.6,
+"humidity": 58.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"chania": {
+"title": "Chania",
+"box": {
+"location": "Chania Airport (Souda) 1971\u20132000",
+"source": "Climate Atlas-Hellenic National Meteorological Service. Humidity 1958-2010<ref name=\"Mean Pyrgos Climatic Averages\">{{cite web",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 14.3,
+"low": 8.0,
+"sun": 135.6,
+"d_sun": null,
+"precip_days": 14.7,
+"dew": null,
+"humidity": 68.7
+},
+"Mar": {
+"high": 16.1,
+"low": 8.9,
+"sun": 188.0,
+"d_sun": null,
+"precip_days": 12.0,
+"dew": null,
+"humidity": 66.9
+},
+"Apr": {
+"high": 19.9,
+"low": 11.7,
+"sun": 240.9,
+"d_sun": null,
+"precip_days": 7.8,
+"dew": null,
+"humidity": 62.7
+},
+"May": {
+"high": 24.5,
+"low": 15.2,
+"sun": 303.0,
+"d_sun": null,
+"precip_days": 3.9,
+"dew": null,
+"humidity": 60.2
+},
+"Jun": {
+"high": 29.0,
+"low": 19.2,
+"sun": 355.4,
+"d_sun": null,
+"precip_days": 1.4,
+"dew": null,
+"humidity": 52.4
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"rhodes": {
+"title": "Rhodes",
+"box": {
+"location": "Rhodes International Airport, Paradeisi 7 m a.s.l. (1996-2026). Extremes 1977-present <br>Climate: Mediterranean climate|Hot-summer Mediterranean climate (Csa) \u2022 Hardiness zone|USDA: 11a (4.44\u00b0C)",
+"source": "[[Hellenic National Meteorological Service]] (Sep 1996-Aug 2026), Infoclimat, Extremes from 1977, Sunshine (Jul 2000-Aug 2026) ",
+"raindays_unit": "",
+"Feb": {
+"high": 15.6,
+"low": 10.8,
+"sun": 166.8,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 17.4,
+"low": 12.2,
+"sun": 228.7,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 20.3,
+"low": 14.5,
+"sun": 271.3,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 24.0,
+"low": 18.0,
+"sun": 325.7,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 28.0,
+"low": 22.1,
+"sun": 371.4,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 4,
+"note": ""
+},
+"kos": {
+"title": "Kos",
+"box": {
+"location": "Kos Sewage Plant weather station (37m)",
+"source": " ",
+"raindays_unit": "",
+"Feb": {
+"high": 15.5,
+"low": 10.1,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 17.6,
+"low": 11.2,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 20.0,
+"low": 12.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 25.0,
+"low": 16.8,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 28.5,
+"low": 20.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"santorini": {
+"title": "Santorini",
+"box": {
+"location": "Santorini 183 m a.s.l.",
+"source": "[[National Observatory of Athens]] Monthly Bulletins (Jul 2013-Mar 2025) ",
+"raindays_unit": "",
+"Feb": {
+"high": 14.7,
+"low": 10.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 16.1,
+"low": 11.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 19.6,
+"low": 13.6,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 23.3,
+"low": 16.9,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 27.9,
+"low": 21.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"mykonos": {
+"title": "Mykonos",
+"box": {
+"location": "Mykonos (10 m a.s.l.) <br>Climate: Semi-arid_climate|Hot semi-arid climate (BSh) \u2022 Hardiness zone|USDA: 10b (4.25\u00b0C)",
+"source": "[[National Observatory of Athens]] Monthly Bulletins (Jul 2008-May 2026) ",
+"raindays_unit": "",
+"Feb": {
+"high": 15.0,
+"low": 11.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 16.1,
+"low": 12.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 18.8,
+"low": 14.7,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 22.6,
+"low": 18.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 26.3,
+"low": 21.8,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"corfu": {
+"title": "Corfu",
+"box": {
+"location": "Corfu (1955-2010) HNMS 1 m asl",
+"source": "Hellenic National Meteorological Service NOAA (extremes and sun 1961\u22121990)",
+"raindays_unit": "",
+"Feb": {
+"high": 14.1,
+"low": 5.7,
+"sun": 116.8,
+"d_sun": null,
+"precip_days": 13.4,
+"dew": null,
+"humidity": 74.1
+},
+"Mar": {
+"high": 16.0,
+"low": 7.1,
+"sun": 116.0,
+"d_sun": null,
+"precip_days": 12.9,
+"dew": null,
+"humidity": 73.1
+},
+"Apr": {
+"high": 19.1,
+"low": 9.6,
+"sun": 206.5,
+"d_sun": null,
+"precip_days": 12.2,
+"dew": null,
+"humidity": 72.5
+},
+"May": {
+"high": 24.0,
+"low": 13.3,
+"sun": 276.8,
+"d_sun": null,
+"precip_days": 7.7,
+"dew": null,
+"humidity": 69.2
+},
+"Jun": {
+"high": 28.2,
+"low": 16.9,
+"sun": 324.2,
+"d_sun": null,
+"precip_days": 4.8,
+"dew": null,
+"humidity": 63.2
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"bodrum": {
+"title": "Bodrum",
+"box": {
+"location": "Bodrum (1991\u20132020)",
+"source": "[[National Oceanic and Atmospheric Administration|NOAA]] ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 16.0,
+"low": 8.8,
+"sun": 148.8,
+"d_sun": null,
+"precip_days": 8.8,
+"dew": null,
+"humidity": 65.7
+},
+"Mar": {
+"high": 18.3,
+"low": 10.3,
+"sun": 197.4,
+"d_sun": null,
+"precip_days": 6.6,
+"dew": null,
+"humidity": 62.8
+},
+"Apr": {
+"high": 21.7,
+"low": 13.1,
+"sun": 232.5,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 61.9
+},
+"May": {
+"high": 26.6,
+"low": 17.2,
+"sun": 266.1,
+"d_sun": null,
+"precip_days": 2.8,
+"dew": null,
+"humidity": 60.2
+},
+"Jun": {
+"high": 32.1,
+"low": 21.6,
+"sun": 300.3,
+"d_sun": null,
+"precip_days": 1.6,
+"dew": null,
+"humidity": 52.9
+}
+},
+"n_boxes": 3,
+"note": ""
+},
+"fethiye": {
+"title": "Fethiye",
+"box": {
+"location": "Fethiye (1991-2020)",
+"source": " ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 17.0,
+"low": 6.7,
+"sun": 151.6,
+"d_sun": null,
+"precip_days": 8.5,
+"dew": null,
+"humidity": 64.0
+},
+"Mar": {
+"high": 19.5,
+"low": 8.4,
+"sun": 215.5,
+"d_sun": null,
+"precip_days": 6.5,
+"dew": null,
+"humidity": 62.6
+},
+"Apr": {
+"high": 22.6,
+"low": 11.2,
+"sun": 248.0,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": 62.5
+},
+"May": {
+"high": 27.0,
+"low": 15.4,
+"sun": 300.7,
+"d_sun": null,
+"precip_days": 3.5,
+"dew": null,
+"humidity": 61.0
+},
+"Jun": {
+"high": 32.1,
+"low": 19.5,
+"sun": 344.6,
+"d_sun": null,
+"precip_days": 1.4,
+"dew": null,
+"humidity": 55.8
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"cappadocia": {
+"title": "Nev\u015fehir",
+"box": {
+"location": "Nev\u015fehir (1991\u20132020, extremes 1959\u20132023)",
+"source": "[[Turkish State Meteorological Service]],<ref name =\"TSMS\">{{cite web [[NOAA]] (humidity, sun 1991-2020),<ref name=WMOCLINO>{{cite web",
+"raindays_unit": "",
+"Feb": {
+"high": 6.0,
+"low": -2.6,
+"sun": 118.4,
+"d_sun": null,
+"precip_days": 11.7,
+"dew": null,
+"humidity": 67.1
+},
+"Mar": {
+"high": 10.9,
+"low": 1.0,
+"sun": 163.0,
+"d_sun": null,
+"precip_days": 13.03,
+"dew": null,
+"humidity": 61.4
+},
+"Apr": {
+"high": 16.3,
+"low": 5.2,
+"sun": 204.7,
+"d_sun": null,
+"precip_days": 11.97,
+"dew": null,
+"humidity": 57.1
+},
+"May": {
+"high": 21.2,
+"low": 9.3,
+"sun": 258.7,
+"d_sun": null,
+"precip_days": 13.37,
+"dew": null,
+"humidity": 56.0
+},
+"Jun": {
+"high": 25.6,
+"low": 12.3,
+"sun": 309.6,
+"d_sun": null,
+"precip_days": 8.27,
+"dew": null,
+"humidity": 52.9
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"malta": {
+"title": "Climate of Malta",
+"box": {
+"location": "Malta (Luqa in the south-east part of main island, 1991\u20132020)",
+"source": "''Meteo Climate'' (1991\u20132020 data), MaltaWeather.com (Sun data)|date=October 2013}} ",
+"raindays_unit": "1.0&nbsp;mm",
+"Feb": {
+"high": 15.7,
+"low": 9.5,
+"sun": 178.1,
+"d_sun": null,
+"precip_days": 8.2,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 17.4,
+"low": 10.9,
+"sun": 227.2,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 20.0,
+"low": 12.8,
+"sun": 253.8,
+"d_sun": null,
+"precip_days": 3.8,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 24.2,
+"low": 15.8,
+"sun": 309.7,
+"d_sun": null,
+"precip_days": 1.5,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 28.7,
+"low": 19.6,
+"sun": 336.9,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 10,
+"note": ""
+},
+"sharm": {
+"title": "Sharm El Sheikh",
+"box": {
+"location": "Sharm El Sheikh",
+"source": "''[[World Meteorological Organization]]'', ''Climate-Data.org'' for mean temperatures ''Voodoo Skies'' for record temperatures",
+"raindays_unit": "0.01 mm",
+"Feb": {
+"high": 22.4,
+"low": 13.7,
+"sun": 251.0,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": 5.0,
+"humidity": 40.0
+},
+"Mar": {
+"high": 25.1,
+"low": 16.1,
+"sun": 310.0,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": 6.0,
+"humidity": 35.0
+},
+"Apr": {
+"high": 29.8,
+"low": 20.1,
+"sun": 300.0,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": 7.0,
+"humidity": 31.0
+},
+"May": {
+"high": 33.9,
+"low": 23.8,
+"sun": 341.0,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 9.0,
+"humidity": 29.0
+},
+"Jun": {
+"high": 37.0,
+"low": 26.5,
+"sun": 390.0,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": 10.0,
+"humidity": 27.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"dahab": {
+"title": "Dahab",
+"box": {
+"location": "Dahab",
+"source": "''Climate-Data.org'' ''Weather to Travel'' for rainy days and sunshine",
+"raindays_unit": "",
+"Feb": {
+"high": 22.4,
+"low": 11.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 25.3,
+"low": 14.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 28.7,
+"low": 17.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 32.2,
+"low": 20.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 34.7,
+"low": 23.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"vicfalls": {
+"title": "Victoria Falls, Zimbabwe",
+"box": {
+"location": "Victoria Falls (1961\u20131990)",
+"source": "[[World Meteorological Organization]]<ref>{{cite web ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 29.4,
+"low": 17.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 29.7,
+"low": 17.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 29.2,
+"low": 13.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 27.4,
+"low": 9.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 25.0,
+"low": 6.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"mara": {
+"title": "Narok",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"amboseli": {
+"title": "Amboseli National Park",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"serengeti": {
+"title": "Serengeti National Park",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"tarangire": {
+"title": "Arusha",
+"box": {
+"location": "Arusha",
+"source": "Weatherbase<ref name=Weatherbase> ",
+"raindays_unit": "",
+"Feb": {
+"high": 28.0,
+"low": 10.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 27.0,
+"low": 11.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 25.0,
+"low": 13.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 22.0,
+"low": 11.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 21.0,
+"low": 8.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"chobe": {
+"title": "Kasane",
+"box": {
+"location": "Kasane (1991\u20132020)",
+"source": "M\u00e9t\u00e9o Climat<ref>{{cite web [[World Meteorological Organization]] (rain days 1971\u20132000)<ref>{{Cite web",
+"raindays_unit": "10 mm",
+"Feb": {
+"high": 30.6,
+"low": 19.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.0,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 30.4,
+"low": 18.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 30.4,
+"low": 15.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 28.6,
+"low": 11.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 26.4,
+"low": 9.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.0,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"zanzibar": {
+"title": "Zanzibar City",
+"box": {
+"location": "Zanzibar City (1991\u20132020)",
+"source": " Tokyo Climate Center (mean temperatures 1991\u20132020)<ref name=TCC1>",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 33.2,
+"low": 24.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.6,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 32.5,
+"low": 24.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 30.6,
+"low": 24.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 17.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 29.7,
+"low": 23.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 13.8,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 29.3,
+"low": 22.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.3,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"diani": {
+"title": "Mombasa",
+"box": {
+"location": "Mombasa (Moi International Airport) (1991\u20132020 normals, extremes 1890\u2013present)",
+"source": "NOAA (precipitation and sun 1961\u20131990) [[Deutscher Wetterdienst]] (humidity 1962\u20131993), Meteo Climat (record highs and lows) Starlings Roost Weather<ref>{{cite web |url=https://www.roostweather.com/worldclimate/graphs.php?climate=9120&code=63820",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 33.0,
+"low": 24.1,
+"sun": 254.8,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": 75.0
+},
+"Mar": {
+"high": 33.3,
+"low": 24.8,
+"sun": 269.7,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 77.0
+},
+"Apr": {
+"high": 32.0,
+"low": 24.6,
+"sun": 225.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 80.0
+},
+"May": {
+"high": 29.7,
+"low": 23.1,
+"sun": 204.6,
+"d_sun": null,
+"precip_days": 14.0,
+"dew": null,
+"humidity": 82.0
+},
+"Jun": {
+"high": 29.3,
+"low": 22.0,
+"sun": 207.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 82.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"rwanda": {
+"title": "Musanze",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"vilanculos": {
+"title": "Vilankulo",
+"box": {
+"location": "Vilanculos (1961\u20131990)",
+"source": "[[World Meteorological Organization]]<ref>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 30.9,
+"low": 23.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 30.7,
+"low": 22.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 29.3,
+"low": 20.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 27.4,
+"low": 16.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 25.7,
+"low": 14.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"nosybe": {
+"title": "Nosy Be",
+"box": {
+"location": "Nosy Be (1991\u20132020)",
+"source": "NOAA (sun, 1961\u20131990)<ref name=WMOCLINO>{{cite web ",
+"raindays_unit": "1 mm",
+"Feb": {
+"high": 31.5,
+"low": 24.0,
+"sun": 171.2,
+"d_sun": null,
+"precip_days": 17.3,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 31.9,
+"low": 24.1,
+"sun": 224.0,
+"d_sun": null,
+"precip_days": 16.5,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 32.2,
+"low": 23.7,
+"sun": 245.0,
+"d_sun": null,
+"precip_days": 9.3,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 31.4,
+"low": 22.3,
+"sun": 271.3,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 30.2,
+"low": 20.6,
+"sun": 248.9,
+"d_sun": null,
+"precip_days": 4.5,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"reunion": {
+"title": "Saint-Gilles (R\u00e9union)",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"praslin": {
+"title": "Praslin",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"setouchi": {
+"title": "Takamatsu",
+"box": {
+"location": "Takamatsu (1991\u22122020 normals, extremes 1941\u2212present)",
+"source": "Japan Meteorological Agency<ref>{{cite web ",
+"raindays_unit": "0.5 mm",
+"Feb": {
+"high": 10.5,
+"low": 2.2,
+"sun": 143.8,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 63.0
+},
+"Mar": {
+"high": 14.1,
+"low": 5.0,
+"sun": 175.0,
+"d_sun": null,
+"precip_days": 10.8,
+"dew": null,
+"humidity": 62.0
+},
+"Apr": {
+"high": 19.8,
+"low": 9.9,
+"sun": 194.5,
+"d_sun": null,
+"precip_days": 10.1,
+"dew": null,
+"humidity": 62.0
+},
+"May": {
+"high": 24.8,
+"low": 15.1,
+"sun": 210.1,
+"d_sun": null,
+"precip_days": 9.4,
+"dew": null,
+"humidity": 64.0
+},
+"Jun": {
+"high": 27.5,
+"low": 19.8,
+"sun": 158.2,
+"d_sun": null,
+"precip_days": 11.5,
+"dew": null,
+"humidity": 72.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"kyushu": {
+"title": "Kumamoto",
+"box": {
+"location": "Kumamoto (1991\u22122020 normals, extremes 1890\u2212present)",
+"source": "Japan Meteorological Agency<ref>{{cite web ",
+"raindays_unit": "0.5 mm",
+"Feb": {
+"high": 12.4,
+"low": 2.6,
+"sun": 141.1,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 67.0
+},
+"Mar": {
+"high": 16.1,
+"low": 5.9,
+"sun": 169.6,
+"d_sun": null,
+"precip_days": 11.4,
+"dew": null,
+"humidity": 66.0
+},
+"Apr": {
+"high": 21.4,
+"low": 10.6,
+"sun": 184.0,
+"d_sun": null,
+"precip_days": 10.7,
+"dew": null,
+"humidity": 65.0
+},
+"May": {
+"high": 26.0,
+"low": 15.6,
+"sun": 194.3,
+"d_sun": null,
+"precip_days": 10.4,
+"dew": null,
+"humidity": 67.0
+},
+"Jun": {
+"high": 28.1,
+"low": 20.2,
+"sun": 130.8,
+"d_sun": null,
+"precip_days": 15.2,
+"dew": null,
+"humidity": 76.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"takayama": {
+"title": "Takayama, Gifu",
+"box": {
+"location": "Takayama (1991\u20132020 normals, extremes 1899\u2013present)",
+"source": " ",
+"raindays_unit": "0.5 mm",
+"Feb": {
+"high": 4.7,
+"low": -4.9,
+"sun": 115.6,
+"d_sun": null,
+"precip_days": 14.3,
+"dew": null,
+"humidity": 78.0
+},
+"Mar": {
+"high": 9.8,
+"low": -1.6,
+"sun": 153.8,
+"d_sun": null,
+"precip_days": 14.9,
+"dew": null,
+"humidity": 73.0
+},
+"Apr": {
+"high": 17.0,
+"low": 3.4,
+"sun": 173.5,
+"d_sun": null,
+"precip_days": 12.6,
+"dew": null,
+"humidity": 68.0
+},
+"May": {
+"high": 22.9,
+"low": 9.4,
+"sun": 189.2,
+"d_sun": null,
+"precip_days": 11.8,
+"dew": null,
+"humidity": 68.0
+},
+"Jun": {
+"high": 26.1,
+"low": 14.9,
+"sun": 143.6,
+"d_sun": null,
+"precip_days": 13.2,
+"dew": null,
+"humidity": 74.0
+}
+},
+"n_boxes": 4,
+"note": ""
 }
 }

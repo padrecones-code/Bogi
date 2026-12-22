@@ -18,7 +18,7 @@ CUR = {"www.kayak.co.uk": "GBP", "www.kayak.com.au": "AUD", "www.kayak.com": "US
 JOIN = {("MEL", "BBK"): ("k_MEL_JNB", "k2_JNB_BBK"), ("MEL", "MQP"): ("k_MEL_JNB", "k2_JNB_MQP"), ("MEL", "VNX"): ("k_MEL_JNB", "k2_JNB_VNX"),
         ("MEL", "ASW"): ("k_MEL_CAI", "k2_CAI_ASW"), ("MEL", "HRG"): ("k_MEL_CAI", "k2_CAI_HRG"), ("MEL", "LXR"): ("k_MEL_CAI", "k2_CAI_LXR"),
         ("MEL", "JLR"): ("k_MEL_DEL", "k2_DEL_JLR"), ("LON", "JLR"): ("k_LON_DEL", "k2_DEL_JLR"), ("MEL", "UDR"): ("k_MEL_DEL", "k2_DEL_UDR"),
-        ("MEL", "JDH"): ("k_MEL_DEL", "k2_DEL_JDH"), ("MEL", "DHM"): ("k_MEL_DEL", "k_DEL_DHM")}
+        ("MEL", "JDH"): ("k_MEL_DEL", "k2_DEL_JDH"), ("MEL", "DHM"): ("k_MEL_DEL", "k_DEL_DHM"), ("MEL", "HER"): ("k_MEL_ATH", "k2_ATH_HER")}
 WIDE = {("MEL", "TUN"): "k2_AU_TUN"}  # only an all-Australia page exists
 
 def one(key, m):

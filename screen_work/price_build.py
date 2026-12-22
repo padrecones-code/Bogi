@@ -27,8 +27,8 @@ def one(key, m):
     if not r or r["status"] != 200 or r["refused"]: return None
     c = CUR[(r["final"] or r["url"]).split("/")[2]]; t = r["typ"]; v = r["month"].get(m)
     if v: return v, c, "month", t, r
-    if t: return sum(t) / 2, c, "range", t, r
     if r["avg12"]: return r["avg12"], c, "year", t, r
+    if t: return sum(t) / 2, c, "range", t, r
     return None
 
 def fare(side, gw, p):
@@ -85,6 +85,9 @@ def hotel(pid, p):
         g = "weak" if len(L) < 2 else "rough" if capped or H.get("local") else "fair"
     return dict(list=L, usd=mean * (fac or 1), qlo=min(q), qhi=max(q), raw=raw, fac=fac, basis=basis, grade=g, dated=dated, meals=H.get("meals", ""), note=H.get("why", ""))
 
+# light-aircraft flights the safari routes need on top of the main ticket: US$ return for one person
+EXTRA = {"mara": (471, "Nairobi Wilson to Masai Mara, published return fare including taxes", "https://www.masaimara.com/flights-to-masai-mara.php"),
+         "serengeti": (690, "Kilimanjaro to Seronera, two one-way fares at the middle of KAYAK's typical US$332-358", "https://www.kayak.com/flight-routes/Arusha-Kilimanjaro-JRO/Seronera-SEU")}
 CHK, ALT = json.load(open("stopover_check.json")), json.load(open("stopover_alternatives.json"))
 def stop(pid, side):
     """(status, text) for an outbound journey with no wait over 3 hours"""
@@ -99,17 +102,17 @@ def rows():
     out = []
     for r in load():
         p, i = r["p"], r["id"]; a, b = DATES[p]; L, M, H = fare("LON", r["gw"]["LON"], p), fare("MEL", r["gw"]["MEL"], p), hotel(i, p)
-        tot = None if L["amount"] is None or M["amount"] is None else L["amount"] + conv(M["amount"], "AUD", "GBP") + conv(H["usd"], "USD", "GBP") * NIGHTS
-        out.append(dict(r=r, id=i, p=p, a=a, b=b, L=L, M=M, H=H, gbp=tot, aud=None if tot is None else tot * PER_GBP["AUD"], sL=stop(i, "LON"), sM=stop(i, "MEL"), iL=link("LON", r["gw"]["LON"], a, b), iM=link("MEL", r["gw"]["MEL"], a, b)))
+        tot = None if L["amount"] is None or M["amount"] is None else L["amount"] + conv(M["amount"], "AUD", "GBP") + conv(H["usd"], "USD", "GBP") * NIGHTS + conv(2 * EXTRA.get(i, (0,))[0], "USD", "GBP")
+        out.append(dict(r=r, id=i, p=p, a=a, b=b, L=L, M=M, H=H, X=EXTRA.get(i), gbp=tot, aud=None if tot is None else tot * PER_GBP["AUD"], sL=stop(i, "LON"), sM=stop(i, "MEL"), iL=link("LON", r["gw"]["LON"], a, b), iM=link("MEL", r["gw"]["MEL"], a, b)))
     return out
 def main():
     R = rows(); n = lambda x: "no data" if x is None else round(x); w = csv.writer(open("../prices_2027.csv", "w", newline=""))
-    w.writerow("period,depart,return,nights,place,country,region,status,london_airport_to,london_fare_gbp,london_fare_basis,london_fare_confidence,london_typical_low_gbp,london_typical_high_gbp,london_fare_source,melbourne_airport_to,melbourne_fare_aud,melbourne_fare_basis,melbourne_fare_confidence,melbourne_typical_low_aud,melbourne_typical_high_aud,melbourne_fare_source,transfer_from_airport_not_priced,hotels_quoted_price_usd,hotel_quoted_low_aud,hotel_quoted_high_aud,hotel_quoted_low_gbp,hotel_quoted_high_gbp,hotel_estimate_aud_per_night,hotel_estimate_gbp_per_night,hotel_basis,hotel_confidence,hotel_includes,hotel_note,hotel_source,total_for_two_aud,total_for_two_gbp,london_3h_rule_outbound,london_3h_route,melbourne_3h_rule_outbound,melbourne_3h_route,ita_link_london,ita_link_melbourne,pages_read,exchange_rate_source".split(","))
+    w.writerow("period,depart,return,nights,place,country,region,status,london_airport_to,london_fare_gbp,london_fare_basis,london_fare_confidence,london_typical_low_gbp,london_typical_high_gbp,london_fare_source,melbourne_airport_to,melbourne_fare_aud,melbourne_fare_basis,melbourne_fare_confidence,melbourne_typical_low_aud,melbourne_typical_high_aud,melbourne_fare_source,light_aircraft_usd_return_per_person,light_aircraft_source,transfer_from_airport_not_priced,hotels_quoted_price_usd,hotel_quoted_low_aud,hotel_quoted_high_aud,hotel_quoted_low_gbp,hotel_quoted_high_gbp,hotel_estimate_aud_per_night,hotel_estimate_gbp_per_night,hotel_basis,hotel_confidence,hotel_includes,hotel_note,hotel_source,total_for_two_aud,total_for_two_gbp,london_3h_rule_outbound,london_3h_route,melbourne_3h_rule_outbound,melbourne_3h_route,ita_link_london,ita_link_melbourne,pages_read,exchange_rate_source".split(","))
     for x in R:
         r, L, M, H = x["r"], x["L"], x["M"], x["H"]; tr = lambda s: f"{r[s + '_routing'].split(' + ', 1)[1]} ({r[s + '_transfer_h']} h)" if " + " in r[s + "_routing"] else ""
         t = tr("london") if tr("london") == tr("melbourne") else f"from London route: {tr('london')}; from Melbourne route: {tr('melbourne')}"
         w.writerow([r["period_dates"], x["a"], x["b"], NIGHTS, r["destination"], r["country"], r["region"], "pending the rain rule" if r["pending"] else {"PASS": "pass", "BORDERLINE": "borderline"}[r["round2_verdict"]],
-            r["gw"]["LON"], n(L["amount"]), L["basis"], L["grade"], n(L["lo"]), n(L["hi"]), " ".join(L["urls"]), r["gw"]["MEL"], n(M["amount"]), M["basis"], M["grade"], n(M["lo"]), n(M["hi"]), " ".join(M["urls"]), t,
+            r["gw"]["LON"], n(L["amount"]), L["basis"], L["grade"], n(L["lo"]), n(L["hi"]), " ".join(L["urls"]), r["gw"]["MEL"], n(M["amount"]), M["basis"], M["grade"], n(M["lo"]), n(M["hi"]), " ".join(M["urls"]), x["X"][0] if x["X"] else "", f"{x['X'][1]}: {x['X'][2]}" if x["X"] else "", t,
             "; ".join(f"{h['name']} {'(' + str(h['stars']) + '-star) ' if h['stars'] else ''}{round(h['usd'])}{' [' + h['note'] + ']' if h['note'] else ''}" for h in H["list"]), *(n(conv(H[k], "USD", c)) for c in ("AUD", "GBP") for k in ("qlo", "qhi")), n(conv(H["usd"], "USD", "AUD")), n(conv(H["usd"], "USD", "GBP")), H["basis"], H["grade"], H["meals"] or "room only or breakfast; not stated", H["note"], " ".join(dict.fromkeys(h["url"] for h in H["list"])),
             n(x["aud"]), n(x["gbp"]), x["sL"][0], x["sL"][1], x["sM"][0], x["sM"][1], x["iL"], x["iM"], max([L["checked"], M["checked"]] + [h["checked"] for h in H["list"]]), FX_URL])
     print(len(R), "rows;", sum(x["gbp"] is None for x in R), "without a total")

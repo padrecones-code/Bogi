@@ -12,13 +12,13 @@ MARK = {"month": "", "odd": "†", "year": "‡", "join": "§", "wide": "¶"}
 a = lambda u, t, c="": f'<a href="{e(u)}"{f" class={c}" if c else ""}>{t}</a>'
 def fcell(F, s):
     if F["amount"] is None: return "<td>no data</td>"
-    return f'<td>{a(F["urls"][0], m(F["amount"], s))}{" + " + a(F["urls"][1], "2nd flight") if len(F["urls"]) > 1 else ""}<sup>{MARK[F["kind"]]}</sup></td>'
+    return f'<td>{a(F["urls"][0], m(F["amount"], s))}<sup>{a(F["urls"][1], MARK[F["kind"]]) if len(F["urls"]) > 1 else MARK[F["kind"]]}</sup></td>'
 def rule(x):
     o = []
     for n, s in (("London", x["sL"]), ("Melbourne", x["sM"])):
         if s[0] == "yes": continue
         o.append(f"{n}: slower route" if s[0].startswith("yes") else f"{n}: none found")
-    return f'<td class="{"bad" if any("none" in y for y in o) else "mid" if o else ""}">{"; ".join(o) or "Yes, both"}</td>'
+    return f'<td class="nw {"bad" if any("none" in y for y in o) else "mid" if o else ""}">{"; ".join(o) or "Yes, both"}</td>'
 def table(p):
     out = []; n = 0
     for g in regs:
@@ -29,10 +29,10 @@ def table(p):
             n += 1; H = x["H"]; r = x["r"]
             tag = '<span class="tag">Waiting on the rain rule</span>' if r["pending"] else ""
             meal = " with meals" if H["dated"] else ""
-            out.append(f'<tr><td class="pl"><b>{e(r["destination"])}</b>{tag}</td>{fcell(x["L"], "£")}{fcell(x["M"], "A$")}<td>{m(conv(H["usd"], "USD", "AUD"), "A$", 5)} <span class="q">/ {m(conv(H["usd"], "USD", "GBP"), "£", 5)}{meal}</span></td><td class="tot">{"no total" if x["aud"] is None else m(x["aud"], "A$", 100)}</td><td class="tot">{"no total" if x["gbp"] is None else m(x["gbp"], "£", 50)}</td>{rule(x)}<td>{a(x["iL"], "London")} · {a(x["iM"], "Melb.")}</td></tr>')
+            out.append(f'<tr><td class="pl"><b>{e(r["destination"])}</b>{tag}</td>{fcell(x["L"], "£")}{fcell(x["M"], "A$")}<td>{m(conv(H["usd"], "USD", "AUD"), "A$", 5)} <span class="q">/ {m(conv(H["usd"], "USD", "GBP"), "£", 5)}{meal}</span>{"" if H["grade"] == "fair" else f'<span class="gr">{H["grade"]}</span>'}</td><td class="tot">{"no total" if x["aud"] is None else m(x["aud"], "A$", 100)}</td><td class="tot">{"no total" if x["gbp"] is None else m(x["gbp"], "£", 50)}</td>{rule(x)}<td class="nw">{a(x["iL"], "London")} · {a(x["iM"], "Melbourne")}</td></tr>')
         out.append("</tbody>")
     return "".join(out), n
-HEAD = '<colgroup><col style="width:29%"><col style="width:9.5%"><col style="width:14.5%"><col style="width:15.5%"><col style="width:7.5%"><col style="width:7.5%"><col style="width:9%"><col style="width:7.5%"></colgroup><thead><tr><th>Place</th><th>London return, one person</th><th>Melbourne return, one person</th><th>Hotel room, per night</th><th>Total for two, A$</th><th>Total for two, £</th><th>3-hour stopover rule (outbound)</th><th>Open a live ITA search</th></tr></thead>'
+HEAD = '<colgroup><col style="width:27%"><col style="width:7.5%"><col style="width:8.5%"><col style="width:16.5%"><col style="width:6.5%"><col style="width:6.5%"><col style="width:14%"><col style="width:13.5%"></colgroup><thead><tr><th>Place</th><th>London return, one person</th><th>Melbourne return, one person</th><th>Hotel room, per night</th><th>Total for two, A$</th><th>Total for two, £</th><th>3-hour stopover rule (outbound)</th><th>Open a live ITA search</th></tr></thead>'
 T = {p: table(p) for p in P}; assert sum(T[p][1] for p in P) == 96
 sec = "".join(f'<section class="{"pb" if p == "P1" else "w"}"><h2>{TITLE[p][0]}<span>{TITLE[p][1]}, {NIGHTS} nights</span></h2><table class="t">{HEAD}{T[p][0]}</table></section>' for p in P)
 # hotels appendix: one row per place, quoted prices
@@ -51,24 +51,25 @@ ex = "".join(f'<tr><td><b>{e(seen[i][0]["r"]["destination"])}</b></td><td>{side}
 X = text(R, seen)
 CSS = """
 @page{size:A4 landscape;margin:11mm 12mm 13mm}*{box-sizing:border-box}
-body{font:10.5pt/1.38 Carlito,sans-serif;color:#22302f;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:10.3pt/1.34 Carlito,sans-serif;color:#22302f;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 h1{font:700 24pt/1.1 Carlito;margin:0 0 2mm;color:#12403d}h2{font:700 16pt/1.2 Carlito;margin:0 0 2mm;color:#12403d;break-after:avoid}h2 span{font:400 11.5pt Carlito;color:#5d6d6b;margin-left:3mm}
-h3{font:700 11.5pt/1.3 Carlito;margin:4mm 0 1.2mm;color:#12403d;break-after:avoid}p{margin:0 0 2.2mm;max-width:225mm}.sub{font-size:12.5pt;color:#4a5b59;margin-bottom:4mm}
+h3{font:700 11.5pt/1.3 Carlito;margin:3mm 0 1mm;color:#12403d;break-after:avoid}p{margin:0 0 2.2mm;max-width:260mm}.sub{font-size:12pt;color:#4a5b59;margin-bottom:3mm}
 ul{margin:0 0 2mm;padding-left:5mm;max-width:225mm}li{margin-bottom:1.1mm}a{color:#0c5f8a;text-decoration:none}
 .pb{break-before:page}.w{margin-top:8mm}
 table{border-collapse:collapse;width:100%}.t{table-layout:fixed}.t th,.t td{text-align:left;vertical-align:top;padding:.95mm 1.5mm;font-size:9.8pt;line-height:1.27}
 .t thead th{font-size:9pt;color:#5d6d6b;font-weight:600;border-bottom:1pt solid #9fb0ad;vertical-align:bottom}.t td{border-bottom:.5pt solid #dfe5e3}.t tr{break-inside:avoid}
 .t .g th{background:#e9f1ef;color:#12403d;font-size:10.5pt;font-weight:700;padding:.9mm 1.5mm}.t .g{break-after:avoid}
-.pl b{font-size:10pt}.q{color:#4a5b59}.tot{font-weight:700}.bad{color:#9a2b16}.mid{color:#7a4b00}sup{line-height:0;font-size:8pt}
+.pl b{font-size:10pt}.q{color:#4a5b59}.gr{color:#7a4b00;font-size:9pt;margin-left:1.5mm}.tot{font-weight:700}.nw{white-space:nowrap}.bad{color:#9a2b16}.mid{color:#7a4b00}sup{line-height:0;font-size:8pt}
 .tag{display:inline-block;background:#fbe6b8;color:#5c4200;border-radius:2pt;font-size:8.8pt;line-height:1.2;padding:.2mm 1.4mm;margin-left:1.5mm}
-.key{background:#f4f7f6;padding:3mm 4mm;margin:0 0 4mm;break-inside:avoid}.key h3{margin-top:0}.h i{font-style:normal;color:#5d6d6b}.two{display:grid;grid-template-columns:1fr 1fr;gap:3mm 9mm}
+.key{background:#f4f7f6;padding:2.5mm 4mm 1.5mm;margin:0 0 3mm;break-inside:avoid}.key h3{margin-top:0}.h i{font-style:normal;color:#5d6d6b}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 9mm}.two ul{margin-bottom:0}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 8mm}
 """
 DOC = f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Holiday prices for 2027</title><style>{CSS}</style></head><body>
 <h1>What the 2027 holidays might cost</h1><p class="sub">Indicative flight and hotel prices for two people, one flying from London and one from Melbourne, on the 96 place-and-date options still on the list.</p>
 {X["top"]}{sec}
 <section class="pb"><h2>Stopovers longer than 3 hours</h2>{X["stops"]}<table class="t"><colgroup><col style="width:25%"><col style="width:10%"><col style="width:22%"><col style="width:43%"></colgroup><thead><tr><th>Place</th><th>From</th><th>Trip with every wait 3 hours or less?</th><th>Route found</th></tr></thead><tbody>{ex}</tbody></table></section>
-<section class="pb">{X["odd"]}</section>
-<section class="pb"><h2>Hotels used</h2>{X["hot"]}{hot}</section>
+<section class="w">{X["odd"]}</section>
+<section class="pb">{X["trust"]}</section>
+<section class="w"><h2>Hotels used</h2>{X["hot"]}{hot}</section>
 </body></html>"""
-open(sys.argv[1], "w").write(DOC)
+open(sys.argv[1], "w").write(DOC.replace("Page {odd} explains", f"Page {sys.argv[2]} explains" if len(sys.argv) > 2 else "The section on trust explains"))
 print({p: T[p][1] for p in P}, "rows; fares", {k: sum(x[s]["kind"] == k for x in R for s in "LM" if x[s]["amount"]) for k in MARK})

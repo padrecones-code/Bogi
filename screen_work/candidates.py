@@ -166,5 +166,5 @@ C = [
 ]
 import os as _os
 if _os.environ.get("SCREEN_EXTRA"):
-    from candidates_extra import C2
-    C = C + C2
+    from candidates_extra import C2, C3
+    C = C + C2 + (C3 if _os.environ["SCREEN_EXTRA"] == "2" else [])

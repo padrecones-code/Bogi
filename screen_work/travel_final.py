@@ -6,7 +6,8 @@ P1 = json.load(open("travel_phase1.json"))
 P2 = json.load(open("travel_phase2.json")) if os.path.exists("travel_phase2.json") else {}
 import os as _os
 _LON = int(_os.environ.get("SCREEN_LON_LIMIT_H", "16"))
-LIM = {"LON": ((_LON - 1) * 60, (_LON + 1) * 60), "MEL": (21 * 60, 23 * 60)}
+_MEL = int(_os.environ.get("SCREEN_MEL_LIMIT_H", "22"))
+LIM = {"LON": ((_LON - 1) * 60, (_LON + 1) * 60), "MEL": ((_MEL - 1) * 60, (_MEL + 1) * 60)}
 OSRM_SRC = "OSRM road routing on OpenStreetMap (router.project-osrm.org), free-flow driving time"
 def transfer(c, airport):
     """returns (minutes, mode, source)"""

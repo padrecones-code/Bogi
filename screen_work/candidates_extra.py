@@ -50,3 +50,28 @@ C2 = [
 ("kakheti","Kakheti wine country (Sighnaghi)","Georgia","Central Asia & Caucasus",41.62,45.92,False,["TBS"],"road"),
 ("nafplio","Peloponnese (Nafplio)","Greece","Eastern Mediterranean",37.57,22.80,True,["ATH"],"road"),
 ]
+
+# third round: places the longer Melbourne limit (26 h) brings into range
+C3 = [
+("abruzzo","Abruzzo hills (Sulmona)","Italy","Eastern Mediterranean",42.05,13.93,False,["FCO","PSR"],"road"),
+("abruzzo_coast","Abruzzo coast (Vasto)","Italy","Eastern Mediterranean",42.11,14.71,True,["FCO","PSR"],"road"),
+("puglia","Puglia (Ostuni / Valle d'Itria)","Italy","Eastern Mediterranean",40.73,17.58,True,["BRI","BDS"],"road"),
+("amalfi","Amalfi Coast and Naples","Italy","Eastern Mediterranean",40.63,14.60,True,["NAP","FCO"],"road"),
+("tuscany","Tuscany (Siena / Chianti)","Italy","Eastern Mediterranean",43.32,11.33,False,["FLR","PSA","FCO"],"road"),
+("sardinia","Sardinia (Cagliari)","Italy","Eastern Mediterranean",39.22,9.12,True,["CAG"],"road"),
+("split","Dalmatia (Split)","Croatia","Eastern Mediterranean",43.51,16.44,True,["SPU"],"road"),
+("dubrovnik","Dubrovnik","Croatia","Eastern Mediterranean",42.65,18.09,True,["DBV"],"road"),
+("montenegro","Bay of Kotor","Montenegro","Eastern Mediterranean",42.42,18.77,True,["TIV","DBV","TGD"],"road"),
+("albania","Albanian Riviera (Himare)","Albania","Eastern Mediterranean",40.10,19.75,True,["TIA"],"road"),
+("kefalonia","Kefalonia","Greece","Eastern Mediterranean",38.18,20.49,True,["EFL"],"road"),
+("mani","Kalamata and the Mani","Greece","Eastern Mediterranean",36.90,22.23,True,["KLX","ATH"],"road"),
+("seville","Seville","Spain","North-west Africa & Atlantic",37.39,-5.98,False,["SVQ","AGP"],"road"),
+("ronda","Ronda and the white villages","Spain","North-west Africa & Atlantic",36.74,-5.17,False,["AGP"],"road"),
+("granada","Granada and the Alpujarras","Spain","North-west Africa & Atlantic",37.18,-3.60,False,["GRX","AGP"],"road"),
+("valencia","Valencia","Spain","North-west Africa & Atlantic",39.47,-0.38,True,["VLC"],"road"),
+("mallorca","Mallorca","Spain","North-west Africa & Atlantic",39.77,2.71,True,["PMI"],"road"),
+("algarve","Algarve","Portugal","North-west Africa & Atlantic",37.10,-8.25,True,["FAO","LIS"],"road"),
+("alentejo","Alentejo (Evora)","Portugal","North-west Africa & Atlantic",38.57,-7.91,False,["LIS"],"road"),
+("provence","Provence (Avignon)","France","North-west Africa & Atlantic",43.95,4.81,False,["MRS","NCE"],"road"),
+("tunis","Tunis, Carthage and Sidi Bou Said","Tunisia","North-west Africa & Atlantic",36.87,10.34,True,["TUN"],"road"),
+]

@@ -38,8 +38,8 @@ def options(c, side):
         la = [lay_min(x) for x in a["layovers"]]; lb = [lay_min(x) for x in b["layovers"]]
         lays = la + [it["wait"]] + lb
         out.append(dict(kind="constructed", route=it["route"], airport=it["dest"], flight_min=it["minutes"] - sum(lays), layovers=lays, minutes=it["minutes"],
-                        flights=it["flights"], airlines=it["airlines"], fetched="2026-12-21",
-                        src=f"FlightAware Flight Finder legs {a['orig']}→{it['hub']} and {it['hub']}→{it['dest']} (accessed 2026-12-21); connection built by matching times, assuming daily operation and ≥90 min connection"))
+                        flights=it["flights"], airlines=it["airlines"], fetched=it.get("fetched", "2026-12-21"),
+                        src=f"FlightAware Flight Finder legs {a['orig']}→{it['hub']} and {it['hub']}→{it['dest']} (accessed {it.get('fetched', '2026-12-21')}); connection built by matching times, assuming daily operation and ≥90 min connection"))
     res = []
     for o in out:
         tm, mode, tsrc = transfer(c, o["airport"])

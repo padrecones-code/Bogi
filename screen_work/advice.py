@@ -8,7 +8,8 @@ SLUG = {"United Arab Emirates":"united-arab-emirates","Qatar":"qatar","Oman":"om
 "Myanmar":"myanmar","Malaysia":"malaysia","Singapore":"singapore","Indonesia":"indonesia","Philippines":"philippines","Hong Kong (China)":"hong-kong",
 "Taiwan":"taiwan","Japan":"japan","South Korea":"south-korea","China":"china","Mexico":"mexico","USA":"usa","Barbados":"barbados",
 "Antigua and Barbuda":"antigua-and-barbuda","St Lucia":"st-lucia","Jamaica":"jamaica","Bahamas":"bahamas","Dominican Republic":"dominican-republic",
-"Aruba (Netherlands)":"aruba","Cuba":"cuba","Turks and Caicos":"turks-and-caicos-islands","Costa Rica":"costa-rica","Australia":"australia","Fiji":"fiji"}
+"Aruba (Netherlands)":"aruba","Cuba":"cuba","Turks and Caicos":"turks-and-caicos-islands","Costa Rica":"costa-rica","Australia":"australia","Fiji":"fiji",
+"Uzbekistan":"uzbekistan","Georgia":"georgia","Armenia":"armenia","Azerbaijan":"azerbaijan","Kazakhstan":"kazakhstan","Italy":"italy","Spain":"spain"}
 SR_COUNTRY = {"Turkey":"Turkey (Türkiye)","Portugal":"Portugal (Madeira)","Cape Verde":"Cape Verde (Cabo Verde)","France (Réunion)":"France (Réunion)",
 "Zimbabwe / Zambia":"Zimbabwe","Spain (Canary Islands)":"Spain (Canary Islands)"}
 # FCDO area-specific verdicts, read from the 'warnings-and-insurance' part of each country's GOV.UK advice (content API, fetched 21 Dec 2026).
@@ -25,6 +26,9 @@ FCDO_AREA = {
  "kohchang": ("none", "FCDO all-but-essential zone is within 20km of the Thailand–Cambodia land border; Trat airport, Ao Thammachat pier and Koh Chang are 41–46 km from it (Natural Earth 1:10m boundary, own calculation), so outside it."),
  "djerba": ("none", "Djerba is in Medenine Governorate north of the C118, explicitly excluded from the 75km Libya-border advice."),
  "rwanda": ("none", "Only Rusizi District near the DRC border is all-but-essential; Musanze/Volcanoes NP not named."),
+ "dharamshala": ("none", "Himachal Pradesh; FCDO advises against all travel to the neighbouring Union Territory of Jammu and Kashmir, not to Himachal Pradesh."),
+ "shimla": ("none", "Himachal Pradesh; not in FCDO's Jammu and Kashmir, Pakistan-border or Manipur areas."),
+ "jaisalmer": ("none", "FCDO advises against all travel within 10km of the India-Pakistan border; Jaisalmer city is well outside that strip."),
  "diani": ("none", "Kenya advice-against areas are the Somalia border counties and the coast north of the Galana River; Diani (Kwale) not included."),
 }
 def fcdo(c):

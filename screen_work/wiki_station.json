@@ -4966,5 +4966,2278 @@
 },
 "n_boxes": 1,
 "note": ""
+},
+"jebelakhdar": {
+"title": "Saiq",
+"box": {
+"location": "Saiq",
+"source": "NOAA  [[Deutscher Wetterdienst]] (precipitation days 2004-2019)",
+"raindays_unit": "1 mm",
+"Feb": {
+"high": 13.5,
+"low": 6.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.2,
+"dew": null,
+"humidity": 58.0
+},
+"Mar": {
+"high": 16.9,
+"low": 9.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.1,
+"dew": null,
+"humidity": 45.0
+},
+"Apr": {
+"high": 20.8,
+"low": 12.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": 41.0
+},
+"May": {
+"high": 24.7,
+"low": 16.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.1,
+"dew": null,
+"humidity": 31.0
+},
+"Jun": {
+"high": 27.6,
+"low": 19.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.2,
+"dew": null,
+"humidity": 27.0
+}
+},
+"n_boxes": 1,
+"note": "nearest available table"
+},
+"wahiba": {
+"title": "Ibra, Oman",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"liwa": {
+"title": "Liwa Oasis",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"jodhpur": {
+"title": "Jodhpur",
+"box": {
+"location": "Jodhpur (1991\u20132020, extremes 1901\u2013present)",
+"source": "[[India Meteorological Department]] (sun 1971\u20132000)<ref name=IMDnormals> Tokyo Climate Center (mean temperatures 1991\u20132020),<ref name=TCC1>",
+"raindays_unit": "",
+"Feb": {
+"high": 27.4,
+"low": 11.7,
+"sun": 291.0,
+"d_sun": null,
+"precip_days": 0.6,
+"dew": 7.0,
+"humidity": 24.0
+},
+"Mar": {
+"high": 33.4,
+"low": 17.3,
+"sun": 288.3,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": 7.0,
+"humidity": 22.0
+},
+"Apr": {
+"high": 38.4,
+"low": 22.6,
+"sun": 279.0,
+"d_sun": null,
+"precip_days": 0.6,
+"dew": 8.0,
+"humidity": 19.0
+},
+"May": {
+"high": 41.2,
+"low": 26.5,
+"sun": 285.2,
+"d_sun": null,
+"precip_days": 1.2,
+"dew": 12.0,
+"humidity": 20.0
+},
+"Jun": {
+"high": 40.0,
+"low": 27.8,
+"sun": 132.0,
+"d_sun": null,
+"precip_days": 2.1,
+"dew": 19.0,
+"humidity": 33.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"jaisalmer": {
+"title": "Jaisalmer",
+"box": {
+"location": "Jaisalmer (1991\u20132020, extremes 1948\u2013present)",
+"source": "[[India Meteorological Department]]<ref>{{cite web Tokyo Climate Center (mean temperatures 1991\u20132020),<ref name=TCC1>",
+"raindays_unit": "",
+"Feb": {
+"high": 27.3,
+"low": 12.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": 10.0,
+"humidity": 27.0
+},
+"Mar": {
+"high": 33.4,
+"low": 18.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.6,
+"dew": 13.0,
+"humidity": 23.0
+},
+"Apr": {
+"high": 38.9,
+"low": 23.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": 14.0,
+"humidity": 20.0
+},
+"May": {
+"high": 42.1,
+"low": 26.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.9,
+"dew": 17.0,
+"humidity": 21.0
+},
+"Jun": {
+"high": 41.1,
+"low": 27.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": 22.0,
+"humidity": 31.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"mountabu": {
+"title": "Abu Raj",
+"box": {
+"location": "Mount Abu (1991\u20132020, extremes 1901\u20132020)",
+"source": "[[India Meteorological Department]]<ref name=IMDnormals> ",
+"raindays_unit": "",
+"Feb": {
+"high": 22.6,
+"low": 5.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": null,
+"humidity": 42.0
+},
+"Mar": {
+"high": 26.9,
+"low": 10.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.1,
+"dew": null,
+"humidity": 37.0
+},
+"Apr": {
+"high": 30.9,
+"low": 15.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": null,
+"humidity": 37.0
+},
+"May": {
+"high": 32.5,
+"low": 18.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.3,
+"dew": null,
+"humidity": 41.0
+},
+"Jun": {
+"high": 30.3,
+"low": 18.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.3,
+"dew": null,
+"humidity": 56.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"ranthambore": {
+"title": "Sawai Madhopur",
+"box": {
+"location": "Sawai Madhopur (1991\u20132020, extremes 1969\u20132012)",
+"source": "[[India Meteorological Department]]<ref>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 27.5,
+"low": 11.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.9,
+"dew": null,
+"humidity": 37.0
+},
+"Mar": {
+"high": 34.0,
+"low": 17.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": null,
+"humidity": 31.0
+},
+"Apr": {
+"high": 39.5,
+"low": 22.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.7,
+"dew": null,
+"humidity": 24.0
+},
+"May": {
+"high": 42.3,
+"low": 27.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.1,
+"dew": null,
+"humidity": 25.0
+},
+"Jun": {
+"high": 40.3,
+"low": 27.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.5,
+"dew": null,
+"humidity": 39.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"bandhavgarh": {
+"title": "Umaria",
+"box": {
+"location": "Umaria (1991\u20132020, extremes 1932\u20132011)",
+"source": "[[India Meteorological Department]]<ref>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 28.6,
+"low": 10.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.5,
+"dew": null,
+"humidity": 46.0
+},
+"Mar": {
+"high": 34.1,
+"low": 14.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": 34.0
+},
+"Apr": {
+"high": 39.0,
+"low": 19.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.1,
+"dew": null,
+"humidity": 30.0
+},
+"May": {
+"high": 41.8,
+"low": 24.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.3,
+"dew": null,
+"humidity": 27.0
+},
+"Jun": {
+"high": 38.1,
+"low": 24.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.2,
+"dew": null,
+"humidity": 51.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"pench": {
+"title": "Seoni, Madhya Pradesh",
+"box": {
+"location": "Seoni, Madhya Pradesh (1991\u20132020, extremes 1901\u20132012)",
+"source": "[[India Meteorological Department]]<ref>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 29.7,
+"low": 16.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.4,
+"dew": null,
+"humidity": 50.0
+},
+"Mar": {
+"high": 34.2,
+"low": 21.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": 44.0
+},
+"Apr": {
+"high": 38.1,
+"low": 25.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.7,
+"dew": null,
+"humidity": 37.0
+},
+"May": {
+"high": 40.4,
+"low": 28.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": 33.0
+},
+"Jun": {
+"high": 35.3,
+"low": 26.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 61.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"kabini": {
+"title": "Mysore",
+"box": {
+"location": "Mysore (1991\u20132020, extremes 1901\u20132020)",
+"source": "[[India Meteorological Department]]<ref>{{cite web Weather Atlas<ref name=\"Weather Atlas\">{{cite web",
+"raindays_unit": "",
+"Feb": {
+"high": 31.4,
+"low": 17.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 0.2,
+"dew": null,
+"humidity": 49.0
+},
+"Mar": {
+"high": 33.6,
+"low": 19.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.1,
+"dew": null,
+"humidity": 45.0
+},
+"Apr": {
+"high": 34.3,
+"low": 21.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.9,
+"dew": null,
+"humidity": 50.0
+},
+"May": {
+"high": 33.4,
+"low": 21.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.3,
+"dew": null,
+"humidity": 62.0
+},
+"Jun": {
+"high": 30.0,
+"low": 20.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 73.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"rishikesh": {
+"title": "Dehradun",
+"box": {
+"location": "Dehradun (1991\u20132020, extremes 1901\u2013present)",
+"source": "[[India Meteorological Department]]<ref>{{cite web Tokyo Climate Center (mean temperatures 1991\u20132020)<ref name=TCC1>",
+"raindays_unit": "",
+"Feb": {
+"high": 22.5,
+"low": 9.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.8,
+"dew": null,
+"humidity": 56.0
+},
+"Mar": {
+"high": 27.4,
+"low": 13.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.2,
+"dew": null,
+"humidity": 45.0
+},
+"Apr": {
+"high": 32.5,
+"low": 17.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.7,
+"dew": null,
+"humidity": 35.0
+},
+"May": {
+"high": 35.3,
+"low": 21.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.8,
+"dew": null,
+"humidity": 37.0
+},
+"Jun": {
+"high": 34.1,
+"low": 23.2,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.3,
+"dew": null,
+"humidity": 55.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"corbett": {
+"title": "Pantnagar",
+"box": {
+"location": "Pantnagar (1991\u20132020, extremes 1985\u20132020)",
+"source": "[[India Meteorological Department]]<ref>{{cite web ",
+"raindays_unit": "",
+"Feb": {
+"high": 24.0,
+"low": 7.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.2,
+"dew": null,
+"humidity": 57.0
+},
+"Mar": {
+"high": 29.2,
+"low": 11.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.6,
+"dew": null,
+"humidity": 46.0
+},
+"Apr": {
+"high": 34.9,
+"low": 16.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.3,
+"dew": null,
+"humidity": 33.0
+},
+"May": {
+"high": 36.7,
+"low": 21.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.3,
+"dew": null,
+"humidity": 40.0
+},
+"Jun": {
+"high": 35.8,
+"low": 24.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.6,
+"dew": null,
+"humidity": 56.0
+}
+},
+"n_boxes": 1,
+"note": "nearest available table"
+},
+"pilanesberg": {
+"title": "Rustenburg",
+"box": {
+"location": "Rustenburg",
+"source": "Rustenburg Local Municipality ",
+"raindays_unit": "",
+"Feb": {
+"high": 29.4,
+"low": 16.8,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 28.3,
+"low": 15.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 25.5,
+"low": 11.2,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 21.6,
+"low": 6.5,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 20.4,
+"low": 3.2,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"madikwe": {
+"title": "Gaborone",
+"box": {
+"location": "Gaborone (Sir Seretse Khama International Airport) 1991\u20132020 normals, extremes 1950\u2013present",
+"source": " Weatherbase (records)",
+"raindays_unit": "",
+"Feb": {
+"high": 31.9,
+"low": 19.4,
+"sun": 244.3,
+"d_sun": null,
+"precip_days": 7.8,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 30.5,
+"low": 17.8,
+"sun": 279.0,
+"d_sun": null,
+"precip_days": 6.5,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 28.0,
+"low": 13.5,
+"sun": 281.1,
+"d_sun": null,
+"precip_days": 3.4,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 25.3,
+"low": 8.4,
+"sun": 312.4,
+"d_sun": null,
+"precip_days": 1.2,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 22.4,
+"low": 5.0,
+"sun": 300.0,
+"d_sun": null,
+"precip_days": 0.8,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": "nearest available table"
+},
+"waterberg": {
+"title": "Bela-Bela",
+"box": {
+"location": "Bela-Bela (1961\u20131990)",
+"source": "South African Weather Service<ref name=\"saws-climstats\">{{cite web ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 29.0,
+"low": 17.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 28.0,
+"low": 15.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 26.0,
+"low": 12.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 24.0,
+"low": 7.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 21.0,
+"low": 3.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 1.0,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": "nearest available table"
+},
+"winelands": {
+"title": "Stellenbosch",
+"box": {
+"location": "Stellenbosch, Western Cape",
+"source": " ",
+"raindays_unit": "",
+"Feb": {
+"high": 28.1,
+"low": 16.3,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 26.4,
+"low": 15.1,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 23.2,
+"low": 12.6,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 19.4,
+"low": 10.1,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 16.2,
+"low": 7.2,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"samarkand": {
+"title": "Samarkand",
+"box": {
+"location": "Samarkand (1991\u20132020, extremes 1891\u2013present)",
+"source": "Pogoda.ru.net Weather Atlas (UV), Time and Date (dewpoints, 1985\u20132015), [[NOAA]]",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 9.5,
+"low": -0.2,
+"sun": 130.9,
+"d_sun": null,
+"precip_days": 13.0,
+"dew": -1.0,
+"humidity": 74.0
+},
+"Mar": {
+"high": 15.2,
+"low": 4.6,
+"sun": 172.2,
+"d_sun": null,
+"precip_days": 15.0,
+"dew": 2.0,
+"humidity": 70.0
+},
+"Apr": {
+"high": 21.4,
+"low": 9.7,
+"sun": 228.8,
+"d_sun": null,
+"precip_days": 13.0,
+"dew": 6.0,
+"humidity": 63.0
+},
+"May": {
+"high": 27.0,
+"low": 14.1,
+"sun": 297.7,
+"d_sun": null,
+"precip_days": 11.0,
+"dew": 9.0,
+"humidity": 54.0
+},
+"Jun": {
+"high": 32.4,
+"low": 18.0,
+"sun": 345.5,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": 9.0,
+"humidity": 42.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"bukhara": {
+"title": "Bukhara",
+"box": {
+"location": "Bukhara (1991\u20132020, extremes since 2000)",
+"source": "[[National Oceanic and Atmospheric Administration|NOAA]]<ref name=\"WMONormals\">{{cite web [[Deutscher Wetterdienst]] (humidity),<ref name = DWD>",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 10.0,
+"low": -0.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 75.0
+},
+"Mar": {
+"high": 17.1,
+"low": 4.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 72.0
+},
+"Apr": {
+"high": 24.4,
+"low": 10.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 59.0
+},
+"May": {
+"high": 30.7,
+"low": 15.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 46.0
+},
+"Jun": {
+"high": 36.0,
+"low": 19.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": 38.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"khiva": {
+"title": "Urgench",
+"box": {
+"location": "Urgench (1991\u20132020, extremes 1948\u2013present)",
+"source": "Pogoda.ru.net <ref name=\"pogoda\">{{cite web [[Deutscher Wetterdienst]] (Humidity 1961-1990),<ref name = DWD>",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 5.5,
+"low": -4.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 74.0
+},
+"Mar": {
+"high": 13.6,
+"low": 2.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 68.0
+},
+"Apr": {
+"high": 22.0,
+"low": 8.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 51.0
+},
+"May": {
+"high": 29.0,
+"low": 14.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 41.0
+},
+"Jun": {
+"high": 34.4,
+"low": 19.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 39.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"beijing": {
+"title": "Beijing",
+"box": {
+"location": "Beijing (Haidian, Beijing|Haidian District), elevation {{convert|46|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1961\u2013present)",
+"source": "[[China Meteorological Administration]]<ref> ",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 6.5,
+"low": -4.3,
+"sun": 183.6,
+"d_sun": null,
+"precip_days": 2.3,
+"dew": null,
+"humidity": 42.0
+},
+"Mar": {
+"high": 13.4,
+"low": 1.8,
+"sun": 220.2,
+"d_sun": null,
+"precip_days": 2.8,
+"dew": null,
+"humidity": 41.0
+},
+"Apr": {
+"high": 21.3,
+"low": 8.8,
+"sun": 233.1,
+"d_sun": null,
+"precip_days": 4.5,
+"dew": null,
+"humidity": 43.0
+},
+"May": {
+"high": 27.6,
+"low": 14.8,
+"sun": 250.5,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": null,
+"humidity": 48.0
+},
+"Jun": {
+"high": 31.0,
+"low": 19.7,
+"sun": 203.2,
+"d_sun": null,
+"precip_days": 10.3,
+"dew": null,
+"humidity": 60.0
+}
+},
+"n_boxes": 6,
+"note": ""
+},
+"xian": {
+"title": "Xi'an",
+"box": {
+"location": "Xi'an (Chang'an District, Xi'an|Chang'an District), elevation {{convert|445|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1967\u2013present)",
+"source": "China Meteorological Administration<ref name=\"Experience Template\">{{cite web ",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 9.3,
+"low": -1.1,
+"sun": 121.4,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 67.0
+},
+"Mar": {
+"high": 15.5,
+"low": 3.9,
+"sun": 160.2,
+"d_sun": null,
+"precip_days": 7.2,
+"dew": null,
+"humidity": 65.0
+},
+"Apr": {
+"high": 22.1,
+"low": 9.2,
+"sun": 185.1,
+"d_sun": null,
+"precip_days": 7.8,
+"dew": null,
+"humidity": 66.0
+},
+"May": {
+"high": 26.9,
+"low": 13.9,
+"sun": 200.1,
+"d_sun": null,
+"precip_days": 9.8,
+"dew": null,
+"humidity": 66.0
+},
+"Jun": {
+"high": 31.7,
+"low": 18.7,
+"sun": 201.2,
+"d_sun": null,
+"precip_days": 9.1,
+"dew": null,
+"humidity": 63.0
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"dunhuang": {
+"title": "Dunhuang",
+"box": {
+"location": "Dunhuang, elevation {{convert|1139|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1991\u2013present)",
+"source": "[[China Meteorological Administration]]<ref> ",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 6.0,
+"low": -9.0,
+"sun": 220.9,
+"d_sun": null,
+"precip_days": 0.9,
+"dew": null,
+"humidity": 39.0
+},
+"Mar": {
+"high": 14.3,
+"low": -1.5,
+"sun": 265.1,
+"d_sun": null,
+"precip_days": 1.3,
+"dew": null,
+"humidity": 33.0
+},
+"Apr": {
+"high": 22.4,
+"low": 5.5,
+"sun": 288.1,
+"d_sun": null,
+"precip_days": 1.4,
+"dew": null,
+"humidity": 28.0
+},
+"May": {
+"high": 27.7,
+"low": 10.7,
+"sun": 328.3,
+"d_sun": null,
+"precip_days": 1.9,
+"dew": null,
+"humidity": 30.0
+},
+"Jun": {
+"high": 31.9,
+"low": 15.7,
+"sun": 321.6,
+"d_sun": null,
+"precip_days": 3.1,
+"dew": null,
+"humidity": 37.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"limassol": {
+"title": "Limassol",
+"box": {
+"location": "Limassol (1991\u20132020)",
+"source": "Meteorological Service (Cyprus)<ref>{{cite web ",
+"raindays_unit": "1 mm",
+"Feb": {
+"high": 18.1,
+"low": 11.1,
+"sun": 211.7,
+"d_sun": null,
+"precip_days": 8.7,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 20.3,
+"low": 12.4,
+"sun": 244.9,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 23.4,
+"low": 14.3,
+"sun": 270.0,
+"d_sun": null,
+"precip_days": 3.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 27.2,
+"low": 17.1,
+"sun": 344.1,
+"d_sun": null,
+"precip_days": 1.8,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 31.1,
+"low": 21.4,
+"sun": 381.0,
+"d_sun": null,
+"precip_days": 0.5,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"dharamshala": {
+"title": "Dharamshala",
+"box": {
+"location": "Dharamshala (1991\u20132020 normals, extremes 1951\u2013present)",
+"source": "[[India Meteorological Department]]<ref> ",
+"raindays_unit": "",
+"Feb": {
+"high": 17.8,
+"low": 7.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.2,
+"dew": null,
+"humidity": 67.0
+},
+"Mar": {
+"high": 22.5,
+"low": 10.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.1,
+"dew": null,
+"humidity": 58.0
+},
+"Apr": {
+"high": 26.9,
+"low": 14.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.1,
+"dew": null,
+"humidity": 55.0
+},
+"May": {
+"high": 30.8,
+"low": 19.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.8,
+"dew": null,
+"humidity": 50.0
+},
+"Jun": {
+"high": 30.9,
+"low": 20.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.7,
+"dew": null,
+"humidity": 59.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"shimla": {
+"title": "Shimla",
+"box": {
+"location": "Shimla (1991\u20132020, extremes 1901\u2013present)",
+"source": "[[India Meteorological Department]] (snow 1990\u20132010)<ref>{{cite web Weather Atlas<ref name=\"Weather Atlas\">{{cite web",
+"raindays_unit": "",
+"Feb": {
+"high": 10.3,
+"low": 2.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.7,
+"dew": null,
+"humidity": 64.0
+},
+"Mar": {
+"high": 14.5,
+"low": 6.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": null,
+"humidity": 57.0
+},
+"Apr": {
+"high": 19.8,
+"low": 10.8,
+"sun": null,
+"d_sun": null,
+"precip_days": 4.4,
+"dew": null,
+"humidity": 48.0
+},
+"May": {
+"high": 23.0,
+"low": 13.6,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 49.0
+},
+"Jun": {
+"high": 23.8,
+"low": 15.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 65.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"munnar": {
+"title": "Munnar",
+"box": {
+"location": "Munnar",
+"source": "''Climate-Data.org'', altitude: 1461m ''Weather2Travel'' for sunshine and rainy days",
+"raindays_unit": "",
+"Feb": {
+"high": 23.7,
+"low": 13.7,
+"sun": 232.0,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 25.3,
+"low": 15.1,
+"sun": 248.0,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 25.6,
+"low": 16.5,
+"sun": 240.0,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 25.6,
+"low": 17.3,
+"sun": 217.0,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 23.7,
+"low": 16.9,
+"sun": 120.0,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"pokhara": {
+"title": "Pokhara",
+"box": {
+"location": "Pokhara (Pokhara Airport (domestic)|Pokhara Airport), elevation {{convert|827|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1969\u20132020)",
+"source": "[[World Meteorological Organization]]<ref name=WMO>{{cite web Department of Hydrology and Meteorology<ref name = DHM>{{cite web",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 22.7,
+"low": 9.7,
+"sun": 208.1,
+"d_sun": null,
+"precip_days": 3.8,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 27.1,
+"low": 13.1,
+"sun": 229.4,
+"d_sun": null,
+"precip_days": 6.4,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 30.0,
+"low": 16.1,
+"sun": 219.0,
+"d_sun": null,
+"precip_days": 10.5,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 30.4,
+"low": 18.7,
+"sun": 167.4,
+"d_sun": null,
+"precip_days": 18.3,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 30.8,
+"low": 21.2,
+"sun": 111.0,
+"d_sun": null,
+"precip_days": 22.2,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"srilanka_hills": {
+"title": "Nuwara Eliya",
+"box": {
+"location": "Nuwara Eliya, elevation {{convert|1894|m|ft|abbr=on}}, (1991\u20132020, extremes 1869\u2013present)",
+"source": "[[World Meteorological Organization]]<ref name=WMOCLINO>{{cite web DWD (humidity and sunshine 1931\u20131960)<ref name = DWD>",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 21.0,
+"low": 10.2,
+"sun": 163.9,
+"d_sun": null,
+"precip_days": 6.7,
+"dew": null,
+"humidity": 79.0
+},
+"Mar": {
+"high": 22.3,
+"low": 10.8,
+"sun": 198.4,
+"d_sun": null,
+"precip_days": 7.1,
+"dew": null,
+"humidity": 78.0
+},
+"Apr": {
+"high": 22.5,
+"low": 11.9,
+"sun": 156.0,
+"d_sun": null,
+"precip_days": 12.6,
+"dew": null,
+"humidity": 84.0
+},
+"May": {
+"high": 21.5,
+"low": 13.4,
+"sun": 102.3,
+"d_sun": null,
+"precip_days": 13.4,
+"dew": null,
+"humidity": 86.0
+},
+"Jun": {
+"high": 19.2,
+"low": 13.8,
+"sun": 84.0,
+"d_sun": null,
+"precip_days": 15.1,
+"dew": null,
+"humidity": 87.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"dalat": {
+"title": "Da Lat",
+"box": {
+"location": "Da Lat, elevation {{cvt|1513|m|ft}}",
+"source": "\u0110\u1ecba ch\u00ed \u0110\u00e0 L\u1ea1t (extremes 1918\u20131940, and 1964\u20131998) Vietnam Institute for Building Science and Technology, The Yearbook of Indochina (1932-1933)",
+"raindays_unit": "",
+"Feb": {
+"high": 23.9,
+"low": 11.9,
+"sun": 231.1,
+"d_sun": null,
+"precip_days": 2.5,
+"dew": null,
+"humidity": 77.7
+},
+"Mar": {
+"high": 25.1,
+"low": 13.0,
+"sun": 240.2,
+"d_sun": null,
+"precip_days": 5.8,
+"dew": null,
+"humidity": 78.1
+},
+"Apr": {
+"high": 25.3,
+"low": 14.7,
+"sun": 199.2,
+"d_sun": null,
+"precip_days": 12.8,
+"dew": null,
+"humidity": 83.3
+},
+"May": {
+"high": 24.7,
+"low": 16.2,
+"sun": 195.5,
+"d_sun": null,
+"precip_days": 20.5,
+"dew": null,
+"humidity": 87.2
+},
+"Jun": {
+"high": 23.6,
+"low": 16.4,
+"sun": 150.3,
+"d_sun": null,
+"precip_days": 21.2,
+"dew": null,
+"humidity": 88.8
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"lijiang": {
+"title": "Lijiang",
+"box": {
+"location": "Lijiang, elevation {{convert|2381|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1951\u2013present)",
+"source": "[[China Meteorological Administration]] All-time October highall-time November record high<ref>{{cite web Weather China<ref name = Clim>{{cite web",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 15.7,
+"low": 3.1,
+"sun": 233.3,
+"d_sun": null,
+"precip_days": 3.5,
+"dew": null,
+"humidity": 43.0
+},
+"Mar": {
+"high": 18.0,
+"low": 5.9,
+"sun": 246.0,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 45.0
+},
+"Apr": {
+"high": 20.8,
+"low": 9.0,
+"sun": 235.1,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 49.0
+},
+"May": {
+"high": 23.1,
+"low": 12.0,
+"sun": 212.8,
+"d_sun": null,
+"precip_days": 12.3,
+"dew": null,
+"humidity": 58.0
+},
+"Jun": {
+"high": 24.5,
+"low": 14.9,
+"sun": 159.9,
+"d_sun": null,
+"precip_days": 18.3,
+"dew": null,
+"humidity": 70.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"dali": {
+"title": "Dali City",
+"box": {
+"location": "Dali, elevation {{convert|1978|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1971\u2013present)",
+"source": "[[China Meteorological Administration]][[NOAA]]",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 17.8,
+"low": 4.9,
+"sun": 211.7,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": 51.0
+},
+"Mar": {
+"high": 20.5,
+"low": 7.8,
+"sun": 226.1,
+"d_sun": null,
+"precip_days": 8.0,
+"dew": null,
+"humidity": 49.0
+},
+"Apr": {
+"high": 23.2,
+"low": 10.7,
+"sun": 211.1,
+"d_sun": null,
+"precip_days": 9.0,
+"dew": null,
+"humidity": 53.0
+},
+"May": {
+"high": 24.8,
+"low": 13.9,
+"sun": 202.1,
+"d_sun": null,
+"precip_days": 10.7,
+"dew": null,
+"humidity": 63.0
+},
+"Jun": {
+"high": 25.7,
+"low": 16.7,
+"sun": 160.5,
+"d_sun": null,
+"precip_days": 14.7,
+"dew": null,
+"humidity": 74.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"shanghai": {
+"title": "Shanghai",
+"box": {
+"location": "Shanghai (Xujiahui), elevation {{convert|5|m|ft|abbr=on}}, (1991\u20132020 normals, extremes 1951\u2013present)",
+"source": "[[China Meteorological Administration]] (sun 1981\u20132010)<ref name=\"cma graphical\"> ",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 10.7,
+"low": 4.1,
+"sun": 119.9,
+"d_sun": null,
+"precip_days": 10.4,
+"dew": 2.1,
+"humidity": 71.0
+},
+"Mar": {
+"high": 14.9,
+"low": 7.6,
+"sun": 128.5,
+"d_sun": null,
+"precip_days": 12.7,
+"dew": 5.5,
+"humidity": 70.0
+},
+"Apr": {
+"high": 20.9,
+"low": 12.6,
+"sun": 148.5,
+"d_sun": null,
+"precip_days": 11.3,
+"dew": 10.4,
+"humidity": 69.0
+},
+"May": {
+"high": 25.8,
+"low": 17.9,
+"sun": 169.8,
+"d_sun": null,
+"precip_days": 11.2,
+"dew": 15.6,
+"humidity": 70.0
+},
+"Jun": {
+"high": 28.6,
+"low": 22.0,
+"sun": 130.9,
+"d_sun": null,
+"precip_days": 14.3,
+"dew": 20.8,
+"humidity": 79.0
+}
+},
+"n_boxes": 3,
+"note": ""
+},
+"seoul": {
+"title": "Seoul",
+"box": {
+"location": "Seoul (1991\u20132020 normals, extremes 1907\u2013present)",
+"source": "[[Korea Meteorological Administration]] (percent sunshine 1981\u20132010)<ref name= KMA> Weather Atlas (UV),<ref>",
+"raindays_unit": "1 mm",
+"Feb": {
+"high": 5.1,
+"low": -3.2,
+"sun": 170.8,
+"d_sun": null,
+"precip_days": 3.4,
+"dew": null,
+"humidity": 54.6
+},
+"Mar": {
+"high": 11.0,
+"low": 1.9,
+"sun": 198.2,
+"d_sun": null,
+"precip_days": 4.7,
+"dew": null,
+"humidity": 54.6
+},
+"Apr": {
+"high": 17.9,
+"low": 8.0,
+"sun": 206.3,
+"d_sun": null,
+"precip_days": 6.5,
+"dew": null,
+"humidity": 54.8
+},
+"May": {
+"high": 23.6,
+"low": 13.5,
+"sun": 223.0,
+"d_sun": null,
+"precip_days": 6.8,
+"dew": null,
+"humidity": 59.7
+},
+"Jun": {
+"high": 27.6,
+"low": 18.7,
+"sun": 189.1,
+"d_sun": null,
+"precip_days": 7.6,
+"dew": null,
+"humidity": 65.7
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"kyoto": {
+"title": "Kyoto",
+"box": {
+"location": "Kyoto (1991\u22122020 normals, extremes 1880\u2212present)",
+"source": "Japan Meteorological Agency ",
+"raindays_unit": "0.5 mm",
+"Feb": {
+"high": 10.0,
+"low": 1.6,
+"sun": 122.2,
+"d_sun": null,
+"precip_days": 8.9,
+"dew": null,
+"humidity": 65.0
+},
+"Mar": {
+"high": 14.1,
+"low": 4.3,
+"sun": 155.4,
+"d_sun": null,
+"precip_days": 11.2,
+"dew": null,
+"humidity": 61.0
+},
+"Apr": {
+"high": 20.1,
+"low": 9.2,
+"sun": 177.3,
+"d_sun": null,
+"precip_days": 10.6,
+"dew": null,
+"humidity": 59.0
+},
+"May": {
+"high": 25.1,
+"low": 14.5,
+"sun": 182.4,
+"d_sun": null,
+"precip_days": 10.8,
+"dew": null,
+"humidity": 60.0
+},
+"Jun": {
+"high": 28.1,
+"low": 19.2,
+"sun": 133.1,
+"d_sun": null,
+"precip_days": 13.2,
+"dew": null,
+"humidity": 66.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"istanbul": {
+"title": "Istanbul",
+"box": {
+"location": "Kire\u00e7burnu (normals 1991\u20132020, precipitation days and sunshine 1981\u20132010; see Climate of Istanbul#Inland from the Bosporus|the main article for more information)",
+"source": " ",
+"raindays_unit": "0.1 mm",
+"Feb": {
+"high": 9.4,
+"low": 3.5,
+"sun": 89.6,
+"d_sun": null,
+"precip_days": 15.2,
+"dew": null,
+"humidity": 78.6
+},
+"Mar": {
+"high": 12.0,
+"low": 4.9,
+"sun": 142.6,
+"d_sun": null,
+"precip_days": 13.2,
+"dew": null,
+"humidity": 75.8
+},
+"Apr": {
+"high": 16.1,
+"low": 8.1,
+"sun": 180.0,
+"d_sun": null,
+"precip_days": 10.0,
+"dew": null,
+"humidity": 75.1
+},
+"May": {
+"high": 21.0,
+"low": 12.8,
+"sun": 248.0,
+"d_sun": null,
+"precip_days": 7.4,
+"dew": null,
+"humidity": 76.5
+},
+"Jun": {
+"high": 25.7,
+"low": 17.4,
+"sun": 297.6,
+"d_sun": null,
+"precip_days": 7.0,
+"dew": null,
+"humidity": 75.7
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"rome": {
+"title": "Rome",
+"box": {
+"location": "Rome Urbe Airport (1991\u20132020 averages, extremes 1862\u2013present)",
+"source": " ",
+"raindays_unit": "1&nbsp;mm",
+"Feb": {
+"high": 13.8,
+"low": 3.4,
+"sun": 171.9,
+"d_sun": null,
+"precip_days": 7.4,
+"dew": 3.5,
+"humidity": 71.5
+},
+"Mar": {
+"high": 16.8,
+"low": 5.6,
+"sun": 203.1,
+"d_sun": null,
+"precip_days": 6.9,
+"dew": 5.8,
+"humidity": 70.6
+},
+"Apr": {
+"high": 20.0,
+"low": 8.3,
+"sun": 221.1,
+"d_sun": null,
+"precip_days": 7.4,
+"dew": 8.5,
+"humidity": 70.4
+},
+"May": {
+"high": 24.8,
+"low": 12.5,
+"sun": 276.5,
+"d_sun": null,
+"precip_days": 5.5,
+"dew": 12.1,
+"humidity": 69.0
+},
+"Jun": {
+"high": 29.5,
+"low": 16.7,
+"sun": 298.8,
+"d_sun": null,
+"precip_days": 3.4,
+"dew": 15.1,
+"humidity": 65.4
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"sicily": {
+"title": "Syracuse, Sicily",
+"box": {
+"location": "Syracuse",
+"source": " ",
+"raindays_unit": "",
+"Feb": {
+"high": 16.0,
+"low": 5.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 71.0
+},
+"Mar": {
+"high": 18.0,
+"low": 7.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 70.0
+},
+"Apr": {
+"high": 20.0,
+"low": 8.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 70.0
+},
+"May": {
+"high": 24.0,
+"low": 12.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 68.0
+},
+"Jun": {
+"high": 28.0,
+"low": 16.0,
+"sun": null,
+"d_sun": null,
+"precip_days": null,
+"dew": null,
+"humidity": 65.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"barcelona": {
+"title": "Barcelona",
+"box": {
+"location": "Josep Tarradellas Barcelona\u2013El Prat Airport|Barcelona Airport (1991\u20132020 normals) at {{cvt|15|km|mi|}} from the city centre (extremes 1913\u2013present)",
+"source": "[[Agencia Estatal de Meteorolog\u00eda]]<ref name=\"AEMET OpenData\"> ",
+"raindays_unit": "1&nbsp;mm",
+"Feb": {
+"high": 14.5,
+"low": 5.9,
+"sun": 164.0,
+"d_sun": null,
+"precip_days": 3.4,
+"dew": null,
+"humidity": 67.0
+},
+"Mar": {
+"high": 16.4,
+"low": 8.1,
+"sun": 214.0,
+"d_sun": null,
+"precip_days": 4.4,
+"dew": null,
+"humidity": 68.0
+},
+"Apr": {
+"high": 18.5,
+"low": 10.4,
+"sun": 228.0,
+"d_sun": null,
+"precip_days": 5.6,
+"dew": null,
+"humidity": 68.0
+},
+"May": {
+"high": 21.7,
+"low": 13.8,
+"sun": 257.0,
+"d_sun": null,
+"precip_days": 4.6,
+"dew": null,
+"humidity": 67.0
+},
+"Jun": {
+"high": 25.5,
+"low": 17.9,
+"sun": 267.0,
+"d_sun": null,
+"precip_days": 3.1,
+"dew": null,
+"humidity": 65.0
+}
+},
+"n_boxes": 3,
+"note": ""
+},
+"tbilisi": {
+"title": "Tbilisi",
+"box": {
+"location": "Tbilisi (1991\u20132020 normals, extremes 1881\u2013present)",
+"source": "Pogoda.ru.net Nomadseaon(daily maximum UV 2022\u20132023)",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 8.4,
+"low": 0.2,
+"sun": 102.0,
+"d_sun": null,
+"precip_days": 4.3,
+"dew": null,
+"humidity": 73.0
+},
+"Mar": {
+"high": 13.2,
+"low": 4.0,
+"sun": 142.0,
+"d_sun": null,
+"precip_days": 5.1,
+"dew": null,
+"humidity": 68.6
+},
+"Apr": {
+"high": 18.6,
+"low": 8.4,
+"sun": 171.0,
+"d_sun": null,
+"precip_days": 8.7,
+"dew": null,
+"humidity": 69.0
+},
+"May": {
+"high": 23.7,
+"low": 13.2,
+"sun": 213.0,
+"d_sun": null,
+"precip_days": 10.4,
+"dew": null,
+"humidity": 69.7
+},
+"Jun": {
+"high": 28.5,
+"low": 17.3,
+"sun": 249.0,
+"d_sun": null,
+"precip_days": 8.3,
+"dew": null,
+"humidity": 65.6
+}
+},
+"n_boxes": 2,
+"note": ""
+},
+"yerevan": {
+"title": "Yerevan",
+"box": {
+"location": "Yerevan (1991\u20132020, extremes 1885\u2013present)",
+"source": "Pogoda.ru.net [[NOAA]] (sun, humidity and precipitation days)",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 6.3,
+"low": -5.4,
+"sun": 136.8,
+"d_sun": null,
+"precip_days": 4.3,
+"dew": null,
+"humidity": 67.6
+},
+"Mar": {
+"high": 13.7,
+"low": 0.9,
+"sun": 186.5,
+"d_sun": null,
+"precip_days": 6.2,
+"dew": null,
+"humidity": 58.3
+},
+"Apr": {
+"high": 19.8,
+"low": 6.4,
+"sun": 206.5,
+"d_sun": null,
+"precip_days": 8.2,
+"dew": null,
+"humidity": 55.5
+},
+"May": {
+"high": 25.1,
+"low": 10.8,
+"sun": 267.1,
+"d_sun": null,
+"precip_days": 9.3,
+"dew": null,
+"humidity": 54.6
+},
+"Jun": {
+"high": 30.9,
+"low": 15.1,
+"sun": 326.6,
+"d_sun": null,
+"precip_days": 5.7,
+"dew": null,
+"humidity": 46.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"baku": {
+"title": "Baku",
+"box": {
+"location": "Baku (Ma\u015fta\u011fa) (1991\u20132020 normals, extremes 1987\u2013present)",
+"source": "[[National Oceanic and Atmospheric Administration|NOAA]] (precipitation days and sun 1971\u20131990)<ref name = NOAA1> Meoweather (Snowy days)<ref name=\"Snow\">",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 7.6,
+"low": 2.7,
+"sun": 74.8,
+"d_sun": null,
+"precip_days": 6.0,
+"dew": null,
+"humidity": 81.1
+},
+"Mar": {
+"high": 10.9,
+"low": 4.6,
+"sun": 116.5,
+"d_sun": null,
+"precip_days": 5.0,
+"dew": null,
+"humidity": 83.8
+},
+"Apr": {
+"high": 16.8,
+"low": 8.9,
+"sun": 194.6,
+"d_sun": null,
+"precip_days": 4.0,
+"dew": null,
+"humidity": 83.9
+},
+"May": {
+"high": 23.4,
+"low": 14.6,
+"sun": 281.1,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": 83.4
+},
+"Jun": {
+"high": 28.0,
+"low": 19.7,
+"sun": 300.4,
+"d_sun": null,
+"precip_days": 2.0,
+"dew": null,
+"humidity": 78.0
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"almaty": {
+"title": "Almaty",
+"box": null,
+"n_boxes": 0,
+"note": "page has no usable weather box"
+},
+"kakheti": {
+"title": "Telavi",
+"box": {
+"location": "Telavi (1991\u20132020, extremes 1981-2020)",
+"source": "[[NCEI]]<ref name=\"Clino91\"> ",
+"raindays_unit": "1.0 mm",
+"Feb": {
+"high": 7.9,
+"low": -0.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 5.1,
+"dew": null,
+"humidity": null
+},
+"Mar": {
+"high": 12.6,
+"low": 2.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 7.5,
+"dew": null,
+"humidity": null
+},
+"Apr": {
+"high": 17.8,
+"low": 7.4,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.8,
+"dew": null,
+"humidity": null
+},
+"May": {
+"high": 22.7,
+"low": 12.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 12.1,
+"dew": null,
+"humidity": null
+},
+"Jun": {
+"high": 27.3,
+"low": 16.1,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.1,
+"dew": null,
+"humidity": null
+}
+},
+"n_boxes": 1,
+"note": ""
+},
+"nafplio": {
+"title": "Argos, Peloponnese",
+"box": {
+"location": "Argos (1980\u20132010)",
+"source": " ",
+"raindays_unit": "",
+"Feb": {
+"high": 14.7,
+"low": 2.9,
+"sun": null,
+"d_sun": null,
+"precip_days": 10.1,
+"dew": null,
+"humidity": 73.6
+},
+"Mar": {
+"high": 17.4,
+"low": 4.3,
+"sun": null,
+"d_sun": null,
+"precip_days": 9.7,
+"dew": null,
+"humidity": 72.2
+},
+"Apr": {
+"high": 21.3,
+"low": 6.7,
+"sun": null,
+"d_sun": null,
+"precip_days": 8.6,
+"dew": null,
+"humidity": 68.6
+},
+"May": {
+"high": 26.5,
+"low": 10.5,
+"sun": null,
+"d_sun": null,
+"precip_days": 6.2,
+"dew": null,
+"humidity": 60.5
+},
+"Jun": {
+"high": 31.4,
+"low": 14.0,
+"sun": null,
+"d_sun": null,
+"precip_days": 3.0,
+"dew": null,
+"humidity": 54.0
+}
+},
+"n_boxes": 1,
+"note": "nearest available table"
 }
 }

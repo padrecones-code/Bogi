@@ -164,3 +164,7 @@ C = [
 ("perth","Perth","Australia","Australasia & Pacific",-31.95,115.86,True,["PER"],"road"),
 ("fiji","Fiji (Nadi / Denarau)","Fiji","Australasia & Pacific",-17.77,177.38,True,["NAN"],"road"),
 ]
+import os as _os
+if _os.environ.get("SCREEN_EXTRA"):
+    from candidates_extra import C2
+    C = C + C2

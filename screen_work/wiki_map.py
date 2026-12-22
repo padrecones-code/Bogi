@@ -23,3 +23,11 @@ W = {
 "puntacana":"Punta Cana","aruba":"Aruba","turksandcaicos":"Providenciales","guanacaste":"Liberia, Costa Rica",
     "perth": "Perth",
 }
+W.update({
+"jebelakhdar":"Jebel Akhdar (Oman)","wahiba":"Ibra, Oman","wadirum":"Aqaba","liwa":"Liwa Oasis","jodhpur":"Jodhpur","jaisalmer":"Jaisalmer","mountabu":"Mount Abu",
+"ranthambore":"Sawai Madhopur","bandhavgarh":"Umaria","pench":"Seoni, Madhya Pradesh","kabini":"Mysore","rishikesh":"Dehradun","corbett":"Ramnagar, Nainital",
+"pilanesberg":"Rustenburg","madikwe":"Zeerust","waterberg":"Thabazimbi","winelands":"Stellenbosch","samarkand":"Samarkand","bukhara":"Bukhara","khiva":"Urgench",
+"beijing":"Beijing","xian":"Xi'an","dunhuang":"Dunhuang","limassol":"Limassol","dharamshala":"Dharamshala","shimla":"Shimla","munnar":"Munnar","pokhara":"Pokhara",
+"srilanka_hills":"Nuwara Eliya","dalat":"Da Lat","lijiang":"Lijiang","dali":"Dali City","shanghai":"Shanghai","seoul":"Seoul","kyoto":"Kyoto","istanbul":"Istanbul",
+"rome":"Rome","sicily":"Syracuse, Sicily","barcelona":"Barcelona","tbilisi":"Tbilisi","yerevan":"Yerevan","baku":"Baku","almaty":"Almaty"})
+W.update({"kakheti":"Telavi","nafplio":"Nafplio"})

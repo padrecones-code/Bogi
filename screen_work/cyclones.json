@@ -2682,5 +2682,791 @@
    "n_years": 0,
    "storms": []
   }
+ },
+ "jebelakhdar": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "wahiba": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "wadirum": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "liwa": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "jodhpur": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "UNNAMED 1999 (55 kt)",
+    "TAUKTAE 2021 (50 kt)"
+   ]
+  }
+ },
+ "jaisalmer": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "UNNAMED 1999 (90 kt)"
+   ]
+  }
+ },
+ "mountabu": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "UNNAMED 1999 (60 kt)",
+    "TAUKTAE 2021 (70 kt)"
+   ]
+  }
+ },
+ "ranthambore": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bandhavgarh": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "pench": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kabini": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "rishikesh": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "corbett": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "pilanesberg": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "madikwe": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "waterberg": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "winelands": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "samarkand": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "bukhara": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "khiva": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "beijing": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "xian": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "dunhuang": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "limassol": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "dharamshala": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "shimla": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "munnar": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "pokhara": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "srilanka_hills": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "dalat": {
+  "P1": {
+   "n_storms": 2,
+   "n_years": 2,
+   "storms": [
+    "PAKHAR 2012 (48 kt)",
+    "UNNAMED 2022 (35 kt)"
+   ]
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "lijiang": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "UNNAMED 1991 (50 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "UNNAMED 1997 (50 kt)"
+   ]
+  }
+ },
+ "dali": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "UNNAMED 1991 (50 kt)"
+   ]
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "shanghai": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "CHANCHU 2006 (40 kt)"
+   ]
+  }
+ },
+ "seoul": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kyoto": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 1,
+   "n_years": 1,
+   "storms": [
+    "SONGDA 2011 (50 kt)"
+   ]
+  }
+ },
+ "istanbul": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "rome": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "sicily": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "barcelona": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "tbilisi": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "yerevan": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "baku": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "almaty": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "kakheti": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
+ },
+ "nafplio": {
+  "P1": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P2": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  },
+  "P3": {
+   "n_storms": 0,
+   "n_years": 0,
+   "storms": []
+  }
  }
 }

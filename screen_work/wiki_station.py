@@ -17,5 +17,5 @@ for cid in ids:
         print(cid, r["title"], (bs[0]["location"][:50], bs[0]["Apr"]) if bs else "NO BOX")
     except Exception as e:
         out[cid] = {"note": f"fetch error: {e}"}; print(cid, "ERR", e)
-    time.sleep(2)
+    time.sleep(0.7)
 json.dump(out, open("wiki_station.json", "w"), indent=0)

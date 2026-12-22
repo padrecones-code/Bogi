@@ -13,6 +13,7 @@ HUBS = {
  "East Asia": "HKG TPE ICN HND NRT SIN PVG CAN OKA KIX".split(),
  "Americas": "LAX SFO DFW IAH MIA ATL JFK MEX HNL PHX".split(),
  "Australasia & Pacific": [],
+ "Central Asia & Caucasus": "IST DXB DOH AUH DEL TAS ALA URC PEK CAN ICN KUL BKK".split(),
 }
 r = json.load(open('travel_phase1.json')); osrm = json.load(open('osrm.json'))
 LIM = {"LON": 16*60, "MEL": 22*60}

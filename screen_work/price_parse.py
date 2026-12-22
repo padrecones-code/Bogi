@@ -19,6 +19,10 @@ def kayak(key):
     if not d: return None
     t, h = d.get("text", ""), d.get("html", ""); r = dict(key=key, status=d.get("status"), url=d["url"], final=d.get("final"), title=d.get("title"), checked=d["started"][:10], refused=d.get("refused", False), error=d.get("error"))
     m = re.search(r"typically range from (\D{0,3})([\d,]+) to \D{0,3}([\d,]+)", t); r["typ"] = (num(m[2]), num(m[3])) if m else None; r["cur"] = m[1].strip() if m else ""
+    if not r["typ"]:
+        m = re.search(r"Cheapest return flight\s+(\D{0,3})[\d,]+\s+Typical prices: \D{0,3}([\d,]+)-\D{0,3}([\d,]+)", t)
+        if m: r["typ"], r["cur"] = (num(m[2]), num(m[3])), m[1].strip()
+    m = re.search(r"average around \D{0,3}([\d,]+) return", t); r["avg12"] = num(m[1]) if m else None
     m = re.search(r"Cheapest return flight\s+\D{0,3}([\d,]+)", t); r["low"] = num(m[1]) if m else None
     r["month"] = monthly(h, "monthlyFlightPrice", "FLIGHTS_CHEAPEST_MONTH_INSIGHT")
     m = re.search(r"Last updated: (.+)", t); r["updated"] = m[1].strip() if m else ""
@@ -28,9 +32,16 @@ def hc(key):
     if not d: return None
     t, h = d.get("text", ""), d.get("html", ""); r = dict(key=key, status=d.get("status"), url=d["url"], final=d.get("final"), title=d.get("title"), checked=d["started"][:10], refused=d.get("refused", False), error=d.get("error"))
     r["month"] = monthly(h, "monthlyStayPrice"); m = re.search(r"updated on ([A-Z][a-z]+ \d+, \d{4})", h); r["updated"] = m[1] if m else ""
-    hotels = {}
-    for m in re.finditer(r"\n([^\n]{3,90})\n\n\1\n(.*?)\$([\d,]+)\n(Avg\. per night\n)?", t, re.S):
-        if len(m[2]) < 2500: hotels.setdefault(m[1].strip(), []).append((num(m[3]), bool(m[4])))
+    hotels, stars = {}, {}
+    for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
+        try: j = json.loads(m[1])
+        except ValueError: continue
+        for x in (j if isinstance(j, list) else [j]):
+            if x.get("@type") not in ("Hotel", "LodgingBusiness", "Resort"): continue
+            p = re.search(r"\$([\d,]+)", str(x.get("priceRange", ""))); n = " ".join(str(x.get("name", "")).split())
+            stars[n] = int(x["starRating"]) if str(x.get("starRating", "")).isdigit() else None
+            if p: hotels[n] = num(p[1])
+    r["stars"] = stars
     r["hotels"] = hotels; r["fourstar_links"] = sorted(set(re.findall(r'/Place/[^"\s]*4-Star-Hotels\.4sr\.\d+\.ksp', h)))
     return r
 if __name__ == "__main__":

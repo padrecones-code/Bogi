@@ -1,0 +1,8 @@
+{"hurghada": {"side": "MEL", "ok": true, "route": "MEL-AUH-CAI-HRG", "stopovers_h": [1.6, 2.3], "total_h": 23.4, "flights": "ETD461 ETD711 MSR44"},
+ "tunis": {"side": "MEL", "ok": true, "route": "MEL-DXB-TUN", "stopovers_h": [3.0], "total_h": 24.4, "flights": "UAE407 UAE747"},
+ "bandhavgarh": {"side": "MEL", "ok": true, "route": "MEL-SIN-DEL-JLR", "stopovers_h": [2.8, 2.0], "total_h": 21.7, "flights": "SIA218 AIC2381 VJI563"},
+ "serengeti": {"side": "LON", "ok": true, "route": "LGW-ADD-JRO", "stopovers_h": [2.2], "total_h": 15.8, "flights": "ETH719 ETH855"},
+ "tarangire": {"side": "LON", "ok": true, "route": "LGW-ADD-JRO", "stopovers_h": [2.2], "total_h": 15.5, "flights": "ETH719 ETH855"},
+ "vicfalls": {"side": "MEL", "ok": false, "route": "MEL-SIN-ADD-VFA", "stopovers_h": [1.8, 2.4], "total_h": 26.1, "flights": "SIA208 ETH639 ETH823"},
+ "vilanculos": {"side": "MEL", "ok": false, "route": "MEL-DOH-JNB-VNX", "stopovers_h": [1.8, 2.6], "total_h": 28.9, "flights": "QTR905 QTR1363 LNK260"},
+ "chobe": {"side": "MEL", "ok": false, "route": null, "stopovers_h": [], "total_h": null, "flights": ""}}

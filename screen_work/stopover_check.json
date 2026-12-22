@@ -1,0 +1,3686 @@
+{
+ "abudhabi": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "7.4",
+   "sheet_route": "LHR-AUH + road 37.4 km",
+   "fastest": {
+    "route": "LHR-AUH",
+    "flights": [
+     "ETD68"
+    ],
+    "layovers_h": [],
+    "total_h": 7.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AUH",
+    "flights": [
+     "ETD68"
+    ],
+    "layovers_h": [],
+    "total_h": 7.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "14.6",
+   "sheet_route": "MEL-AUH + road 37.4 km",
+   "fastest": {
+    "route": "MEL-AUH",
+    "flights": [
+     "ETD461"
+    ],
+    "layovers_h": [],
+    "total_h": 14.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-AUH",
+    "flights": [
+     "ETD461"
+    ],
+    "layovers_h": [],
+    "total_h": 14.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "alentejo": {
+  "LON": {
+   "n": 5,
+   "sheet_total": "3.9",
+   "sheet_route": "LGW-LIS + road 133.5 km",
+   "fastest": {
+    "route": "LGW-LIS",
+    "flights": [
+     "MMZ654P"
+    ],
+    "layovers_h": [],
+    "total_h": 3.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=LIS (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-LIS",
+    "flights": [
+     "MMZ654P"
+    ],
+    "layovers_h": [],
+    "total_h": 3.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=LIS (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "25.7",
+   "sheet_route": "MEL-DOH-LIS + road 133.5 km",
+   "fastest": {
+    "route": "MEL-DOH-LIS",
+    "flights": [
+     "VOZ7",
+     "QTR341"
+    ],
+    "layovers_h": [
+     1.7
+    ],
+    "total_h": 25.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192LIS (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-LIS",
+    "flights": [
+     "VOZ7",
+     "QTR341"
+    ],
+    "layovers_h": [
+     1.7
+    ],
+    "total_h": 25.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192LIS (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "antalya": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "4.5",
+   "sheet_route": "STN-AYT + road 17.5 km",
+   "fastest": {
+    "route": "STN-AYT",
+    "flights": [
+     "SXS525"
+    ],
+    "layovers_h": [],
+    "total_h": 4.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=AYT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-AYT",
+    "flights": [
+     "SXS525"
+    ],
+    "layovers_h": [],
+    "total_h": 4.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=AYT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "22.9",
+   "sheet_route": "MEL-DPS-DXB-AYT + road 17.5 km",
+   "fastest": {
+    "route": "MEL-DPS-DXB-AYT",
+    "flights": [
+     "JST33",
+     "UAE369",
+     "PGT5171"
+    ],
+    "layovers_h": [
+     0.8,
+     1.6
+    ],
+    "total_h": 22.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192AYT (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DPS-DXB-AYT",
+    "flights": [
+     "JST33",
+     "UAE369",
+     "PGT5171"
+    ],
+    "layovers_h": [
+     0.8,
+     1.6
+    ],
+    "total_h": 22.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192AYT (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "aqaba": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "8.8",
+   "sheet_route": "LHR-AMM + road 311.6 km",
+   "fastest": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 8.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 8.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "21.9",
+   "sheet_route": "MEL-DXB-AMM + road 311.6 km",
+   "fastest": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 21.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 21.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "aswan": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "8.4",
+   "sheet_route": "LHR-CAI-ASW + road 20.9 km",
+   "fastest": {
+    "route": "LHR-CAI-ASW",
+    "flights": [
+     "MSR780",
+     "NIA81"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 8.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192CAI and CAI\u2192ASW (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LHR-CAI-ASW",
+    "flights": [
+     "MSR780",
+     "NIA81"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 8.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192CAI and CAI\u2192ASW (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "22.0",
+   "sheet_route": "MEL-AUH-CAI-ASW + road 20.9 km",
+   "fastest": {
+    "route": "MEL-AUH-CAI-ASW",
+    "flights": [
+     "ETD461",
+     "ETD711",
+     "MSR82"
+    ],
+    "layovers_h": [
+     1.6,
+     0.4
+    ],
+    "total_h": 22.0,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192AUH and AUH\u2192ASW (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-AUH-CAI-ASW",
+    "flights": [
+     "ETD461",
+     "ETD711",
+     "MSR82"
+    ],
+    "layovers_h": [
+     1.6,
+     0.4
+    ],
+    "total_h": 22.0,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192AUH and AUH\u2192ASW (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "athens": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "3.5",
+   "sheet_route": "LTN-ATH + road 26.0 km",
+   "fastest": {
+    "route": "LTN-ATH",
+    "flights": [
+     "AMQ14C"
+    ],
+    "layovers_h": [],
+    "total_h": 3.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LTN-ATH",
+    "flights": [
+     "AMQ14C"
+    ],
+    "layovers_h": [],
+    "total_h": 3.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "21.1",
+   "sheet_route": "MEL-DOH-ATH + road 26.0 km",
+   "fastest": {
+    "route": "MEL-DOH-ATH",
+    "flights": [
+     "VOZ7",
+     "QTR203"
+    ],
+    "layovers_h": [
+     1.4
+    ],
+    "total_h": 21.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DOH-ATH",
+    "flights": [
+     "VOZ7",
+     "QTR203"
+    ],
+    "layovers_h": [
+     1.4
+    ],
+    "total_h": 21.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "ayianapa": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "5.4",
+   "sheet_route": "LGW-LCA + road 59.6 km",
+   "fastest": {
+    "route": "LGW-LCA",
+    "flights": [
+     "WZZ4558"
+    ],
+    "layovers_h": [],
+    "total_h": 5.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=LCA (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-LCA",
+    "flights": [
+     "WZZ4558"
+    ],
+    "layovers_h": [],
+    "total_h": 5.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=LCA (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "21.0",
+   "sheet_route": "MEL-DXB-LCA + road 59.6 km",
+   "fastest": {
+    "route": "MEL-DXB-LCA",
+    "flights": [
+     "UAE407",
+     "UAE109"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 21.0,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192LCA (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DXB-LCA",
+    "flights": [
+     "UAE407",
+     "UAE109"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 21.0,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192LCA (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "bandhavgarh": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "15.1",
+   "sheet_route": "LHR-DEL-JLR + road 157.1 km",
+   "fastest": {
+    "route": "LHR-DEL-JLR",
+    "flights": [
+     "BAW137",
+     "IGO965"
+    ],
+    "layovers_h": [
+     2.5
+    ],
+    "total_h": 15.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192DEL and DEL\u2192JLR (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LHR-DEL-JLR",
+    "flights": [
+     "BAW137",
+     "IGO965"
+    ],
+    "layovers_h": [
+     2.5
+    ],
+    "total_h": 15.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192DEL and DEL\u2192JLR (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "20.8",
+   "sheet_route": "MEL-DEL-JLR + road 157.1 km",
+   "fastest": {
+    "route": "MEL-DEL-JLR",
+    "flights": [
+     "AIC309",
+     "VJI563"
+    ],
+    "layovers_h": [
+     4.7
+    ],
+    "total_h": 20.8,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192JLR (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": null
+  }
+ },
+ "beijing": {
+  "LON": {
+   "n": 6,
+   "sheet_total": "10.3",
+   "sheet_route": "LHR-PEK + road 26.9 km",
+   "fastest": {
+    "route": "LHR-PEK",
+    "flights": [
+     "CCA856"
+    ],
+    "layovers_h": [],
+    "total_h": 10.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=PEK (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-PEK",
+    "flights": [
+     "CCA856"
+    ],
+    "layovers_h": [],
+    "total_h": 10.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=PEK (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "12.4",
+   "sheet_route": "MEL-PEK + road 26.9 km",
+   "fastest": {
+    "route": "MEL-PEK",
+    "flights": [
+     "CCA166"
+    ],
+    "layovers_h": [],
+    "total_h": 12.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=PEK (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-PEK",
+    "flights": [
+     "CCA166"
+    ],
+    "layovers_h": [],
+    "total_h": 12.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=PEK (accessed 2026-12-22; schedules for the week of access)"
+   }
+  }
+ },
+ "bodrum": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "6.9",
+   "sheet_route": "LGW-SAW-BJV + road 37.1 km",
+   "fastest": {
+    "route": "LGW-SAW-BJV",
+    "flights": [
+     "PGT7160",
+     "TKJ3094"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 6.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LGW\u2192SAW and SAW\u2192BJV (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LGW-SAW-BJV",
+    "flights": [
+     "PGT7160",
+     "TKJ3094"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 6.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LGW\u2192SAW and SAW\u2192BJV (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "25.2",
+   "sheet_route": "MEL-SIN-IST-BJV + road 37.1 km",
+   "fastest": {
+    "route": "MEL-SIN-IST-BJV",
+    "flights": [
+     "SIA228",
+     "THY55",
+     "THY2504"
+    ],
+    "layovers_h": [
+     2.2,
+     1.8
+    ],
+    "total_h": 25.2,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192IST and IST\u2192BJV (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-SIN-IST-BJV",
+    "flights": [
+     "SIA228",
+     "THY55",
+     "THY2504"
+    ],
+    "layovers_h": [
+     2.2,
+     1.8
+    ],
+    "total_h": 25.2,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192IST and IST\u2192BJV (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "cairo": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "5.5",
+   "sheet_route": "LHR-CAI + road 36.6 km",
+   "fastest": {
+    "route": "LHR-CAI",
+    "flights": [
+     "MSR778"
+    ],
+    "layovers_h": [],
+    "total_h": 5.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=CAI (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-CAI",
+    "flights": [
+     "MSR778"
+    ],
+    "layovers_h": [],
+    "total_h": 5.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=CAI (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "20.4",
+   "sheet_route": "MEL-AUH-CAI + road 36.6 km",
+   "fastest": {
+    "route": "MEL-AUH-CAI",
+    "flights": [
+     "ETD461",
+     "ETD711"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 20.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192AUH and AUH\u2192CAI (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-AUH-CAI",
+    "flights": [
+     "ETD461",
+     "ETD711"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 20.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192AUH and AUH\u2192CAI (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "chobe": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "14.6",
+   "sheet_route": "LHR-JNB-BBK + road 6.6 km",
+   "fastest": {
+    "route": "LHR-JNB-BBK",
+    "flights": [
+     "VIR461",
+     "LNK306"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 14.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192JNB and JNB\u2192BBK (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LHR-JNB-BBK",
+    "flights": [
+     "VIR461",
+     "LNK306"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 14.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192JNB and JNB\u2192BBK (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "25.1",
+   "sheet_route": "MEL-PER-JNB-BBK + road 6.6 km",
+   "fastest": {
+    "route": "MEL-PER-JNB-BBK",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "LNK306"
+    ],
+    "layovers_h": [
+     0.8,
+     6.8
+    ],
+    "total_h": 25.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192BBK (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": null
+  }
+ },
+ "corbett": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "12.7",
+   "sheet_route": "LHR-DEL + road 268.5 km",
+   "fastest": {
+    "route": "LHR-DEL",
+    "flights": [
+     "BAW143"
+    ],
+    "layovers_h": [],
+    "total_h": 12.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DEL",
+    "flights": [
+     "BAW143"
+    ],
+    "layovers_h": [],
+    "total_h": 12.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "16.9",
+   "sheet_route": "MEL-DEL + road 268.5 km",
+   "fastest": {
+    "route": "MEL-DEL",
+    "flights": [
+     "AIC309"
+    ],
+    "layovers_h": [],
+    "total_h": 16.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DEL",
+    "flights": [
+     "AIC309"
+    ],
+    "layovers_h": [],
+    "total_h": 16.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "deadsea_jo": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "5.9",
+   "sheet_route": "LHR-AMM + road 64.3 km",
+   "fastest": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 5.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 5.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "19.0",
+   "sheet_route": "MEL-DXB-AMM + road 64.3 km",
+   "fastest": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 19.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 19.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "dharamshala": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "13.3",
+   "sheet_route": "LHR-DEL-DHM + road 12.8 km",
+   "fastest": {
+    "route": "LHR-DEL-DHM",
+    "flights": [
+     "VIR300",
+     "IGO7485"
+    ],
+    "layovers_h": [
+     2.6
+    ],
+    "total_h": 13.3,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192DEL and DEL\u2192DHM (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LHR-DEL-DHM",
+    "flights": [
+     "VIR300",
+     "IGO7485"
+    ],
+    "layovers_h": [
+     2.6
+    ],
+    "total_h": 13.3,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192DEL and DEL\u2192DHM (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "17.6",
+   "sheet_route": "MEL-DEL-DHM + road 12.8 km",
+   "fastest": {
+    "route": "MEL-DEL-DHM",
+    "flights": [
+     "AIC309",
+     "IGO7485"
+    ],
+    "layovers_h": [
+     2.8
+    ],
+    "total_h": 17.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192DHM (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DEL-DHM",
+    "flights": [
+     "AIC309",
+     "IGO7485"
+    ],
+    "layovers_h": [
+     2.8
+    ],
+    "total_h": 17.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192DHM (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "doha": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "6.8",
+   "sheet_route": "LGW-DOH + road 14.3 km",
+   "fastest": {
+    "route": "LGW-DOH",
+    "flights": [
+     "QTR330"
+    ],
+    "layovers_h": [],
+    "total_h": 6.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=DOH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-DOH",
+    "flights": [
+     "QTR330"
+    ],
+    "layovers_h": [],
+    "total_h": 6.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=DOH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "14.5",
+   "sheet_route": "MEL-DOH + road 14.3 km",
+   "fastest": {
+    "route": "MEL-DOH",
+    "flights": [
+     "VOZ7"
+    ],
+    "layovers_h": [],
+    "total_h": 14.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DOH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DOH",
+    "flights": [
+     "VOZ7"
+    ],
+    "layovers_h": [],
+    "total_h": 14.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DOH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "dubai": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "7.3",
+   "sheet_route": "LHR-DXB + road 35.4 km",
+   "fastest": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 7.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 7.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "14.6",
+   "sheet_route": "MEL-DXB + road 35.4 km",
+   "fastest": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 14.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 14.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "durban": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "13.4",
+   "sheet_route": "LHR-JNB-DUR + road 19.0 km",
+   "fastest": {
+    "route": "LHR-JNB-DUR",
+    "flights": [
+     "VIR461",
+     "SAA547"
+    ],
+    "layovers_h": [
+     0.8
+    ],
+    "total_h": 13.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DUR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-JNB-DUR",
+    "flights": [
+     "VIR461",
+     "SAA547"
+    ],
+    "layovers_h": [
+     0.8
+    ],
+    "total_h": 13.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DUR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "19.4",
+   "sheet_route": "MEL-PER-JNB-DUR + road 19.0 km",
+   "fastest": {
+    "route": "MEL-PER-JNB-DUR",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "SFR450"
+    ],
+    "layovers_h": [
+     0.8,
+     1.6
+    ],
+    "total_h": 19.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192DUR (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-PER-JNB-DUR",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "SFR450"
+    ],
+    "layovers_h": [
+     0.8,
+     1.6
+    ],
+    "total_h": 19.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192DUR (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "fujairah": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "8.5",
+   "sheet_route": "LHR-DXB + road 137.9 km",
+   "fastest": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 8.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 8.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "15.8",
+   "sheet_route": "MEL-DXB + road 137.9 km",
+   "fastest": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 15.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 15.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "granada": {
+  "LON": {
+   "n": 8,
+   "sheet_total": "3.1",
+   "sheet_route": "LTN-GRX + road 18.4 km",
+   "fastest": {
+    "route": "LTN-GRX",
+    "flights": [
+     "WUK5359"
+    ],
+    "layovers_h": [],
+    "total_h": 3.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=GRX (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LTN-GRX",
+    "flights": [
+     "WUK5359"
+    ],
+    "layovers_h": [],
+    "total_h": 3.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=GRX (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "25.7",
+   "sheet_route": "MEL-DOH-AGP + road 136.8 km",
+   "fastest": {
+    "route": "MEL-DOH-AGP",
+    "flights": [
+     "VOZ7",
+     "QTR155"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 25.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192AGP (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-AGP",
+    "flights": [
+     "VOZ7",
+     "QTR155"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 25.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192AGP (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "heraklion": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "6.1",
+   "sheet_route": "LGW-ATH-HER + road 5.6 km",
+   "fastest": {
+    "route": "LGW-ATH-HER",
+    "flights": [
+     "EZY8183",
+     "AEE320"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 6.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LGW\u2192ATH and ATH\u2192HER (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LGW-ATH-HER",
+    "flights": [
+     "EZY8183",
+     "AEE320"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 6.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LGW\u2192ATH and ATH\u2192HER (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "23.6",
+   "sheet_route": "MEL-DOH-LCA-HER + road 5.6 km",
+   "fastest": {
+    "route": "MEL-DOH-LCA-HER",
+    "flights": [
+     "VOZ7",
+     "QTR265",
+     "CYP460"
+    ],
+    "layovers_h": [
+     2.3,
+     1.5
+    ],
+    "total_h": 23.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192LCA and LCA\u2192HER (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-LCA-HER",
+    "flights": [
+     "VOZ7",
+     "QTR265",
+     "CYP460"
+    ],
+    "layovers_h": [
+     2.3,
+     1.5
+    ],
+    "total_h": 23.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192LCA and LCA\u2192HER (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "hurghada": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "5.5",
+   "sheet_route": "LGW-HRG + road 8.4 km",
+   "fastest": {
+    "route": "LGW-HRG",
+    "flights": [
+     "TOM812"
+    ],
+    "layovers_h": [],
+    "total_h": 5.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=HRG (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-HRG",
+    "flights": [
+     "TOM812"
+    ],
+    "layovers_h": [],
+    "total_h": 5.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=HRG (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "21.2",
+   "sheet_route": "MEL-DOH-HRG + road 8.4 km",
+   "fastest": {
+    "route": "MEL-DOH-HRG",
+    "flights": [
+     "QTR905",
+     "TVS4409"
+    ],
+    "layovers_h": [
+     3.1
+    ],
+    "total_h": 21.2,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192HRG (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": null
+  }
+ },
+ "jaipur": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "11.6",
+   "sheet_route": "LHR-DEL-JAI + road 14.1 km",
+   "fastest": {
+    "route": "LHR-DEL-JAI",
+    "flights": [
+     "BAW137",
+     "IGO2164"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 11.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JAI (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DEL-JAI",
+    "flights": [
+     "BAW137",
+     "IGO2164"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 11.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JAI (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "16.5",
+   "sheet_route": "MEL-DEL-JAI + road 14.1 km",
+   "fastest": {
+    "route": "MEL-DEL-JAI",
+    "flights": [
+     "AIC311",
+     "AXB1371"
+    ],
+    "layovers_h": [
+     2.4
+    ],
+    "total_h": 16.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=JAI (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DEL-JAI",
+    "flights": [
+     "AIC311",
+     "AXB1371"
+    ],
+    "layovers_h": [
+     2.4
+    ],
+    "total_h": 16.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=JAI (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "jebelakhdar": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "8.3",
+   "sheet_route": "STN-MCT + road 158.3 km",
+   "fastest": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 8.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 8.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "18.1",
+   "sheet_route": "MEL-KUL-MCT + road 158.3 km",
+   "fastest": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 18.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 18.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "jodhpur": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "12.1",
+   "sheet_route": "LHR-BOM-JDH + road 11.1 km",
+   "fastest": {
+    "route": "LHR-BOM-JDH",
+    "flights": [
+     "AIC130",
+     "AXB2219"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 12.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JDH (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-BOM-JDH",
+    "flights": [
+     "AIC130",
+     "AXB2219"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 12.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JDH (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "16.3",
+   "sheet_route": "MEL-DEL-JDH + road 11.1 km",
+   "fastest": {
+    "route": "MEL-DEL-JDH",
+    "flights": [
+     "AIC309",
+     "AIC1768"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 16.3,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192JDH (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DEL-JDH",
+    "flights": [
+     "AIC309",
+     "AIC1768"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 16.3,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192JDH (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "kabini": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "13.3",
+   "sheet_route": "LHR-BLR + road 246.2 km",
+   "fastest": {
+    "route": "LHR-BLR",
+    "flights": [
+     "SIA7393"
+    ],
+    "layovers_h": [],
+    "total_h": 13.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=BLR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-BLR",
+    "flights": [
+     "SIA7393"
+    ],
+    "layovers_h": [],
+    "total_h": 13.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=BLR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "17.0",
+   "sheet_route": "MEL-CMB-BLR + road 246.2 km",
+   "fastest": {
+    "route": "MEL-CMB-BLR",
+    "flights": [
+     "ALK609",
+     "IGO1168"
+    ],
+    "layovers_h": [
+     1.2
+    ],
+    "total_h": 17.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=BLR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-CMB-BLR",
+    "flights": [
+     "ALK609",
+     "IGO1168"
+    ],
+    "layovers_h": [
+     1.2
+    ],
+    "total_h": 17.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=BLR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "kathmandu": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "12.0",
+   "sheet_route": "LGW-DXB-KTM + road 8.9 km",
+   "fastest": {
+    "route": "LGW-DXB-KTM",
+    "flights": [
+     "UAE10",
+     "FDB539"
+    ],
+    "layovers_h": [
+     0.9
+    ],
+    "total_h": 12.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-DXB-KTM",
+    "flights": [
+     "UAE10",
+     "FDB539"
+    ],
+    "layovers_h": [
+     0.9
+    ],
+    "total_h": 12.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "13.9",
+   "sheet_route": "MEL-SIN-KTM + road 8.9 km",
+   "fastest": {
+    "route": "MEL-SIN-KTM",
+    "flights": [
+     "TGW59",
+     "SIA442"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 13.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-SIN-KTM",
+    "flights": [
+     "TGW59",
+     "SIA442"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 13.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "khasab": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "9.8",
+   "sheet_route": "LHR-DXB + road DXB\u2192Khasab incl. Tibat bo",
+   "fastest": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 9.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 9.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "17.0",
+   "sheet_route": "MEL-DXB + road DXB\u2192Khasab incl. Tibat bo",
+   "fastest": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 17.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 17.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "kruger": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "15.7",
+   "sheet_route": "LHR-JNB-MQP + road 101.2 km",
+   "fastest": {
+    "route": "LHR-JNB-MQP",
+    "flights": [
+     "BAW57",
+     "LNK841"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 15.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=MQP (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-JNB-MQP",
+    "flights": [
+     "BAW57",
+     "LNK841"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 15.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=MQP (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "22.1",
+   "sheet_route": "MEL-PER-JNB-MQP + road 101.2 km",
+   "fastest": {
+    "route": "MEL-PER-JNB-MQP",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "LNK823"
+    ],
+    "layovers_h": [
+     0.8,
+     1.9
+    ],
+    "total_h": 22.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192MQP (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-PER-JNB-MQP",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "LNK823"
+    ],
+    "layovers_h": [
+     0.8,
+     1.9
+    ],
+    "total_h": 22.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192MQP (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "limassol": {
+  "LON": {
+   "n": 8,
+   "sheet_total": "5.3",
+   "sheet_route": "STN-PFO + road 60.6 km",
+   "fastest": {
+    "route": "STN-PFO",
+    "flights": [
+     "RYR3131"
+    ],
+    "layovers_h": [],
+    "total_h": 5.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=PFO (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-PFO",
+    "flights": [
+     "RYR3131"
+    ],
+    "layovers_h": [],
+    "total_h": 5.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=PFO (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 7,
+   "sheet_total": "21.1",
+   "sheet_route": "MEL-DXB-LCA + road 68.9 km",
+   "fastest": {
+    "route": "MEL-DXB-LCA",
+    "flights": [
+     "UAE407",
+     "UAE109"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 21.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192LCA (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DXB-LCA",
+    "flights": [
+     "UAE407",
+     "UAE109"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 21.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192LCA (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "liwa": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "9.6",
+   "sheet_route": "LHR-AUH + road 202.1 km",
+   "fastest": {
+    "route": "LHR-AUH",
+    "flights": [
+     "ETD68"
+    ],
+    "layovers_h": [],
+    "total_h": 9.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AUH",
+    "flights": [
+     "ETD68"
+    ],
+    "layovers_h": [],
+    "total_h": 9.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "16.8",
+   "sheet_route": "MEL-AUH + road 202.1 km",
+   "fastest": {
+    "route": "MEL-AUH",
+    "flights": [
+     "ETD461"
+    ],
+    "layovers_h": [],
+    "total_h": 16.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-AUH",
+    "flights": [
+     "ETD461"
+    ],
+    "layovers_h": [],
+    "total_h": 16.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AUH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "luxor": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "5.4",
+   "sheet_route": "LHR-LXR + road 9.9 km",
+   "fastest": {
+    "route": "LHR-LXR",
+    "flights": [
+     "MSR762"
+    ],
+    "layovers_h": [],
+    "total_h": 5.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=LXR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-LXR",
+    "flights": [
+     "MSR762"
+    ],
+    "layovers_h": [],
+    "total_h": 5.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=LXR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "21.4",
+   "sheet_route": "MEL-AUH-CAI-LXR + road 9.9 km",
+   "fastest": {
+    "route": "MEL-AUH-CAI-LXR",
+    "flights": [
+     "ETD461",
+     "ETD711",
+     "MSR262"
+    ],
+    "layovers_h": [
+     1.6,
+     0.4
+    ],
+    "total_h": 21.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192AUH and AUH\u2192LXR (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-AUH-CAI-LXR",
+    "flights": [
+     "ETD461",
+     "ETD711",
+     "MSR262"
+    ],
+    "layovers_h": [
+     1.6,
+     0.4
+    ],
+    "total_h": 21.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192AUH and AUH\u2192LXR (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "mani": {
+  "LON": {
+   "n": 5,
+   "sheet_total": "6.9",
+   "sheet_route": "LTN-ATH + road 302.2 km",
+   "fastest": {
+    "route": "LTN-ATH",
+    "flights": [
+     "AMQ14C"
+    ],
+    "layovers_h": [],
+    "total_h": 6.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LTN-ATH",
+    "flights": [
+     "AMQ14C"
+    ],
+    "layovers_h": [],
+    "total_h": 6.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "24.5",
+   "sheet_route": "MEL-DOH-ATH + road 302.2 km",
+   "fastest": {
+    "route": "MEL-DOH-ATH",
+    "flights": [
+     "VOZ7",
+     "QTR203"
+    ],
+    "layovers_h": [
+     1.4
+    ],
+    "total_h": 24.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DOH-ATH",
+    "flights": [
+     "VOZ7",
+     "QTR203"
+    ],
+    "layovers_h": [
+     1.4
+    ],
+    "total_h": 24.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "mara": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "10.9",
+   "sheet_route": "LHR-NBO + Nairobi JKIA (NBO) -> road to ",
+   "fastest": {
+    "route": "LHR-NBO",
+    "flights": [
+     "KQA2101"
+    ],
+    "layovers_h": [],
+    "total_h": 10.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=NBO (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-NBO",
+    "flights": [
+     "KQA2101"
+    ],
+    "layovers_h": [],
+    "total_h": 10.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=NBO (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "25.8",
+   "sheet_route": "MEL-DXB-NBO + Nairobi JKIA (NBO) -> road",
+   "fastest": {
+    "route": "MEL-DXB-NBO",
+    "flights": [
+     "UAE409",
+     "UAE721"
+    ],
+    "layovers_h": [
+     2.1
+    ],
+    "total_h": 25.8,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192NBO (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DXB-NBO",
+    "flights": [
+     "UAE409",
+     "UAE721"
+    ],
+    "layovers_h": [
+     2.1
+    ],
+    "total_h": 25.8,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192NBO (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "mauritius_e": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "12.7",
+   "sheet_route": "LGW-MRU + road 48.3 km",
+   "fastest": {
+    "route": "LGW-MRU",
+    "flights": [
+     "MAU53"
+    ],
+    "layovers_h": [],
+    "total_h": 12.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=MRU (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-MRU",
+    "flights": [
+     "MAU53"
+    ],
+    "layovers_h": [],
+    "total_h": 12.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=MRU (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "14.7",
+   "sheet_route": "MEL-PER-MRU + road 48.3 km",
+   "fastest": {
+    "route": "MEL-PER-MRU",
+    "flights": [
+     "QFA771",
+     "MAU441"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 14.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192PER and PER\u2192MRU (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-PER-MRU",
+    "flights": [
+     "QFA771",
+     "MAU441"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 14.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192PER and PER\u2192MRU (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "mauritius_nw": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "12.4",
+   "sheet_route": "LGW-MRU + road 56.9 km",
+   "fastest": {
+    "route": "LGW-MRU",
+    "flights": [
+     "MAU53"
+    ],
+    "layovers_h": [],
+    "total_h": 12.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=MRU (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-MRU",
+    "flights": [
+     "MAU53"
+    ],
+    "layovers_h": [],
+    "total_h": 12.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=MRU (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "14.4",
+   "sheet_route": "MEL-PER-MRU + road 56.9 km",
+   "fastest": {
+    "route": "MEL-PER-MRU",
+    "flights": [
+     "QFA771",
+     "MAU441"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 14.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192PER and PER\u2192MRU (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-PER-MRU",
+    "flights": [
+     "QFA771",
+     "MAU441"
+    ],
+    "layovers_h": [
+     1.6
+    ],
+    "total_h": 14.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192PER and PER\u2192MRU (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "mountabu": {
+  "LON": {
+   "n": 5,
+   "sheet_total": "12.2",
+   "sheet_route": "LGW-AMD + road 222.4 km",
+   "fastest": {
+    "route": "LGW-AMD",
+    "flights": [
+     "AIC160"
+    ],
+    "layovers_h": [],
+    "total_h": 12.2,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=AMD (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-AMD",
+    "flights": [
+     "AIC160"
+    ],
+    "layovers_h": [],
+    "total_h": 12.2,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=AMD (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "17.9",
+   "sheet_route": "MEL-DEL-UDR + road 177.3 km",
+   "fastest": {
+    "route": "MEL-DEL-UDR",
+    "flights": [
+     "QFA69",
+     "IGO6228"
+    ],
+    "layovers_h": [
+     1.2
+    ],
+    "total_h": 17.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=UDR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DEL-UDR",
+    "flights": [
+     "QFA69",
+     "IGO6228"
+    ],
+    "layovers_h": [
+     1.2
+    ],
+    "total_h": 17.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=UDR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "munnar": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "13.7",
+   "sheet_route": "LHR-AUH-COK + road 103.7 km",
+   "fastest": {
+    "route": "LHR-AUH-COK",
+    "flights": [
+     "ETD68",
+     "ADY183"
+    ],
+    "layovers_h": [
+     1.1
+    ],
+    "total_h": 13.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=COK (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AUH-COK",
+    "flights": [
+     "ETD68",
+     "ADY183"
+    ],
+    "layovers_h": [
+     1.1
+    ],
+    "total_h": 13.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=COK (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "15.8",
+   "sheet_route": "MEL-KUL-COK + road 103.7 km",
+   "fastest": {
+    "route": "MEL-KUL-COK",
+    "flights": [
+     "MAS148",
+     "MAS108"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 15.8,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192KUL and KUL\u2192COK (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-KUL-COK",
+    "flights": [
+     "MAS148",
+     "MAS108"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 15.8,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192KUL and KUL\u2192COK (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "muscat": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "6.5",
+   "sheet_route": "STN-MCT + road 13.2 km",
+   "fastest": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 6.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 6.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "16.3",
+   "sheet_route": "MEL-KUL-MCT + road 13.2 km",
+   "fastest": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 16.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 16.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "nafplio": {
+  "LON": {
+   "n": 5,
+   "sheet_total": "5.2",
+   "sheet_route": "LTN-ATH + road 171.2 km",
+   "fastest": {
+    "route": "LTN-ATH",
+    "flights": [
+     "AMQ14C"
+    ],
+    "layovers_h": [],
+    "total_h": 5.2,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LTN-ATH",
+    "flights": [
+     "AMQ14C"
+    ],
+    "layovers_h": [],
+    "total_h": 5.2,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LTN&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "22.8",
+   "sheet_route": "MEL-DOH-ATH + road 171.2 km",
+   "fastest": {
+    "route": "MEL-DOH-ATH",
+    "flights": [
+     "VOZ7",
+     "QTR203"
+    ],
+    "layovers_h": [
+     1.4
+    ],
+    "total_h": 22.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DOH-ATH",
+    "flights": [
+     "VOZ7",
+     "QTR203"
+    ],
+    "layovers_h": [
+     1.4
+    ],
+    "total_h": 22.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=ATH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "nizwa": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "7.9",
+   "sheet_route": "STN-MCT + road 147.9 km",
+   "fastest": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 7.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 7.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "17.8",
+   "sheet_route": "MEL-KUL-MCT + road 147.9 km",
+   "fastest": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 17.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 17.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "petra": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "7.8",
+   "sheet_route": "LHR-AMM + road 209.1 km",
+   "fastest": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 7.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 7.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "20.9",
+   "sheet_route": "MEL-DXB-AMM + road 209.1 km",
+   "fastest": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 20.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 20.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "pilanesberg": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "14.3",
+   "sheet_route": "LHR-JNB + road 223.5 km",
+   "fastest": {
+    "route": "LHR-JNB",
+    "flights": [
+     "VIR449"
+    ],
+    "layovers_h": [],
+    "total_h": 14.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-JNB",
+    "flights": [
+     "VIR449"
+    ],
+    "layovers_h": [],
+    "total_h": 14.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "19.6",
+   "sheet_route": "MEL-PER-JNB + road 223.5 km",
+   "fastest": {
+    "route": "MEL-PER-JNB",
+    "flights": [
+     "VOZ705",
+     "SAA281"
+    ],
+    "layovers_h": [
+     0.8
+    ],
+    "total_h": 19.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-PER-JNB",
+    "flights": [
+     "VOZ705",
+     "SAA281"
+    ],
+    "layovers_h": [
+     0.8
+    ],
+    "total_h": 19.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "pokhara": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "14.9",
+   "sheet_route": "LGW-DXB-KTM + road 210.3 km",
+   "fastest": {
+    "route": "LGW-DXB-KTM",
+    "flights": [
+     "UAE10",
+     "FDB539"
+    ],
+    "layovers_h": [
+     0.9
+    ],
+    "total_h": 14.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-DXB-KTM",
+    "flights": [
+     "UAE10",
+     "FDB539"
+    ],
+    "layovers_h": [
+     0.9
+    ],
+    "total_h": 14.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "16.8",
+   "sheet_route": "MEL-SIN-KTM + road 210.3 km",
+   "fastest": {
+    "route": "MEL-SIN-KTM",
+    "flights": [
+     "TGW59",
+     "SIA442"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 16.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-SIN-KTM",
+    "flights": [
+     "TGW59",
+     "SIA442"
+    ],
+    "layovers_h": [
+     0.7
+    ],
+    "total_h": 16.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=KTM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "rak": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "7.8",
+   "sheet_route": "LHR-DXB + road 74.0 km",
+   "fastest": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 7.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DXB",
+    "flights": [
+     "UAE6"
+    ],
+    "layovers_h": [],
+    "total_h": 7.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "15.0",
+   "sheet_route": "MEL-DXB + road 74.0 km",
+   "fastest": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 15.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB",
+    "flights": [
+     "UAE409"
+    ],
+    "layovers_h": [],
+    "total_h": 15.0,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DXB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "ranthambore": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "13.4",
+   "sheet_route": "LHR-DEL-JAI + road 165.9 km",
+   "fastest": {
+    "route": "LHR-DEL-JAI",
+    "flights": [
+     "BAW137",
+     "IGO2164"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 13.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JAI (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DEL-JAI",
+    "flights": [
+     "BAW137",
+     "IGO2164"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 13.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JAI (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "17.4",
+   "sheet_route": "MEL-DEL-JAI + road 165.9 km",
+   "fastest": {
+    "route": "MEL-DEL-JAI",
+    "flights": [
+     "QFA69",
+     "IGO6849"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 17.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192JAI (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DEL-JAI",
+    "flights": [
+     "QFA69",
+     "IGO6849"
+    ],
+    "layovers_h": [
+     1.5
+    ],
+    "total_h": 17.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DEL and DEL\u2192JAI (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "rishikesh": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "12.3",
+   "sheet_route": "LHR-DEL + road 254.5 km",
+   "fastest": {
+    "route": "LHR-DEL",
+    "flights": [
+     "BAW143"
+    ],
+    "layovers_h": [],
+    "total_h": 12.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DEL",
+    "flights": [
+     "BAW143"
+    ],
+    "layovers_h": [],
+    "total_h": 12.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "16.5",
+   "sheet_route": "MEL-DEL + road 254.5 km",
+   "fastest": {
+    "route": "MEL-DEL",
+    "flights": [
+     "AIC309"
+    ],
+    "layovers_h": [],
+    "total_h": 16.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DEL",
+    "flights": [
+     "AIC309"
+    ],
+    "layovers_h": [],
+    "total_h": 16.5,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=DEL (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "rome": {
+  "LON": {
+   "n": 5,
+   "sheet_total": "3.3",
+   "sheet_route": "LGW-FCO + road 33.1 km",
+   "fastest": {
+    "route": "LGW-FCO",
+    "flights": [
+     "EZY8329"
+    ],
+    "layovers_h": [],
+    "total_h": 3.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=FCO (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-FCO",
+    "flights": [
+     "EZY8329"
+    ],
+    "layovers_h": [],
+    "total_h": 3.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=FCO (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "23.4",
+   "sheet_route": "MEL-DXB-FCO + road 33.1 km",
+   "fastest": {
+    "route": "MEL-DXB-FCO",
+    "flights": [
+     "UAE409",
+     "UAE95"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 23.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192FCO (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DXB-FCO",
+    "flights": [
+     "UAE409",
+     "UAE95"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 23.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DXB and DXB\u2192FCO (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "samarkand": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "10.5",
+   "sheet_route": "LHR-IST-SKD + road 7.0 km",
+   "fastest": {
+    "route": "LHR-IST-SKD",
+    "flights": [
+     "BAW678",
+     "THY372"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 10.5,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192IST and IST\u2192SKD (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LHR-IST-SKD",
+    "flights": [
+     "BAW678",
+     "THY372"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 10.5,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192IST and IST\u2192SKD (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "22.7",
+   "sheet_route": "MEL-BKK-TAS + road 318.5 km",
+   "fastest": {
+    "route": "MEL-BKK-TAS",
+    "flights": [
+     "JST29",
+     "UZB532"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 22.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192BKK and BKK\u2192TAS (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-BKK-TAS",
+    "flights": [
+     "JST29",
+     "UZB532"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 22.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192BKK and BKK\u2192TAS (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "serengeti": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "16.7",
+   "sheet_route": "LHR-NBO-JRO + Kilimanjaro (JRO) or Arush",
+   "fastest": {
+    "route": "LHR-NBO-JRO",
+    "flights": [
+     "KQA101",
+     "PRF718"
+    ],
+    "layovers_h": [
+     3.4
+    ],
+    "total_h": 16.7,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JRO (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": null
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "25.9",
+   "sheet_route": "MEL-DOH-JRO + Kilimanjaro (JRO) or Arush",
+   "fastest": {
+    "route": "MEL-DOH-JRO",
+    "flights": [
+     "QTR905",
+     "QTR1499"
+    ],
+    "layovers_h": [
+     2.6
+    ],
+    "total_h": 25.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192JRO (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-JRO",
+    "flights": [
+     "QTR905",
+     "QTR1499"
+    ],
+    "layovers_h": [
+     2.6
+    ],
+    "total_h": 25.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192JRO (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "seville": {
+  "LON": {
+   "n": 10,
+   "sheet_total": "2.9",
+   "sheet_route": "LHR-SVQ + road 10.4 km",
+   "fastest": {
+    "route": "LHR-SVQ",
+    "flights": [
+     "VLG7504"
+    ],
+    "layovers_h": [],
+    "total_h": 2.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=SVQ (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-SVQ",
+    "flights": [
+     "VLG7504"
+    ],
+    "layovers_h": [],
+    "total_h": 2.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=SVQ (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 4,
+   "sheet_total": "25.6",
+   "sheet_route": "MEL-DOH-MAD-SVQ + road 10.4 km",
+   "fastest": {
+    "route": "MEL-DOH-MAD-SVQ",
+    "flights": [
+     "QTR905",
+     "QTR147",
+     "IBE605"
+    ],
+    "layovers_h": [
+     1.8,
+     0.6
+    ],
+    "total_h": 25.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192SVQ (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-MAD-SVQ",
+    "flights": [
+     "QTR905",
+     "QTR147",
+     "IBE605"
+    ],
+    "layovers_h": [
+     1.8,
+     0.6
+    ],
+    "total_h": 25.6,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192SVQ (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "sharm": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "5.3",
+   "sheet_route": "STN-SSH + road 12.9 km",
+   "fastest": {
+    "route": "STN-SSH",
+    "flights": [
+     "TOM890"
+    ],
+    "layovers_h": [],
+    "total_h": 5.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=SSH (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-SSH",
+    "flights": [
+     "TOM890"
+    ],
+    "layovers_h": [],
+    "total_h": 5.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=SSH (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "23.7",
+   "sheet_route": "MEL-DOH-CAI-SSH + road 12.9 km",
+   "fastest": {
+    "route": "MEL-DOH-CAI-SSH",
+    "flights": [
+     "VOZ7",
+     "QTR1303",
+     "NOS1424"
+    ],
+    "layovers_h": [
+     2.4,
+     2.1
+    ],
+    "total_h": 23.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192CAI and CAI\u2192SSH (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-CAI-SSH",
+    "flights": [
+     "VOZ7",
+     "QTR1303",
+     "NOS1424"
+    ],
+    "layovers_h": [
+     2.4,
+     2.1
+    ],
+    "total_h": 23.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192CAI and CAI\u2192SSH (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "tarangire": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "16.4",
+   "sheet_route": "LHR-NBO-JRO + road 184.1 km",
+   "fastest": {
+    "route": "LHR-NBO-JRO",
+    "flights": [
+     "KQA101",
+     "PRF718"
+    ],
+    "layovers_h": [
+     3.4
+    ],
+    "total_h": 16.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JRO (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": null
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "25.7",
+   "sheet_route": "MEL-DOH-JRO + road 184.1 km",
+   "fastest": {
+    "route": "MEL-DOH-JRO",
+    "flights": [
+     "QTR905",
+     "QTR1499"
+    ],
+    "layovers_h": [
+     2.6
+    ],
+    "total_h": 25.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192JRO (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-DOH-JRO",
+    "flights": [
+     "QTR905",
+     "QTR1499"
+    ],
+    "layovers_h": [
+     2.6
+    ],
+    "total_h": 25.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192JRO (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "tunis": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "3.1",
+   "sheet_route": "LGW-TUN + road 16.5 km",
+   "fastest": {
+    "route": "LGW-TUN",
+    "flights": [
+     "TAR793"
+    ],
+    "layovers_h": [],
+    "total_h": 3.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=TUN (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LGW-TUN",
+    "flights": [
+     "TAR793"
+    ],
+    "layovers_h": [],
+    "total_h": 3.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LGW&destination=TUN (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "24.2",
+   "sheet_route": "MEL-DOH-TUN + road 16.5 km",
+   "fastest": {
+    "route": "MEL-DOH-TUN",
+    "flights": [
+     "VOZ7",
+     "QTR1399"
+    ],
+    "layovers_h": [
+     3.2
+    ],
+    "total_h": 24.2,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192DOH and DOH\u2192TUN (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-SIN-IST-TUN",
+    "flights": [
+     "TGW39",
+     "THY23",
+     "LBT641"
+    ],
+    "layovers_h": [
+     1.1,
+     1.7
+    ],
+    "total_h": 25.5,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192IST and IST\u2192TUN (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "udaipur": {
+  "LON": {
+   "n": 1,
+   "sheet_total": "12.1",
+   "sheet_route": "LHR-DEL-UDR + road 20.9 km",
+   "fastest": {
+    "route": "LHR-DEL-UDR",
+    "flights": [
+     "BAW137",
+     "IGO637"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 12.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=UDR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-DEL-UDR",
+    "flights": [
+     "BAW137",
+     "IGO637"
+    ],
+    "layovers_h": [
+     1.8
+    ],
+    "total_h": 12.1,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=UDR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "15.8",
+   "sheet_route": "MEL-DEL-UDR + road 20.9 km",
+   "fastest": {
+    "route": "MEL-DEL-UDR",
+    "flights": [
+     "QFA69",
+     "IGO6228"
+    ],
+    "layovers_h": [
+     1.2
+    ],
+    "total_h": 15.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=UDR (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DEL-UDR",
+    "flights": [
+     "QFA69",
+     "IGO6228"
+    ],
+    "layovers_h": [
+     1.2
+    ],
+    "total_h": 15.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=UDR (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "vicfalls": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "12.1",
+   "sheet_route": "LHR-NBO-VFA + road 20.6 km",
+   "fastest": {
+    "route": "LHR-NBO-VFA",
+    "flights": [
+     "KQA2101",
+     "KQA792"
+    ],
+    "layovers_h": [
+     2.1
+    ],
+    "total_h": 12.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192NBO and NBO\u2192VFA (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LHR-NBO-VFA",
+    "flights": [
+     "KQA2101",
+     "KQA792"
+    ],
+    "layovers_h": [
+     2.1
+    ],
+    "total_h": 12.1,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LHR\u2192NBO and NBO\u2192VFA (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "23.4",
+   "sheet_route": "MEL-PER-JNB-VFA + road 20.6 km",
+   "fastest": {
+    "route": "MEL-PER-JNB-VFA",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "FJW8504"
+    ],
+    "layovers_h": [
+     0.8,
+     4.8
+    ],
+    "total_h": 23.4,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192VFA (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": null
+  }
+ },
+ "vilanculos": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "13.8",
+   "sheet_route": "LHR-JNB-VNX + road 4.9 km",
+   "fastest": {
+    "route": "LHR-JNB-VNX",
+    "flights": [
+     "VIR461",
+     "LNK260"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 13.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=VNX (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-JNB-VNX",
+    "flights": [
+     "VIR461",
+     "LNK260"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 13.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=VNX (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "24.2",
+   "sheet_route": "MEL-PER-JNB-VNX + road 4.9 km",
+   "fastest": {
+    "route": "MEL-PER-JNB-VNX",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "LNK260"
+    ],
+    "layovers_h": [
+     0.8,
+     6.2
+    ],
+    "total_h": 24.2,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192VNX (accessed 2026-12-21); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": null
+  }
+ },
+ "wadirum": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "8.8",
+   "sheet_route": "LHR-AMM + road 291.6 km",
+   "fastest": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 8.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-AMM",
+    "flights": [
+     "RJA112"
+    ],
+    "layovers_h": [],
+    "total_h": 8.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 3,
+   "sheet_total": "21.9",
+   "sheet_route": "MEL-DXB-AMM + road 291.6 km",
+   "fastest": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 21.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB-AMM",
+    "flights": [
+     "UAE409",
+     "RJA611"
+    ],
+    "layovers_h": [
+     0.5
+    ],
+    "total_h": 21.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=AMM (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "wahiba": {
+  "LON": {
+   "n": 4,
+   "sheet_total": "8.4",
+   "sheet_route": "STN-MCT + road 187.5 km",
+   "fastest": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 8.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "STN-MCT",
+    "flights": [
+     "ORF3"
+    ],
+    "layovers_h": [],
+    "total_h": 8.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=STN&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "18.3",
+   "sheet_route": "MEL-KUL-MCT + road 187.5 km",
+   "fastest": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 18.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-KUL-MCT",
+    "flights": [
+     "MAS148",
+     "OMA824"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 18.3,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=MCT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "waterberg": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "14.6",
+   "sheet_route": "LHR-JNB + road 259.2 km",
+   "fastest": {
+    "route": "LHR-JNB",
+    "flights": [
+     "VIR449"
+    ],
+    "layovers_h": [],
+    "total_h": 14.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-JNB",
+    "flights": [
+     "VIR449"
+    ],
+    "layovers_h": [],
+    "total_h": 14.6,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "19.8",
+   "sheet_route": "MEL-PER-JNB + road 259.2 km",
+   "fastest": {
+    "route": "MEL-PER-JNB",
+    "flights": [
+     "VOZ705",
+     "SAA281"
+    ],
+    "layovers_h": [
+     0.8
+    ],
+    "total_h": 19.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-PER-JNB",
+    "flights": [
+     "VOZ705",
+     "SAA281"
+    ],
+    "layovers_h": [
+     0.8
+    ],
+    "total_h": 19.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=JNB (accessed 2026-12-21; schedules for the week of access)"
+   }
+  }
+ },
+ "winelands": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "12.8",
+   "sheet_route": "LHR-CPT + road 65.2 km",
+   "fastest": {
+    "route": "LHR-CPT",
+    "flights": [
+     "VIR478"
+    ],
+    "layovers_h": [],
+    "total_h": 12.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=CPT (accessed 2026-12-21; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-CPT",
+    "flights": [
+     "VIR478"
+    ],
+    "layovers_h": [],
+    "total_h": 12.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=CPT (accessed 2026-12-21; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 1,
+   "sheet_total": "20.9",
+   "sheet_route": "MEL-PER-JNB-CPT + road 65.2 km",
+   "fastest": {
+    "route": "MEL-PER-JNB-CPT",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "GBB101J"
+    ],
+    "layovers_h": [
+     0.8,
+     1.7
+    ],
+    "total_h": 20.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192CPT (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "MEL-PER-JNB-CPT",
+    "flights": [
+     "VOZ705",
+     "SAA281",
+     "GBB101J"
+    ],
+    "layovers_h": [
+     0.8,
+     1.7
+    ],
+    "total_h": 20.9,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs MEL\u2192JNB and JNB\u2192CPT (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  }
+ },
+ "xian": {
+  "LON": {
+   "n": 3,
+   "sheet_total": "10.9",
+   "sheet_route": "LHR-XIY + road 36.8 km",
+   "fastest": {
+    "route": "LHR-XIY",
+    "flights": [
+     "GCR7988"
+    ],
+    "layovers_h": [],
+    "total_h": 10.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=XIY (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "LHR-XIY",
+    "flights": [
+     "GCR7988"
+    ],
+    "layovers_h": [],
+    "total_h": 10.9,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=LHR&destination=XIY (accessed 2026-12-22; schedules for the week of access)"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "13.8",
+   "sheet_route": "MEL-CAN-XIY + road 36.8 km",
+   "fastest": {
+    "route": "MEL-CAN-XIY",
+    "flights": [
+     "CSN344",
+     "CES6955"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 13.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=XIY (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-CAN-XIY",
+    "flights": [
+     "CSN344",
+     "CES6955"
+    ],
+    "layovers_h": [
+     1.0
+    ],
+    "total_h": 13.8,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=XIY (accessed 2026-12-22; schedules for the week of access)"
+   }
+  }
+ },
+ "yerevan": {
+  "LON": {
+   "n": 2,
+   "sheet_total": "7.7",
+   "sheet_route": "LGW-IST-EVN + road 12.4 km",
+   "fastest": {
+    "route": "LGW-IST-EVN",
+    "flights": [
+     "THY1998",
+     "THY6636"
+    ],
+    "layovers_h": [
+     1.7
+    ],
+    "total_h": 7.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LGW\u2192IST and IST\u2192EVN (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   },
+   "within3h": {
+    "route": "LGW-IST-EVN",
+    "flights": [
+     "THY1998",
+     "THY6636"
+    ],
+    "layovers_h": [
+     1.7
+    ],
+    "total_h": 7.7,
+    "kind": "constructed",
+    "src": "FlightAware Flight Finder legs LGW\u2192IST and IST\u2192EVN (accessed 2026-12-22); connection built by matching times, assuming daily operation and \u226590 min connection"
+   }
+  },
+  "MEL": {
+   "n": 2,
+   "sheet_total": "20.4",
+   "sheet_route": "MEL-DXB-EVN + road 12.4 km",
+   "fastest": {
+    "route": "MEL-DXB-EVN",
+    "flights": [
+     "UAE407",
+     "FDB717"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 20.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=EVN (accessed 2026-12-22; schedules for the week of access)"
+   },
+   "within3h": {
+    "route": "MEL-DXB-EVN",
+    "flights": [
+     "UAE407",
+     "FDB717"
+    ],
+    "layovers_h": [
+     1.9
+    ],
+    "total_h": 20.4,
+    "kind": "published",
+    "src": "FlightAware Flight Finder https://www.flightaware.com/live/findflight?origin=MEL&destination=EVN (accessed 2026-12-22; schedules for the week of access)"
+   }
+  }
+ }
+}
